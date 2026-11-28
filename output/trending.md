@@ -1,44 +1,44 @@
 # Daily Trending News Shortlist
-> **Generated on:** November 28, 2026 at 10:57 UTC | **Top Stories:** 10
+> **Generated on:** November 28, 2026 at 19:11 UTC | **Top Stories:** 10
 
 ---
 
-### 1. Tata Sons files caveats in Bombay HC, SC ahead of November 30 board meet [3 sources]
-- **Topic:** `Business` | **Score:** `46.29` | **Published:** 2026-11-28 06:55 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/tata-sons-files-caveats-in-bombay-hc-sc-ahead-of-possible-tata-trusts-appeal-over-board-meeting-all-about-the-row-11795846285289.html) • [Business Standard](https://www.business-standard.com/companies/news/tata-sons-caveat-bombay-high-court-supreme-court-tata-trusts-board-meeting-126112800254_1.html) • [YourStory](https://yourstory.com/2026/11/no-hc-relief-to-tata-trusts-on-plea-against-chandrasekaran-reappointment-nov-30-board-meet-on-)
+### 1. Delhivery Takes Warburg Pincus, BII To Arbitration Over Ecom Express Deal [2 sources]
+- **Topic:** `Startups` | **Score:** `29.32` | **Published:** 2026-11-28 16:18 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/delhivery-takes-warburg-pincus-bii-to-arbitration-over-ecom-express-deal/) • [YourStory](https://yourstory.com/2026/11/delhivery-takes-ecom-express-sellers-to-arbitration-over-rs-5188-cr-claims)
 
-### 2. Adani may take stake in existing airline or back startup, says group CFO [2 sources]
-- **Topic:** `Business` | **Score:** `30.87` | **Published:** 2026-11-28 08:30 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/company/corporate-trends/we-wish-them-well-adani-group-cfo-on-tata-groups-ongoing-leadership-and-listing-row/articleshow/136225611.cms) • [ET Brand Equity - Marketing](https://brandequity.economictimes.indiatimes.com/news/marketing/adani-may-take-stake-in-existing-airline-or-back-startup-says-group-cfo/136242272)
+### 2. India's data centre expansion shifts to larger facilities: Knight Frank [1 source]
+- **Topic:** `Business` | **Score:** `17.44` | **Published:** 2026-11-28 13:51 UTC
+- **Coverage:** [Business Standard](https://www.business-standard.com/industry/news/india-s-data-centre-expansion-shifts-to-larger-facilities-knight-frank-126112800762_1.html)
 
-### 3. MediaNama This Week: Top 10 Stories (21 November – 27 November 2026) [2 sources]
-- **Topic:** `Startups` | **Score:** `30.35` | **Published:** 2026-11-28 03:30 UTC
-- **Coverage:** [YourStory](https://yourstory.com/2026/11/startup-news-and-updates-daily-roundup-november-26-2026) • [MediaNama](https://www.medianama.com/2026/11/223-medianama-this-week-top-10-stories-21-november-27-november-2026/)
+### 3. India's last homes wait for a power connection [1 source]
+- **Topic:** `Business` | **Score:** `16.34` | **Published:** 2026-11-28 17:39 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/energy/power/centre-asks-states-to-ensure-power-connections-for-all-households-by-march-2027/articleshow/136252273.cms)
 
-### 4. Bisleri seeks FSSAI review over conflicting test results for Bengal batch [2 sources]
-- **Topic:** `Business` | **Score:** `29.61` | **Published:** 2026-11-28 10:52 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/bisleri-contradicts-coliform-bacteria-findings-in-west-bengal-water-sample-seeks-fssai-review-what-did-company-say-11795858958639.html) • [Business Standard](https://www.business-standard.com/companies/news/bisleri-fssai-review-coliform-bacteria-west-bengal-water-batch-126112800322_1.html)
+### 4. Police reportedly turn water cannons on protesters outside Meta offices in India [1 source]
+- **Topic:** `Tech` | **Score:** `16.18` | **Published:** 2026-11-28 16:04 UTC
+- **Coverage:** [The Verge](https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices)
 
-### 5. HDFC Bank UPI SMS alerts changing from January 1 [2 sources]
-- **Topic:** `Business` | **Score:** `29.08` | **Published:** 2026-11-28 05:47 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/wealth/save/hdfc-bank-upi-sms-alert-changes-from-january-1-2027-bank-wont-send-alerts-for-these-upi-transactions/articleshow/136239659.cms) • [Livemint - Companies & Markets](https://www.livemint.com/companies/news/no-hdfc-bank-sms-alerts-for-upi-payments-up-to-500-from-1st-january-2027-heres-why-what-customers-should-know-11795787590342.html)
+### 5. India beat China to take Women's Asian hockey crown [1 source]
+- **Topic:** `Business` | **Score:** `16.17` | **Published:** 2026-11-28 16:02 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/sports/hockey/india-beat-china-3-1-to-clinch-third-straight-womens-asian-champions-trophy-hockey-title/articleshow/136250917.cms)
 
-### 6. How Kapiva Is Gearing Up On Its Growth Strategy As It Targets ₹1,000 Cr In Revenue [1 source]
-- **Topic:** `Startups` | **Score:** `17.54` | **Published:** 2026-11-28 06:30 UTC
-- **Coverage:** [Inc42](https://inc42.com/startups/how-kapiva-is-gearing-up-on-its-growth-strategy-as-it-targets-%e2%82%b91000-cr-in-revenue/)
+### 6. Sakana AI’s CEO says its homegrown models are about more than Japan’s national security [1 source]
+- **Topic:** `Startups` | **Score:** `15.96` | **Published:** 2026-11-28 14:00 UTC
+- **Coverage:** [TechCrunch - Startups](https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/)
 
-### 7. Groww's AI assistant can now place trades in more than 20 Indian languages [1 source]
-- **Topic:** `Business` | **Score:** `16.45` | **Published:** 2026-11-28 10:28 UTC
-- **Coverage:** [Business Standard](https://www.business-standard.com/companies/news/groww-gr1-ai-assistant-family-accounts-daily-sips-bond-trading-126112800514_1.html)
+### 7. Last Rites, Booked in Advance: India’s New Funeral Business [1 source]
+- **Topic:** `Startups` | **Score:** `15.84` | **Published:** 2026-11-28 12:52 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/last-rites-booked-in-advance-indias-new-funeral-business/)
 
-### 8. Growth to remain resilient in Q3FY27, inflation faces upside risks: FinMin [1 source]
-- **Topic:** `Business` | **Score:** `16.44` | **Published:** 2026-11-28 10:24 UTC
-- **Coverage:** [Business Standard](https://www.business-standard.com/economy/news/finance-ministry-monthly-economic-review-november-2026-q3-growth-inflation-risks-126112800506_1.html)
+### 8. MakeMyTrip blends Tamil kolam art with travel deals in new regional campaign [1 source]
+- **Topic:** `Marketing And Branding` | **Score:** `15.7` | **Published:** 2026-11-28 11:30 UTC
+- **Coverage:** [ET Brand Equity - Advertising](https://brandequity.economictimes.indiatimes.com/news/research/advertising/makemytrip-blends-tamil-kolam-art-with-travel-deals-in-new-regional-campaign/136244942)
 
-### 9. FanCode wins FICCI’s Sports Broadcaster of the Year 2026, named India's Best App for Sports fans by Google Play [1 source]
-- **Topic:** `Business` | **Score:** `16.36` | **Published:** 2026-11-28 09:34 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/fancode-wins-ficci-s-sports-broadcaster-of-the-year-2026-named-indias-best-app-for-sports-fans-by-google-play-11795856880824.html)
+### 9. Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More [1 source]
+- **Topic:** `Startups` | **Score:** `15.69` | **Published:** 2026-11-28 11:21 UTC
+- **Coverage:** [Inc42](https://inc42.com/features/indian-listed-new-age-tech-company-tracker-market-cap-revenue-more/)
 
-### 10. IndiGo drops 10 international destinations in 2026: India's largest airline is cutting overseas flights; here’s why [1 source]
-- **Topic:** `Business` | **Score:** `16.3` | **Published:** 2026-11-28 09:00 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/indigo-drops-10-international-destinations-in-2026-indias-largest-airline-is-cutting-overseas-flights-here-s-why-11795856134529.html)
+### 10. Weather Tomorrow, Nov 29: IMD forecast for India [1 source]
+- **Topic:** `Business` | **Score:** `15.62` | **Published:** 2026-11-28 10:46 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/new-updates/weather-tomorrow-november-29-check-imd-forecast-for-delhi-bihar-tamil-nadu-uttarakhand-and-other-states/articleshow/136244552.cms)

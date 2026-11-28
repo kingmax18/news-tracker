@@ -1,158 +1,138 @@
 {
-  "generated_at": "2026-11-28 10:57:57 UTC",
+  "generated_at": "2026-11-28 19:11:06 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "Tata Sons files caveats in Bombay HC, SC ahead of November 30 board meet",
-      "score": 46.29,
-      "source_count": 3,
-      "published_at": "2026-11-28 06:55 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/tata-sons-files-caveats-in-bombay-hc-sc-ahead-of-possible-tata-trusts-appeal-over-board-meeting-all-about-the-row-11795846285289.html"
-        },
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/tata-sons-caveat-bombay-high-court-supreme-court-tata-trusts-board-meeting-126112800254_1.html"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/11/no-hc-relief-to-tata-trusts-on-plea-against-chandrasekaran-reappointment-nov-30-board-meet-on-"
-        }
-      ]
-    },
-    {
-      "title": "Adani may take stake in existing airline or back startup, says group CFO",
-      "score": 30.87,
+      "title": "Delhivery Takes Warburg Pincus, BII To Arbitration Over Ecom Express Deal",
+      "score": 29.32,
       "source_count": 2,
-      "published_at": "2026-11-28 08:30 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/we-wish-them-well-adani-group-cfo-on-tata-groups-ongoing-leadership-and-listing-row/articleshow/136225611.cms"
-        },
-        {
-          "name": "ET Brand Equity - Marketing",
-          "url": "https://brandequity.economictimes.indiatimes.com/news/marketing/adani-may-take-stake-in-existing-airline-or-back-startup-says-group-cfo/136242272"
-        }
-      ]
-    },
-    {
-      "title": "MediaNama This Week: Top 10 Stories (21 November – 27 November 2026)",
-      "score": 30.35,
-      "source_count": 2,
-      "published_at": "2026-11-28 03:30 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/11/startup-news-and-updates-daily-roundup-november-26-2026"
-        },
-        {
-          "name": "MediaNama",
-          "url": "https://www.medianama.com/2026/11/223-medianama-this-week-top-10-stories-21-november-27-november-2026/"
-        }
-      ]
-    },
-    {
-      "title": "Bisleri seeks FSSAI review over conflicting test results for Bengal batch",
-      "score": 29.61,
-      "source_count": 2,
-      "published_at": "2026-11-28 10:52 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/bisleri-contradicts-coliform-bacteria-findings-in-west-bengal-water-sample-seeks-fssai-review-what-did-company-say-11795858958639.html"
-        },
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/bisleri-fssai-review-coliform-bacteria-west-bengal-water-batch-126112800322_1.html"
-        }
-      ]
-    },
-    {
-      "title": "HDFC Bank UPI SMS alerts changing from January 1",
-      "score": 29.08,
-      "source_count": 2,
-      "published_at": "2026-11-28 05:47 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/wealth/save/hdfc-bank-upi-sms-alert-changes-from-january-1-2027-bank-wont-send-alerts-for-these-upi-transactions/articleshow/136239659.cms"
-        },
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/no-hdfc-bank-sms-alerts-for-upi-payments-up-to-500-from-1st-january-2027-heres-why-what-customers-should-know-11795787590342.html"
-        }
-      ]
-    },
-    {
-      "title": "How Kapiva Is Gearing Up On Its Growth Strategy As It Targets ₹1,000 Cr In Revenue",
-      "score": 17.54,
-      "source_count": 1,
-      "published_at": "2026-11-28 06:30 UTC",
+      "published_at": "2026-11-28 16:18 UTC",
       "topic": "startups",
       "sources": [
         {
           "name": "Inc42",
-          "url": "https://inc42.com/startups/how-kapiva-is-gearing-up-on-its-growth-strategy-as-it-targets-%e2%82%b91000-cr-in-revenue/"
+          "url": "https://inc42.com/buzz/delhivery-takes-warburg-pincus-bii-to-arbitration-over-ecom-express-deal/"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/11/delhivery-takes-ecom-express-sellers-to-arbitration-over-rs-5188-cr-claims"
         }
       ]
     },
     {
-      "title": "Groww's AI assistant can now place trades in more than 20 Indian languages",
-      "score": 16.45,
+      "title": "India's data centre expansion shifts to larger facilities: Knight Frank",
+      "score": 17.44,
       "source_count": 1,
-      "published_at": "2026-11-28 10:28 UTC",
+      "published_at": "2026-11-28 13:51 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/groww-gr1-ai-assistant-family-accounts-daily-sips-bond-trading-126112800514_1.html"
+          "url": "https://www.business-standard.com/industry/news/india-s-data-centre-expansion-shifts-to-larger-facilities-knight-frank-126112800762_1.html"
         }
       ]
     },
     {
-      "title": "Growth to remain resilient in Q3FY27, inflation faces upside risks: FinMin",
-      "score": 16.44,
+      "title": "India's last homes wait for a power connection",
+      "score": 16.34,
       "source_count": 1,
-      "published_at": "2026-11-28 10:24 UTC",
+      "published_at": "2026-11-28 17:39 UTC",
       "topic": "business",
       "sources": [
         {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/economy/news/finance-ministry-monthly-economic-review-november-2026-q3-growth-inflation-risks-126112800506_1.html"
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/industry/energy/power/centre-asks-states-to-ensure-power-connections-for-all-households-by-march-2027/articleshow/136252273.cms"
         }
       ]
     },
     {
-      "title": "FanCode wins FICCI’s Sports Broadcaster of the Year 2026, named India's Best App for Sports fans by Google Play",
-      "score": 16.36,
+      "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
+      "score": 16.18,
       "source_count": 1,
-      "published_at": "2026-11-28 09:34 UTC",
-      "topic": "business",
+      "published_at": "2026-11-28 16:04 UTC",
+      "topic": "tech",
       "sources": [
         {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/fancode-wins-ficci-s-sports-broadcaster-of-the-year-2026-named-indias-best-app-for-sports-fans-by-google-play-11795856880824.html"
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices"
         }
       ]
     },
     {
-      "title": "IndiGo drops 10 international destinations in 2026: India's largest airline is cutting overseas flights; here’s why",
-      "score": 16.3,
+      "title": "India beat China to take Women's Asian hockey crown",
+      "score": 16.17,
       "source_count": 1,
-      "published_at": "2026-11-28 09:00 UTC",
+      "published_at": "2026-11-28 16:02 UTC",
       "topic": "business",
       "sources": [
         {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/indigo-drops-10-international-destinations-in-2026-indias-largest-airline-is-cutting-overseas-flights-here-s-why-11795856134529.html"
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/sports/hockey/india-beat-china-3-1-to-clinch-third-straight-womens-asian-champions-trophy-hockey-title/articleshow/136250917.cms"
+        }
+      ]
+    },
+    {
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "score": 15.96,
+      "source_count": 1,
+      "published_at": "2026-11-28 14:00 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "TechCrunch - Startups",
+          "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+        }
+      ]
+    },
+    {
+      "title": "Last Rites, Booked in Advance: India’s New Funeral Business",
+      "score": 15.84,
+      "source_count": 1,
+      "published_at": "2026-11-28 12:52 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/last-rites-booked-in-advance-indias-new-funeral-business/"
+        }
+      ]
+    },
+    {
+      "title": "MakeMyTrip blends Tamil kolam art with travel deals in new regional campaign",
+      "score": 15.7,
+      "source_count": 1,
+      "published_at": "2026-11-28 11:30 UTC",
+      "topic": "marketing_and_branding",
+      "sources": [
+        {
+          "name": "ET Brand Equity - Advertising",
+          "url": "https://brandequity.economictimes.indiatimes.com/news/research/advertising/makemytrip-blends-tamil-kolam-art-with-travel-deals-in-new-regional-campaign/136244942"
+        }
+      ]
+    },
+    {
+      "title": "Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More",
+      "score": 15.69,
+      "source_count": 1,
+      "published_at": "2026-11-28 11:21 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/features/indian-listed-new-age-tech-company-tracker-market-cap-revenue-more/"
+        }
+      ]
+    },
+    {
+      "title": "Weather Tomorrow, Nov 29: IMD forecast for India",
+      "score": 15.62,
+      "source_count": 1,
+      "published_at": "2026-11-28 10:46 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/new-updates/weather-tomorrow-november-29-check-imd-forecast-for-delhi-bihar-tamil-nadu-uttarakhand-and-other-states/articleshow/136244552.cms"
         }
       ]
     }
