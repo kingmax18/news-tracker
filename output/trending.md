@@ -1,44 +1,44 @@
 # Daily Trending News Shortlist
-> **Generated on:** November 28, 2026 at 19:11 UTC | **Top Stories:** 10
+> **Generated on:** November 29, 2026 at 01:43 UTC | **Top Stories:** 10
 
 ---
 
-### 1. Delhivery Takes Warburg Pincus, BII To Arbitration Over Ecom Express Deal [2 sources]
-- **Topic:** `Startups` | **Score:** `29.32` | **Published:** 2026-11-28 16:18 UTC
-- **Coverage:** [Inc42](https://inc42.com/buzz/delhivery-takes-warburg-pincus-bii-to-arbitration-over-ecom-express-deal/) • [YourStory](https://yourstory.com/2026/11/delhivery-takes-ecom-express-sellers-to-arbitration-over-rs-5188-cr-claims)
+### 1. Hackers may unlock world's secrets. Is India ready? [1 source]
+- **Topic:** `Business` | **Score:** `16.39` | **Published:** 2026-11-29 00:38 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/company/corporate-trends/countdown-to-q-day-the-day-hackers-could-unlock-the-worlds-secrets-is-coming-is-india-ready/articleshow/136257868.cms)
 
-### 2. India's data centre expansion shifts to larger facilities: Knight Frank [1 source]
-- **Topic:** `Business` | **Score:** `17.44` | **Published:** 2026-11-28 13:51 UTC
-- **Coverage:** [Business Standard](https://www.business-standard.com/industry/news/india-s-data-centre-expansion-shifts-to-larger-facilities-knight-frank-126112800762_1.html)
+### 2. Trump-backed World Liberty crypto token falls around 50% overnight: What we know so far [1 source]
+- **Topic:** `Business` | **Score:** `14.95` | **Published:** 2026-11-29 01:13 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/trumpbacked-world-liberty-crypto-token-falls-around-50-overnight-what-we-know-so-far-11795914486833.html)
 
-### 3. India's last homes wait for a power connection [1 source]
-- **Topic:** `Business` | **Score:** `16.34` | **Published:** 2026-11-28 17:39 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/energy/power/centre-asks-states-to-ensure-power-connections-for-all-households-by-march-2027/articleshow/136252273.cms)
+### 3. US spent billions on Black Friday sale 2026 [1 source]
+- **Topic:** `Business` | **Score:** `14.94` | **Published:** 2026-11-29 01:09 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/international/business/us-shoppers-spent-billions-on-black-friday-while-seeking-wide-ranging-deals/articleshow/136258087.cms)
 
-### 4. Police reportedly turn water cannons on protesters outside Meta offices in India [1 source]
-- **Topic:** `Tech` | **Score:** `16.18` | **Published:** 2026-11-28 16:04 UTC
-- **Coverage:** [The Verge](https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices)
+### 4. Streetwear brand Hzy takes a different route to brand-building with street culture creators [1 source]
+- **Topic:** `Marketing And Branding` | **Score:** `14.91` | **Published:** 2026-11-28 10:30 UTC
+- **Coverage:** [ET Brand Equity - Advertising](https://brandequity.economictimes.indiatimes.com/news/research/advertising/streetwear-brand-hzy-takes-a-different-route-to-brand-building-with-street-culture-creators/136244035)
 
-### 5. India beat China to take Women's Asian hockey crown [1 source]
-- **Topic:** `Business` | **Score:** `16.17` | **Published:** 2026-11-28 16:02 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/sports/hockey/india-beat-china-3-1-to-clinch-third-straight-womens-asian-champions-trophy-hockey-title/articleshow/136250917.cms)
+### 5. Almost every great Black Friday deal is still available [1 source]
+- **Topic:** `Tech` | **Score:** `14.87` | **Published:** 2026-11-29 00:29 UTC
+- **Coverage:** [The Verge](https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas)
 
-### 6. Sakana AI’s CEO says its homegrown models are about more than Japan’s national security [1 source]
-- **Topic:** `Startups` | **Score:** `15.96` | **Published:** 2026-11-28 14:00 UTC
-- **Coverage:** [TechCrunch - Startups](https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/)
+### 6. Brazil’s Police Arrest Banker With Ties to Banco Master Case [1 source]
+- **Topic:** `Business` | **Score:** `14.84` | **Published:** 2026-11-29 00:12 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/brazils-police-arrest-banker-with-ties-to-banco-master-case-11795911127211.html)
 
-### 7. Last Rites, Booked in Advance: India’s New Funeral Business [1 source]
-- **Topic:** `Startups` | **Score:** `15.84` | **Published:** 2026-11-28 12:52 UTC
-- **Coverage:** [Inc42](https://inc42.com/buzz/last-rites-booked-in-advance-indias-new-funeral-business/)
+### 7. PM emphasises commitment to women's quota [1 source]
+- **Topic:** `Business` | **Score:** `14.82` | **Published:** 2026-11-29 00:00 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/politics-and-nation/pm-modi-emphasises-commitment-to-womens-quota-bill-introduction-in-lok-sabha-on-november-30/articleshow/136253858.cms)
 
-### 8. MakeMyTrip blends Tamil kolam art with travel deals in new regional campaign [1 source]
-- **Topic:** `Marketing And Branding` | **Score:** `15.7` | **Published:** 2026-11-28 11:30 UTC
-- **Coverage:** [ET Brand Equity - Advertising](https://brandequity.economictimes.indiatimes.com/news/research/advertising/makemytrip-blends-tamil-kolam-art-with-travel-deals-in-new-regional-campaign/136244942)
+### 8. Walmart's Chris Nicholas likely to visit India on 30 November as Flipkart's Krishnamurthy steps down | What we know [1 source]
+- **Topic:** `Business` | **Score:** `14.7` | **Published:** 2026-11-28 08:25 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/walmarts-chris-nicholas-likely-to-visit-india-on-30-november-as-flipkarts-krishnamurthy-steps-down-what-we-know-11795853815607.html)
 
-### 9. Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More [1 source]
-- **Topic:** `Startups` | **Score:** `15.69` | **Published:** 2026-11-28 11:21 UTC
-- **Coverage:** [Inc42](https://inc42.com/features/indian-listed-new-age-tech-company-tracker-market-cap-revenue-more/)
+### 9. Sisley re-enters India with GSSBB, eyes India as its top 10 market in 10 years [1 source]
+- **Topic:** `Marketing And Branding` | **Score:** `14.66` | **Published:** 2026-11-28 08:04 UTC
+- **Coverage:** [ET Brand Equity - Marketing](https://brandequity.economictimes.indiatimes.com/news/marketing/sisley-re-enters-india-with-gssbb-eyes-india-as-its-top-10-market-in-10-years/136239512)
 
-### 10. Weather Tomorrow, Nov 29: IMD forecast for India [1 source]
-- **Topic:** `Business` | **Score:** `15.62` | **Published:** 2026-11-28 10:46 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/new-updates/weather-tomorrow-november-29-check-imd-forecast-for-delhi-bihar-tamil-nadu-uttarakhand-and-other-states/articleshow/136244552.cms)
+### 10. Personal AI Agents Are Coming: Who Owns The Customer Now? [1 source]
+- **Topic:** `Startups` | **Score:** `14.63` | **Published:** 2026-11-28 07:46 UTC
+- **Coverage:** [Inc42](https://inc42.com/features/personal-ai-agents-are-coming-who-owns-the-customer-now/)

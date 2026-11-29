@@ -1,138 +1,134 @@
 {
-  "generated_at": "2026-11-28 19:11:06 UTC",
+  "generated_at": "2026-11-29 01:43:48 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "Delhivery Takes Warburg Pincus, BII To Arbitration Over Ecom Express Deal",
-      "score": 29.32,
-      "source_count": 2,
-      "published_at": "2026-11-28 16:18 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/delhivery-takes-warburg-pincus-bii-to-arbitration-over-ecom-express-deal/"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/11/delhivery-takes-ecom-express-sellers-to-arbitration-over-rs-5188-cr-claims"
-        }
-      ]
-    },
-    {
-      "title": "India's data centre expansion shifts to larger facilities: Knight Frank",
-      "score": 17.44,
+      "title": "Hackers may unlock world's secrets. Is India ready?",
+      "score": 16.39,
       "source_count": 1,
-      "published_at": "2026-11-28 13:51 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/industry/news/india-s-data-centre-expansion-shifts-to-larger-facilities-knight-frank-126112800762_1.html"
-        }
-      ]
-    },
-    {
-      "title": "India's last homes wait for a power connection",
-      "score": 16.34,
-      "source_count": 1,
-      "published_at": "2026-11-28 17:39 UTC",
+      "published_at": "2026-11-29 00:38 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/energy/power/centre-asks-states-to-ensure-power-connections-for-all-households-by-march-2027/articleshow/136252273.cms"
+          "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/countdown-to-q-day-the-day-hackers-could-unlock-the-worlds-secrets-is-coming-is-india-ready/articleshow/136257868.cms"
         }
       ]
     },
     {
-      "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
-      "score": 16.18,
+      "title": "Trump-backed World Liberty crypto token falls around 50% overnight: What we know so far",
+      "score": 14.95,
       "source_count": 1,
-      "published_at": "2026-11-28 16:04 UTC",
-      "topic": "tech",
+      "published_at": "2026-11-29 01:13 UTC",
+      "topic": "business",
       "sources": [
         {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices"
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/trumpbacked-world-liberty-crypto-token-falls-around-50-overnight-what-we-know-so-far-11795914486833.html"
         }
       ]
     },
     {
-      "title": "India beat China to take Women's Asian hockey crown",
-      "score": 16.17,
+      "title": "US spent billions on Black Friday sale 2026",
+      "score": 14.94,
       "source_count": 1,
-      "published_at": "2026-11-28 16:02 UTC",
+      "published_at": "2026-11-29 01:09 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/sports/hockey/india-beat-china-3-1-to-clinch-third-straight-womens-asian-champions-trophy-hockey-title/articleshow/136250917.cms"
+          "url": "https://economictimes.indiatimes.com/news/international/business/us-shoppers-spent-billions-on-black-friday-while-seeking-wide-ranging-deals/articleshow/136258087.cms"
         }
       ]
     },
     {
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "score": 15.96,
+      "title": "Streetwear brand Hzy takes a different route to brand-building with street culture creators",
+      "score": 14.91,
       "source_count": 1,
-      "published_at": "2026-11-28 14:00 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "TechCrunch - Startups",
-          "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
-        }
-      ]
-    },
-    {
-      "title": "Last Rites, Booked in Advance: India’s New Funeral Business",
-      "score": 15.84,
-      "source_count": 1,
-      "published_at": "2026-11-28 12:52 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/last-rites-booked-in-advance-indias-new-funeral-business/"
-        }
-      ]
-    },
-    {
-      "title": "MakeMyTrip blends Tamil kolam art with travel deals in new regional campaign",
-      "score": 15.7,
-      "source_count": 1,
-      "published_at": "2026-11-28 11:30 UTC",
+      "published_at": "2026-11-28 10:30 UTC",
       "topic": "marketing_and_branding",
       "sources": [
         {
           "name": "ET Brand Equity - Advertising",
-          "url": "https://brandequity.economictimes.indiatimes.com/news/research/advertising/makemytrip-blends-tamil-kolam-art-with-travel-deals-in-new-regional-campaign/136244942"
+          "url": "https://brandequity.economictimes.indiatimes.com/news/research/advertising/streetwear-brand-hzy-takes-a-different-route-to-brand-building-with-street-culture-creators/136244035"
         }
       ]
     },
     {
-      "title": "Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More",
-      "score": 15.69,
+      "title": "Almost every great Black Friday deal is still available",
+      "score": 14.87,
       "source_count": 1,
-      "published_at": "2026-11-28 11:21 UTC",
-      "topic": "startups",
+      "published_at": "2026-11-29 00:29 UTC",
+      "topic": "tech",
       "sources": [
         {
-          "name": "Inc42",
-          "url": "https://inc42.com/features/indian-listed-new-age-tech-company-tracker-market-cap-revenue-more/"
+          "name": "The Verge",
+          "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas"
         }
       ]
     },
     {
-      "title": "Weather Tomorrow, Nov 29: IMD forecast for India",
-      "score": 15.62,
+      "title": "Brazil’s Police Arrest Banker With Ties to Banco Master Case",
+      "score": 14.84,
       "source_count": 1,
-      "published_at": "2026-11-28 10:46 UTC",
+      "published_at": "2026-11-29 00:12 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/brazils-police-arrest-banker-with-ties-to-banco-master-case-11795911127211.html"
+        }
+      ]
+    },
+    {
+      "title": "PM emphasises commitment to women's quota",
+      "score": 14.82,
+      "source_count": 1,
+      "published_at": "2026-11-29 00:00 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/new-updates/weather-tomorrow-november-29-check-imd-forecast-for-delhi-bihar-tamil-nadu-uttarakhand-and-other-states/articleshow/136244552.cms"
+          "url": "https://economictimes.indiatimes.com/news/politics-and-nation/pm-modi-emphasises-commitment-to-womens-quota-bill-introduction-in-lok-sabha-on-november-30/articleshow/136253858.cms"
+        }
+      ]
+    },
+    {
+      "title": "Walmart's Chris Nicholas likely to visit India on 30 November as Flipkart's Krishnamurthy steps down | What we know",
+      "score": 14.7,
+      "source_count": 1,
+      "published_at": "2026-11-28 08:25 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/walmarts-chris-nicholas-likely-to-visit-india-on-30-november-as-flipkarts-krishnamurthy-steps-down-what-we-know-11795853815607.html"
+        }
+      ]
+    },
+    {
+      "title": "Sisley re-enters India with GSSBB, eyes India as its top 10 market in 10 years",
+      "score": 14.66,
+      "source_count": 1,
+      "published_at": "2026-11-28 08:04 UTC",
+      "topic": "marketing_and_branding",
+      "sources": [
+        {
+          "name": "ET Brand Equity - Marketing",
+          "url": "https://brandequity.economictimes.indiatimes.com/news/marketing/sisley-re-enters-india-with-gssbb-eyes-india-as-its-top-10-market-in-10-years/136239512"
+        }
+      ]
+    },
+    {
+      "title": "Personal AI Agents Are Coming: Who Owns The Customer Now?",
+      "score": 14.63,
+      "source_count": 1,
+      "published_at": "2026-11-28 07:46 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/features/personal-ai-agents-are-coming-who-owns-the-customer-now/"
         }
       ]
     }
