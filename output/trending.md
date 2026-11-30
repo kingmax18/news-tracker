@@ -1,44 +1,44 @@
 # Daily Trending News Shortlist
-> **Generated on:** November 30, 2026 at 02:16 UTC | **Top Stories:** 10
+> **Generated on:** November 30, 2026 at 12:27 UTC | **Top Stories:** 10
 
 ---
 
-### 1. Centre to table key Bills linked to delimitation, women's quota in LS today [2 sources]
-- **Topic:** `Business` | **Score:** `29.6` | **Published:** 2026-11-30 02:02 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/india/centre-to-introduce-constitution-132nd-amendment-bill-tied-to-delimitation-womens-quota-in-lok-sabha-today/articleshow/136278694.cms) • [Business Standard](https://www.business-standard.com/india-news/centre-to-table-key-bills-linked-to-delimitation-women-s-quota-in-ls-today-126113000058_1.html)
+### 1. Accel-Backed Vibe Coding Startup Rocket To Shut Down On December 31 [3 sources]
+- **Topic:** `Business` | **Score:** `50.46` | **Published:** 2026-11-30 05:13 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/indian-vibe-coding-startup-rocket-to-shut-down-on-december-31-after-funding-plans-collapse-what-happened-11796008669475.html) • [Inc42](https://inc42.com/buzz/accel-backed-vibe-coding-startup-rocket-to-shut-down-on-december-31/) • [YourStory](https://yourstory.com/2026/11/ai-app-builder-rocketnew-to-shut-down-december-31)
 
-### 2. SpaceX denies report of Iran using Starlink against US [2 sources]
-- **Topic:** `Business` | **Score:** `29.54` | **Published:** 2026-11-30 01:27 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/international/world-news/spacex-denies-report-of-iran-using-starlink-against-us/articleshow/136273629.cms) • [Livemint - Companies & Markets](https://www.livemint.com/companies/news/elon-musks-spacex-rejects-report-that-iran-used-starlink-to-target-us-troops-calls-it-patently-false-seeks-apology-11796001426601.html)
+### 2. 7.9% Q2 GDP growth reinforces India's position as a global bright spot: PM [2 sources]
+- **Topic:** `Business` | **Score:** `32.54` | **Published:** 2026-11-30 11:41 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/india/india-remains-a-global-bright-spot-pm-modi-hails-7-9-gdp-growth-in-q2-fy27/articleshow/136293866.cms) • [Business Standard](https://www.business-standard.com/economy/news/momentous-7-9-q2-gdp-growth-shows-india-scaling-new-heights-pm-modi-126113000856_1.html)
 
-### 3. Noel Tata’s proposals on SP Group and merger top Tata Sons agenda [2 sources]
-- **Topic:** `Business` | **Score:** `29.41` | **Published:** 2026-11-30 00:15 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/noel-tata-s-proposals-on-sp-group-and-merger-top-tata-sons-agenda-11795957321261.html) • [Business Standard](https://www.business-standard.com/companies/news/sp-group-presses-for-25-000-crore-buyback-rejects-tata-sons-capital-reset-126112900758_1.html)
+### 3. Peak XV’s Mohit Bhatnagar, Rohit Bhagat Resign From Meesho’s Board [2 sources]
+- **Topic:** `Startups` | **Score:** `29.5` | **Published:** 2026-11-30 11:15 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/peak-xvs-mohit-bhatnagar-rohit-bhagat-resign-from-meeshos-board/) • [YourStory](https://yourstory.com/2026/11/two-independent-directors-resign-from-meesho-board)
 
-### 4. Agilent bets on India's shift to biologics to drive next phase of growth [1 source]
-- **Topic:** `Business` | **Score:** `16.76` | **Published:** 2026-11-29 14:24 UTC
-- **Coverage:** [Business Standard](https://www.business-standard.com/companies/news/agilent-bets-on-india-s-shift-to-biologics-to-drive-next-phase-of-growth-126112900619_1.html)
+### 4. Jensen Huang scheduled to testify before Congress this week [2 sources]
+- **Topic:** `Business` | **Score:** `29.4` | **Published:** 2026-11-30 10:17 UTC
+- **Coverage:** [BBC News - Business](https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss) • [The Verge](https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week)
 
-### 5. Astrobase Space Technologies raises $75 million in Series A funding [1 source]
-- **Topic:** `Business` | **Score:** `16.35` | **Published:** 2026-11-30 00:50 UTC
-- **Coverage:** [Business Standard](https://www.business-standard.com/companies/start-ups/astrobase-space-technologies-raises-75-million-in-series-a-funding-126112900436_1.html)
+### 5. TVS family dispute: Lakshmi Venu gets HC nod to sue brother Sudarshan [2 sources]
+- **Topic:** `Business` | **Score:** `29.09` | **Published:** 2026-11-30 07:19 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/madras-hc-clears-way-for-lakshmi-venu-suit-over-family-assets-tvs-family-dispute-11796017293410.html) • [Business Standard](https://www.business-standard.com/companies/news/tvs-family-dispute-lakshmi-venu-gets-madras-high-court-nod-to-sue-sudarshan-126113000406_1.html)
 
-### 6. 50-bps RBI hike on the cards? Inflation and growth fuel debate [1 source]
-- **Topic:** `Business` | **Score:** `16.26` | **Published:** 2026-11-30 00:00 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/economy/policy/experts-poll-majority-feels-rbi-to-tighten-repo-by-25-bps-some-expect-50-bps-hike/articleshow/136265066.cms)
+### 6. Astrobase Space Technologies raises $75M in Series A led by Peak XV [2 sources]
+- **Topic:** `Business` | **Score:** `28.86` | **Published:** 2026-11-30 05:06 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/start-ups/astrobase-space-technologies-raises-75-million-series-a-rocket-engine-manufacturing-11795928239929.html) • [YourStory](https://yourstory.com/2026/11/astrobase-space-technologies-raises-75m-series-a-led-by-peak-xv)
 
-### 7. India’s Astrobase raises $75M to build SpaceX-style reusable rockets [1 source]
-- **Topic:** `Startups` | **Score:** `16.26` | **Published:** 2026-11-30 00:00 UTC
-- **Coverage:** [TechCrunch - Startups](https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/)
+### 7. Cars24 Eyes Enterprise AI Revenue With Launch Of Six Specialised Models [1 source]
+- **Topic:** `Startups` | **Score:** `19.31` | **Published:** 2026-11-30 10:35 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/cars24-eyes-enterprise-ai-revenue-with-launch-of-six-specialised/)
 
-### 8. Ripik.ai raises $14 mn to take its factory vision AI into robotics [1 source]
-- **Topic:** `Business` | **Score:** `16.22` | **Published:** 2026-11-29 23:34 UTC
-- **Coverage:** [Business Standard](https://www.business-standard.com/companies/start-ups/companies-start-ups-ripik-ai-raises-14-million-series-b-gaja-capital-industrial-ai-robotics-126112900349_1.html)
+### 8. Devotional startup AppsForBharat clocks Rs 129 cr revenue in FY26 [1 source]
+- **Topic:** `Tech` | **Score:** `17.89` | **Published:** 2026-11-30 11:25 UTC
+- **Coverage:** [MediaNama](https://www.medianama.com/2026/11/223-devotional-startup-appsforbharat-revenue-fy26/)
 
-### 9. Netflix to skip India release of Pakistani show [1 source]
-- **Topic:** `Business` | **Score:** `15.84` | **Published:** 2026-11-29 19:56 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/industry/netflix-to-skip-india-release-of-pakistani-show-after-mib-order/articleshow/136275129.cms)
+### 9. Horlicks and Divo launch Mad Twists recipe series on The Mad Chef India [1 source]
+- **Topic:** `Marketing And Branding` | **Score:** `17.87` | **Published:** 2026-11-30 11:12 UTC
+- **Coverage:** [ET Brand Equity - Advertising](https://brandequity.economictimes.indiatimes.com/news/research/advertising/horlicks-and-divo-launch-mad-twists-recipe-series-on-the-mad-chef-india/136291892)
 
-### 10. AI skills rewrite fresher salary equation [1 source]
-- **Topic:** `Business` | **Score:** `15.81` | **Published:** 2026-11-29 19:38 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/jobs/fresher/ai-skills-rewrite-fresher-salary-equation/articleshow/136275230.cms)
+### 10. Building trust in every connection: How AI is making real-time digital interactions safer in India [1 source]
+- **Topic:** `Startups` | **Score:** `17.82` | **Published:** 2026-11-30 10:44 UTC
+- **Coverage:** [YourStory](https://yourstory.com/2026/11/building-trust-every-connection-how-ai-making-real-time-digital-interactions-safer-india)
