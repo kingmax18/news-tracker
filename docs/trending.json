@@ -1,150 +1,146 @@
 {
-  "generated_at": "2026-11-29 19:35:39 UTC",
+  "generated_at": "2026-11-30 02:16:38 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "Tata Steel board to weigh changes to APL Apollo deal; open offer extended",
-      "score": 46.4,
-      "source_count": 3,
-      "published_at": "2026-11-29 16:34 UTC",
+      "title": "Centre to table key Bills linked to delimitation, women's quota in LS today",
+      "score": 29.6,
+      "source_count": 2,
+      "published_at": "2026-11-30 02:02 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/steel/tata-steel-board-to-meet-on-december-1-to-discuss-shareholders-feedback-on-apl-apollo-deal/articleshow/136271638.cms"
-        },
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/tata-steel-board-to-weigh-changes-to-apl-apollo-deal-open-offer-extended-11795968567282.html"
+          "url": "https://economictimes.indiatimes.com/news/india/centre-to-introduce-constitution-132nd-amendment-bill-tied-to-delimitation-womens-quota-in-lok-sabha-today/articleshow/136278694.cms"
         },
         {
           "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/tata-steel-board-to-meet-on-december-1-amid-concerns-over-apl-apollo-deal-126112900770_1.html"
+          "url": "https://www.business-standard.com/india-news/centre-to-table-key-bills-linked-to-delimitation-women-s-quota-in-ls-today-126113000058_1.html"
         }
       ]
     },
     {
-      "title": "Exclusive: BAT to sell entire 6.3% stake in ITC Hotels in $246 mn deal",
-      "score": 46.21,
-      "source_count": 3,
-      "published_at": "2026-11-29 14:47 UTC",
+      "title": "SpaceX denies report of Iran using Starlink against US",
+      "score": 29.54,
+      "source_count": 2,
+      "published_at": "2026-11-30 01:27 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/cons-products/tobacco/bat-to-exit-itc-hotels-in-a-246-mn-deal/articleshow/136265277.cms"
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/spacex-denies-report-of-iran-using-starlink-against-us/articleshow/136273629.cms"
         },
         {
           "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/bat-to-sell-entire-stake-in-itc-hotels-246-million-block-deal-11795939382059.html"
-        },
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/bat-to-sell-6-3-stake-in-itc-hotels-via-block-deal-worth-2-288-crore-126112900659_1.html"
+          "url": "https://www.livemint.com/companies/news/elon-musks-spacex-rejects-report-that-iran-used-starlink-to-target-us-troops-calls-it-patently-false-seeks-apology-11796001426601.html"
         }
       ]
     },
     {
-      "title": "Who is Sam Liang? The man behind AI startup Otter.ai that generates $100 million in revenue",
-      "score": 19.3,
+      "title": "Noel Tata’s proposals on SP Group and merger top Tata Sons agenda",
+      "score": 29.41,
+      "source_count": 2,
+      "published_at": "2026-11-30 00:15 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/noel-tata-s-proposals-on-sp-group-and-merger-top-tata-sons-agenda-11795957321261.html"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/companies/news/sp-group-presses-for-25-000-crore-buyback-rejects-tata-sons-capital-reset-126112900758_1.html"
+        }
+      ]
+    },
+    {
+      "title": "Agilent bets on India's shift to biologics to drive next phase of growth",
+      "score": 16.76,
       "source_count": 1,
-      "published_at": "2026-11-29 17:39 UTC",
+      "published_at": "2026-11-29 14:24 UTC",
       "topic": "business",
       "sources": [
         {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/people/who-is-sam-liang-the-man-behind-ai-startup-otter-ai-that-generates-100-million-in-revenue-11795971604231.html"
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/companies/news/agilent-bets-on-india-s-shift-to-biologics-to-drive-next-phase-of-growth-126112900619_1.html"
         }
       ]
     },
     {
-      "title": "More MPs, but where is urban India's voice?",
+      "title": "Astrobase Space Technologies raises $75 million in Series A funding",
       "score": 16.35,
       "source_count": 1,
-      "published_at": "2026-11-29 18:08 UTC",
+      "published_at": "2026-11-30 00:50 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/companies/start-ups/astrobase-space-technologies-raises-75-million-in-series-a-funding-126112900436_1.html"
+        }
+      ]
+    },
+    {
+      "title": "50-bps RBI hike on the cards? Inflation and growth fuel debate",
+      "score": 16.26,
+      "source_count": 1,
+      "published_at": "2026-11-30 00:00 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/opinion/et-editorial/indias-urban-growth-story-is-missing-political-representation/articleshow/136273702.cms"
+          "url": "https://economictimes.indiatimes.com/news/economy/policy/experts-poll-majority-feels-rbi-to-tighten-repo-by-25-bps-some-expect-50-bps-hike/articleshow/136265066.cms"
         }
       ]
     },
     {
-      "title": "India's big Parliament reset faces the equality test",
-      "score": 16.29,
+      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "score": 16.26,
       "source_count": 1,
-      "published_at": "2026-11-29 17:35 UTC",
+      "published_at": "2026-11-30 00:00 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "TechCrunch - Startups",
+          "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/"
+        }
+      ]
+    },
+    {
+      "title": "Ripik.ai raises $14 mn to take its factory vision AI into robotics",
+      "score": 16.22,
+      "source_count": 1,
+      "published_at": "2026-11-29 23:34 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/companies/start-ups/companies-start-ups-ripik-ai-raises-14-million-series-b-gaja-capital-industrial-ai-robotics-126112900349_1.html"
+        }
+      ]
+    },
+    {
+      "title": "Netflix to skip India release of Pakistani show",
+      "score": 15.84,
+      "source_count": 1,
+      "published_at": "2026-11-29 19:56 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/opinion/et-commentary/the-real-measure-of-parliamentary-reform-is-who-gets-represented/articleshow/136272820.cms"
+          "url": "https://economictimes.indiatimes.com/news/industry/netflix-to-skip-india-release-of-pakistani-show-after-mib-order/articleshow/136275129.cms"
         }
       ]
     },
     {
-      "title": "Cars24’s AI venture Deployment Inc. explores $5-20 million external fundraise",
-      "score": 15.99,
+      "title": "AI skills rewrite fresher salary equation",
+      "score": 15.81,
       "source_count": 1,
-      "published_at": "2026-11-29 14:43 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/cars24-fundraise-ai-venture-deployment-inc-11795956262671.html"
-        }
-      ]
-    },
-    {
-      "title": "Tur to chana, India's dal bill is getting bigger",
-      "score": 15.93,
-      "source_count": 1,
-      "published_at": "2026-11-29 14:07 UTC",
+      "published_at": "2026-11-29 19:38 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/economy/agriculture/your-dal-just-got-costlier-tur-urad-gram-prices-surge-up-to-19-in-a-year-as-supply-crunch-bites/articleshow/136268885.cms"
-        }
-      ]
-    },
-    {
-      "title": "Greaves Electric considers capacity expansion for Ampere as sales rise",
-      "score": 15.91,
-      "source_count": 1,
-      "published_at": "2026-11-29 13:57 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/11/greaves-electric-considers-capacity-expansion-for-ampere-as-sales-rise"
-        }
-      ]
-    },
-    {
-      "title": "Bertelsmann India Investments bullish on domestic IPOs; eyes around six deals a year",
-      "score": 15.74,
-      "source_count": 1,
-      "published_at": "2026-11-29 12:17 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/11/-bertelsmann-india-investments-bullish-on-domestic-ipos-eyes-around-6-deals-a-year-"
-        }
-      ]
-    },
-    {
-      "title": "IKEA aims to double production in India in next 5 years; increase furniture manufacturing",
-      "score": 15.73,
-      "source_count": 1,
-      "published_at": "2026-11-29 12:10 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/11/ikea-double-production-india-next-5-years-increase-furniture-manufacturing"
+          "url": "https://economictimes.indiatimes.com/jobs/fresher/ai-skills-rewrite-fresher-salary-equation/articleshow/136275230.cms"
         }
       ]
     }

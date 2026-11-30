@@ -1,44 +1,44 @@
 # Daily Trending News Shortlist
-> **Generated on:** November 29, 2026 at 19:35 UTC | **Top Stories:** 10
+> **Generated on:** November 30, 2026 at 02:16 UTC | **Top Stories:** 10
 
 ---
 
-### 1. Tata Steel board to weigh changes to APL Apollo deal; open offer extended [3 sources]
-- **Topic:** `Business` | **Score:** `46.4` | **Published:** 2026-11-29 16:34 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/indl-goods/svs/steel/tata-steel-board-to-meet-on-december-1-to-discuss-shareholders-feedback-on-apl-apollo-deal/articleshow/136271638.cms) • [Livemint - Companies & Markets](https://www.livemint.com/companies/news/tata-steel-board-to-weigh-changes-to-apl-apollo-deal-open-offer-extended-11795968567282.html) • [Business Standard](https://www.business-standard.com/companies/news/tata-steel-board-to-meet-on-december-1-amid-concerns-over-apl-apollo-deal-126112900770_1.html)
+### 1. Centre to table key Bills linked to delimitation, women's quota in LS today [2 sources]
+- **Topic:** `Business` | **Score:** `29.6` | **Published:** 2026-11-30 02:02 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/india/centre-to-introduce-constitution-132nd-amendment-bill-tied-to-delimitation-womens-quota-in-lok-sabha-today/articleshow/136278694.cms) • [Business Standard](https://www.business-standard.com/india-news/centre-to-table-key-bills-linked-to-delimitation-women-s-quota-in-ls-today-126113000058_1.html)
 
-### 2. Exclusive: BAT to sell entire 6.3% stake in ITC Hotels in $246 mn deal [3 sources]
-- **Topic:** `Business` | **Score:** `46.21` | **Published:** 2026-11-29 14:47 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/cons-products/tobacco/bat-to-exit-itc-hotels-in-a-246-mn-deal/articleshow/136265277.cms) • [Livemint - Companies & Markets](https://www.livemint.com/companies/news/bat-to-sell-entire-stake-in-itc-hotels-246-million-block-deal-11795939382059.html) • [Business Standard](https://www.business-standard.com/companies/news/bat-to-sell-6-3-stake-in-itc-hotels-via-block-deal-worth-2-288-crore-126112900659_1.html)
+### 2. SpaceX denies report of Iran using Starlink against US [2 sources]
+- **Topic:** `Business` | **Score:** `29.54` | **Published:** 2026-11-30 01:27 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/international/world-news/spacex-denies-report-of-iran-using-starlink-against-us/articleshow/136273629.cms) • [Livemint - Companies & Markets](https://www.livemint.com/companies/news/elon-musks-spacex-rejects-report-that-iran-used-starlink-to-target-us-troops-calls-it-patently-false-seeks-apology-11796001426601.html)
 
-### 3. Who is Sam Liang? The man behind AI startup Otter.ai that generates $100 million in revenue [1 source]
-- **Topic:** `Business` | **Score:** `19.3` | **Published:** 2026-11-29 17:39 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/people/who-is-sam-liang-the-man-behind-ai-startup-otter-ai-that-generates-100-million-in-revenue-11795971604231.html)
+### 3. Noel Tata’s proposals on SP Group and merger top Tata Sons agenda [2 sources]
+- **Topic:** `Business` | **Score:** `29.41` | **Published:** 2026-11-30 00:15 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/noel-tata-s-proposals-on-sp-group-and-merger-top-tata-sons-agenda-11795957321261.html) • [Business Standard](https://www.business-standard.com/companies/news/sp-group-presses-for-25-000-crore-buyback-rejects-tata-sons-capital-reset-126112900758_1.html)
 
-### 4. More MPs, but where is urban India's voice? [1 source]
-- **Topic:** `Business` | **Score:** `16.35` | **Published:** 2026-11-29 18:08 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/opinion/et-editorial/indias-urban-growth-story-is-missing-political-representation/articleshow/136273702.cms)
+### 4. Agilent bets on India's shift to biologics to drive next phase of growth [1 source]
+- **Topic:** `Business` | **Score:** `16.76` | **Published:** 2026-11-29 14:24 UTC
+- **Coverage:** [Business Standard](https://www.business-standard.com/companies/news/agilent-bets-on-india-s-shift-to-biologics-to-drive-next-phase-of-growth-126112900619_1.html)
 
-### 5. India's big Parliament reset faces the equality test [1 source]
-- **Topic:** `Business` | **Score:** `16.29` | **Published:** 2026-11-29 17:35 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/opinion/et-commentary/the-real-measure-of-parliamentary-reform-is-who-gets-represented/articleshow/136272820.cms)
+### 5. Astrobase Space Technologies raises $75 million in Series A funding [1 source]
+- **Topic:** `Business` | **Score:** `16.35` | **Published:** 2026-11-30 00:50 UTC
+- **Coverage:** [Business Standard](https://www.business-standard.com/companies/start-ups/astrobase-space-technologies-raises-75-million-in-series-a-funding-126112900436_1.html)
 
-### 6. Cars24’s AI venture Deployment Inc. explores $5-20 million external fundraise [1 source]
-- **Topic:** `Business` | **Score:** `15.99` | **Published:** 2026-11-29 14:43 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/cars24-fundraise-ai-venture-deployment-inc-11795956262671.html)
+### 6. 50-bps RBI hike on the cards? Inflation and growth fuel debate [1 source]
+- **Topic:** `Business` | **Score:** `16.26` | **Published:** 2026-11-30 00:00 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/economy/policy/experts-poll-majority-feels-rbi-to-tighten-repo-by-25-bps-some-expect-50-bps-hike/articleshow/136265066.cms)
 
-### 7. Tur to chana, India's dal bill is getting bigger [1 source]
-- **Topic:** `Business` | **Score:** `15.93` | **Published:** 2026-11-29 14:07 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/economy/agriculture/your-dal-just-got-costlier-tur-urad-gram-prices-surge-up-to-19-in-a-year-as-supply-crunch-bites/articleshow/136268885.cms)
+### 7. India’s Astrobase raises $75M to build SpaceX-style reusable rockets [1 source]
+- **Topic:** `Startups` | **Score:** `16.26` | **Published:** 2026-11-30 00:00 UTC
+- **Coverage:** [TechCrunch - Startups](https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/)
 
-### 8. Greaves Electric considers capacity expansion for Ampere as sales rise [1 source]
-- **Topic:** `Startups` | **Score:** `15.91` | **Published:** 2026-11-29 13:57 UTC
-- **Coverage:** [YourStory](https://yourstory.com/2026/11/greaves-electric-considers-capacity-expansion-for-ampere-as-sales-rise)
+### 8. Ripik.ai raises $14 mn to take its factory vision AI into robotics [1 source]
+- **Topic:** `Business` | **Score:** `16.22` | **Published:** 2026-11-29 23:34 UTC
+- **Coverage:** [Business Standard](https://www.business-standard.com/companies/start-ups/companies-start-ups-ripik-ai-raises-14-million-series-b-gaja-capital-industrial-ai-robotics-126112900349_1.html)
 
-### 9. Bertelsmann India Investments bullish on domestic IPOs; eyes around six deals a year [1 source]
-- **Topic:** `Startups` | **Score:** `15.74` | **Published:** 2026-11-29 12:17 UTC
-- **Coverage:** [YourStory](https://yourstory.com/2026/11/-bertelsmann-india-investments-bullish-on-domestic-ipos-eyes-around-6-deals-a-year-)
+### 9. Netflix to skip India release of Pakistani show [1 source]
+- **Topic:** `Business` | **Score:** `15.84` | **Published:** 2026-11-29 19:56 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/industry/netflix-to-skip-india-release-of-pakistani-show-after-mib-order/articleshow/136275129.cms)
 
-### 10. IKEA aims to double production in India in next 5 years; increase furniture manufacturing [1 source]
-- **Topic:** `Startups` | **Score:** `15.73` | **Published:** 2026-11-29 12:10 UTC
-- **Coverage:** [YourStory](https://yourstory.com/2026/11/ikea-double-production-india-next-5-years-increase-furniture-manufacturing)
+### 10. AI skills rewrite fresher salary equation [1 source]
+- **Topic:** `Business` | **Score:** `15.81` | **Published:** 2026-11-29 19:38 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/jobs/fresher/ai-skills-rewrite-fresher-salary-equation/articleshow/136275230.cms)
