@@ -1,162 +1,166 @@
 {
-  "generated_at": "2026-11-30 12:27:54 UTC",
+  "generated_at": "2026-12-01 05:15:18 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "Accel-Backed Vibe Coding Startup Rocket To Shut Down On December 31",
-      "score": 50.46,
-      "source_count": 3,
-      "published_at": "2026-11-30 05:13 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/indian-vibe-coding-startup-rocket-to-shut-down-on-december-31-after-funding-plans-collapse-what-happened-11796008669475.html"
-        },
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/accel-backed-vibe-coding-startup-rocket-to-shut-down-on-december-31/"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/11/ai-app-builder-rocketnew-to-shut-down-december-31"
-        }
-      ]
-    },
-    {
-      "title": "7.9% Q2 GDP growth reinforces India's position as a global bright spot: PM",
-      "score": 32.54,
-      "source_count": 2,
-      "published_at": "2026-11-30 11:41 UTC",
+      "title": "Tata Sons Said to Approve Going Public Amid Tata Trusts Lawsuit",
+      "score": 65.36,
+      "source_count": 4,
+      "published_at": "2026-12-01 02:38 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/india/india-remains-a-global-bright-spot-pm-modi-hails-7-9-gdp-growth-in-q2-fy27/articleshow/136293866.cms"
+          "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-sons-ipo-plan-likely-clears-board-hurdle-but-noel-tata-remains-firmly-opposed/articleshow/136290644.cms"
+        },
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/tata-sons-board-approves-listing-plan-despite-noel-tata-s-opposition-amid-escalating-legal-battle-11796037935077.html"
         },
         {
           "name": "Business Standard",
-          "url": "https://www.business-standard.com/economy/news/momentous-7-9-q2-gdp-growth-shows-india-scaling-new-heights-pm-modi-126113000856_1.html"
-        }
-      ]
-    },
-    {
-      "title": "Peak XV’s Mohit Bhatnagar, Rohit Bhagat Resign From Meesho’s Board",
-      "score": 29.5,
-      "source_count": 2,
-      "published_at": "2026-11-30 11:15 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/peak-xvs-mohit-bhatnagar-rohit-bhagat-resign-from-meeshos-board/"
+          "url": "https://www.business-standard.com/companies/news/tata-sons-tata-trusts-board-powers-chandrasekaran-reappointment-legal-dispute-126120100102_1.html"
         },
         {
           "name": "YourStory",
-          "url": "https://yourstory.com/2026/11/two-independent-directors-resign-from-meesho-board"
+          "url": "https://yourstory.com/2026/11/tata-sons-board-backs-listing-amid-tata-trusts-opposition"
         }
       ]
     },
     {
-      "title": "Jensen Huang scheduled to testify before Congress this week",
-      "score": 29.4,
+      "title": "Anthropic delays the training of its latest AI model over safety concerns",
+      "score": 30.38,
       "source_count": 2,
-      "published_at": "2026-11-30 10:17 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "BBC News - Business",
-          "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
-        }
-      ]
-    },
-    {
-      "title": "TVS family dispute: Lakshmi Venu gets HC nod to sue brother Sudarshan",
-      "score": 29.09,
-      "source_count": 2,
-      "published_at": "2026-11-30 07:19 UTC",
+      "published_at": "2026-11-30 22:04 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/madras-hc-clears-way-for-lakshmi-venu-suit-over-family-assets-tvs-family-dispute-11796017293410.html"
+          "url": "https://www.livemint.com/companies/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns-11796076283379.html"
         },
         {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/tvs-family-dispute-lakshmi-venu-gets-madras-high-court-nod-to-sue-sudarshan-126113000406_1.html"
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
         }
       ]
     },
     {
-      "title": "Astrobase Space Technologies raises $75M in Series A led by Peak XV",
-      "score": 28.86,
+      "title": "481 secrets missing? Apple points at OpenAI’s new hire",
+      "score": 29.51,
       "source_count": 2,
-      "published_at": "2026-11-30 05:06 UTC",
+      "published_at": "2026-12-01 04:10 UTC",
       "topic": "business",
       "sources": [
         {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/start-ups/astrobase-space-technologies-raises-75-million-series-a-rocket-engine-manufacturing-11795928239929.html"
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/international/business/apple-claims-openai-stole-481-trade-secrets-calls-out-hardware-chief/articleshow/136310753.cms"
         },
         {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/11/astrobase-space-technologies-raises-75m-series-a-led-by-peak-xv"
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/apple-alleges-openai-stole-481-trade-secrets-through-talent-raid-what-was-allegedly-taken-and-why-does-it-matter-11796097707916.html"
         }
       ]
     },
     {
-      "title": "Cars24 Eyes Enterprise AI Revenue With Launch Of Six Specialised Models",
-      "score": 19.31,
-      "source_count": 1,
-      "published_at": "2026-11-30 10:35 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/cars24-eyes-enterprise-ai-revenue-with-launch-of-six-specialised/"
-        }
-      ]
-    },
-    {
-      "title": "Devotional startup AppsForBharat clocks Rs 129 cr revenue in FY26",
-      "score": 17.89,
-      "source_count": 1,
-      "published_at": "2026-11-30 11:25 UTC",
-      "topic": "tech",
-      "sources": [
-        {
-          "name": "MediaNama",
-          "url": "https://www.medianama.com/2026/11/223-devotional-startup-appsforbharat-revenue-fy26/"
-        }
-      ]
-    },
-    {
-      "title": "Horlicks and Divo launch Mad Twists recipe series on The Mad Chef India",
-      "score": 17.87,
-      "source_count": 1,
-      "published_at": "2026-11-30 11:12 UTC",
+      "title": "MediaNama in November 2026: the top 20 stories",
+      "score": 29.39,
+      "source_count": 2,
+      "published_at": "2026-12-01 03:00 UTC",
       "topic": "marketing_and_branding",
       "sources": [
         {
-          "name": "ET Brand Equity - Advertising",
-          "url": "https://brandequity.economictimes.indiatimes.com/news/research/advertising/horlicks-and-divo-launch-mad-twists-recipe-series-on-the-mad-chef-india/136291892"
+          "name": "Adweek",
+          "url": "https://www.adweek.com/creativity/the-20-best-ads-of-2026/"
+        },
+        {
+          "name": "MediaNama",
+          "url": "https://www.medianama.com/2026/12/223-medianama-in-november-2026-the-top-20-stories/"
         }
       ]
     },
     {
-      "title": "Building trust in every connection: How AI is making real-time digital interactions safer in India",
-      "score": 17.82,
-      "source_count": 1,
-      "published_at": "2026-11-30 10:44 UTC",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "score": 28.43,
+      "source_count": 2,
+      "published_at": "2026-11-30 03:22 UTC",
       "topic": "startups",
       "sources": [
         {
           "name": "YourStory",
-          "url": "https://yourstory.com/2026/11/building-trust-every-connection-how-ai-making-real-time-digital-interactions-safer-india"
+          "url": "https://yourstory.com/2026/11/lovables-indian-rival-to-shut-down-ikea-double-india-production"
+        },
+        {
+          "name": "TechCrunch - Startups",
+          "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+        }
+      ]
+    },
+    {
+      "title": "ED Searches Aspora, Dodo Payments Over Alleged FEMA Violations",
+      "score": 28.3,
+      "source_count": 2,
+      "published_at": "2026-11-30 16:31 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/ed-searches-aspora-dodo-payments-over-alleged-fema-violations/"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/11/ed-raids-aspora-and-dodo-payments-over-alleged-crypto-linked-fema-violations"
+        }
+      ]
+    },
+    {
+      "title": "India’s Luxury Market 2027 Outlook: Growth, Challenges & Opportunities",
+      "score": 17.79,
+      "source_count": 1,
+      "published_at": "2026-12-01 03:16 UTC",
+      "topic": "marketing_and_branding",
+      "sources": [
+        {
+          "name": "ET Brand Equity - Marketing",
+          "url": "https://brandequity.economictimes.indiatimes.com/news/marketing/indias-luxury-market-2027-outlook-growth-challenges-opportunities/136305905"
+        }
+      ]
+    },
+    {
+      "title": "IndiGo flies past Air India overseas as Pakistan airspace closure bites",
+      "score": 16.45,
+      "source_count": 1,
+      "published_at": "2026-12-01 04:46 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/indigo-air-india-air-india-express-international-passengers-pakistan-airspace-aviation-dgca-international-flights-11796055168710.html"
+        }
+      ]
+    },
+    {
+      "title": "From analytics to autonomy: How enterprises can let AI act without losing control",
+      "score": 16.45,
+      "source_count": 1,
+      "published_at": "2026-12-01 04:46 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/from-analytics-autonomy-how-enterprises-can-let-ai-act-without-losing-control"
+        }
+      ]
+    },
+    {
+      "title": "This startup uses AI to predict building and bridge collapses from space",
+      "score": 16.45,
+      "source_count": 1,
+      "published_at": "2026-11-30 14:23 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "TechCrunch - Startups",
+          "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/"
         }
       ]
     }
