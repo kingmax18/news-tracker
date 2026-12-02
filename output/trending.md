@@ -1,44 +1,44 @@
 # Daily Trending News Shortlist
-> **Generated on:** December 01, 2026 at 05:15 UTC | **Top Stories:** 10
+> **Generated on:** December 02, 2026 at 00:30 UTC | **Top Stories:** 10
 
 ---
 
-### 1. Tata Sons Said to Approve Going Public Amid Tata Trusts Lawsuit [4 sources]
-- **Topic:** `Business` | **Score:** `65.36` | **Published:** 2026-12-01 02:38 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/company/corporate-trends/tata-sons-ipo-plan-likely-clears-board-hurdle-but-noel-tata-remains-firmly-opposed/articleshow/136290644.cms) • [Livemint - Companies & Markets](https://www.livemint.com/companies/news/tata-sons-board-approves-listing-plan-despite-noel-tata-s-opposition-amid-escalating-legal-battle-11796037935077.html) • [Business Standard](https://www.business-standard.com/companies/news/tata-sons-tata-trusts-board-powers-chandrasekaran-reappointment-legal-dispute-126120100102_1.html) • [YourStory](https://yourstory.com/2026/11/tata-sons-board-backs-listing-amid-tata-trusts-opposition)
+### 1. Amazon To Shut Kindle E-Book Store In India [3 sources]
+- **Topic:** `Business` | **Score:** `47.52` | **Published:** 2026-12-01 17:55 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/amazon-kindle-users-alert-ebook-purchases-move-to-amazon-com-upi-other-local-payment-options-discontinued-11796147201032.html) • [YourStory](https://yourstory.com/2026/12/-amazon-shut-down-india-kindle-store-indian-buyers-use-amazoncom-upi-support) • [Inc42](https://inc42.com/buzz/amazon-to-shut-kindle-e-book-store-in-india/)
 
-### 2. Anthropic delays the training of its latest AI model over safety concerns [2 sources]
-- **Topic:** `Business` | **Score:** `30.38` | **Published:** 2026-11-30 22:04 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns-11796076283379.html) • [Ars Technica](https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/)
+### 2. Aakash dispute ends as Manipal, Byju’s lenders seal NCLT-backed deal [3 sources]
+- **Topic:** `Business` | **Score:** `45.62` | **Published:** 2026-12-01 14:03 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/byjus-aakash-education-memg-glas-trust-settlement-nclt-11796118286973.html) • [Inc42](https://inc42.com/buzz/manipal-group-byjus-settle-aakash-dispute/) • [YourStory](https://yourstory.com/2026/12/aakash-dispute-ends-nclt-approves-settlement-manipal-byjus-glas-trust)
 
-### 3. 481 secrets missing? Apple points at OpenAI’s new hire [2 sources]
-- **Topic:** `Business` | **Score:** `29.51` | **Published:** 2026-12-01 04:10 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/international/business/apple-claims-openai-stole-481-trade-secrets-calls-out-hardware-chief/articleshow/136310753.cms) • [Livemint - Companies & Markets](https://www.livemint.com/companies/news/apple-alleges-openai-stole-481-trade-secrets-through-talent-raid-what-was-allegedly-taken-and-why-does-it-matter-11796097707916.html)
+### 3. Google to let users opt out of AI training on future Search activity [2 sources]
+- **Topic:** `Tech` | **Score:** `30.89` | **Published:** 2026-12-01 22:15 UTC
+- **Coverage:** [MediaNama](https://www.medianama.com/2026/12/223-google-ai-training-future-search-activity/) • [The Verge](https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history)
 
-### 4. MediaNama in November 2026: the top 20 stories [2 sources]
-- **Topic:** `Marketing And Branding` | **Score:** `29.39` | **Published:** 2026-12-01 03:00 UTC
-- **Coverage:** [Adweek](https://www.adweek.com/creativity/the-20-best-ads-of-2026/) • [MediaNama](https://www.medianama.com/2026/12/223-medianama-in-november-2026-the-top-20-stories/)
+### 4. Google reportedly plans to ‘fundamentally shift’ Search with AI [2 sources]
+- **Topic:** `Tech` | **Score:** `30.73` | **Published:** 2026-12-01 20:45 UTC
+- **Coverage:** [Gadgets 360](https://www.gadgets360.com/ai/news/google-plans-to-make-search-more-personal-with-ai-agents-and-user-data-report-12400632) • [The Verge](https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report)
 
-### 5. Rocket, an Indian rival to Lovable and Replit, is shutting down [2 sources]
-- **Topic:** `Startups` | **Score:** `28.43` | **Published:** 2026-11-30 03:22 UTC
-- **Coverage:** [YourStory](https://yourstory.com/2026/11/lovables-indian-rival-to-shut-down-ikea-double-india-production) • [TechCrunch - Startups](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/)
+### 5. Soket AI Closes $27 Mn Seed Round, Targets 120 Bn Parameter Model [2 sources]
+- **Topic:** `Business` | **Score:** `29.65` | **Published:** 2026-12-01 10:24 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/start-ups/centre-leads-soket-ai-s-27-million-seed-round-amid-sovereign-ai-push-11796110921353.html) • [Inc42](https://inc42.com/buzz/soket-ai-closes-27-mn-seed-round-targets-120-bn-parameter-model/)
 
-### 6. ED Searches Aspora, Dodo Payments Over Alleged FEMA Violations [2 sources]
-- **Topic:** `Startups` | **Score:** `28.3` | **Published:** 2026-11-30 16:31 UTC
-- **Coverage:** [Inc42](https://inc42.com/buzz/ed-searches-aspora-dodo-payments-over-alleged-fema-violations/) • [YourStory](https://yourstory.com/2026/11/ed-raids-aspora-and-dodo-payments-over-alleged-crypto-linked-fema-violations)
+### 6. Warren Buffett, 'Oracle' to Legions of investors, dies at 96 [2 sources]
+- **Topic:** `Business` | **Score:** `29.56` | **Published:** 2026-12-01 23:54 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/people/warren-buffett-death-berkshire-hathaway-11796167156901.html) • [Business Standard](https://www.business-standard.com/world-news/warren-buffett-dies-at-96-oracle-of-investors-life-legacy-investment-journey-126120200081_1.html)
 
-### 7. India’s Luxury Market 2027 Outlook: Growth, Challenges & Opportunities [1 source]
-- **Topic:** `Marketing And Branding` | **Score:** `17.79` | **Published:** 2026-12-01 03:16 UTC
-- **Coverage:** [ET Brand Equity - Marketing](https://brandequity.economictimes.indiatimes.com/news/marketing/indias-luxury-market-2027-outlook-growth-challenges-opportunities/136305905)
+### 7. Best Buy confirms Blu-ray discs are returning to most of its stores [2 sources]
+- **Topic:** `Tech` | **Score:** `29.32` | **Published:** 2026-12-01 21:33 UTC
+- **Coverage:** [The Verge](https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores) • [Ars Technica](https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest/)
 
-### 8. IndiGo flies past Air India overseas as Pakistan airspace closure bites [1 source]
-- **Topic:** `Business` | **Score:** `16.45` | **Published:** 2026-12-01 04:46 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/indigo-air-india-air-india-express-international-passengers-pakistan-airspace-aviation-dgca-international-flights-11796055168710.html)
+### 8. Apple launches its first (RED) products in three years [2 sources]
+- **Topic:** `Tech` | **Score:** `29.27` | **Published:** 2026-12-01 06:41 UTC
+- **Coverage:** [Gadgets 360](https://www.gadgets360.com/wearables/news/apple-red-collection-homepod-mini-2-watch-series-12-airpods-pro-3-max-2-price-in-india-launch-sale-specifications-features-12399998) • [Ars Technica](https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/)
 
-### 9. From analytics to autonomy: How enterprises can let AI act without losing control [1 source]
-- **Topic:** `Startups` | **Score:** `16.45` | **Published:** 2026-12-01 04:46 UTC
-- **Coverage:** [YourStory](https://yourstory.com/2026/12/from-analytics-autonomy-how-enterprises-can-let-ai-act-without-losing-control)
+### 9. Pakistan Directs Netflix To Block Indian Content In Tit-For-Tat [2 sources]
+- **Topic:** `Startups` | **Score:** `29.21` | **Published:** 2026-12-01 20:35 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/pakistan-directs-netflix-to-block-indian-content-in-tit-for-tat/) • [YourStory](https://yourstory.com/2026/12/pakistan-asks-netflix-suspend-indian-content-new-delhi-streaming-curbs)
 
-### 10. This startup uses AI to predict building and bridge collapses from space [1 source]
-- **Topic:** `Startups` | **Score:** `16.45` | **Published:** 2026-11-30 14:23 UTC
-- **Coverage:** [TechCrunch - Startups](https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/)
+### 10. Jensen Huang: "I do not believe that I ever provided" secret info to Alice Huang [2 sources]
+- **Topic:** `Business` | **Score:** `29.02` | **Published:** 2026-12-01 18:40 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/people/nvidia-ceo-jensen-huang-denies-china-chip-sales-violations-says-us-never-warned-him-about-alice-huang-11796134865097.html) • [Ars Technica](https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/)

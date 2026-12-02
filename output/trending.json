@@ -1,166 +1,182 @@
 {
-  "generated_at": "2026-12-01 05:15:18 UTC",
+  "generated_at": "2026-12-02 00:30:53 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "Tata Sons Said to Approve Going Public Amid Tata Trusts Lawsuit",
-      "score": 65.36,
-      "source_count": 4,
-      "published_at": "2026-12-01 02:38 UTC",
+      "title": "Amazon To Shut Kindle E-Book Store In India",
+      "score": 47.52,
+      "source_count": 3,
+      "published_at": "2026-12-01 17:55 UTC",
       "topic": "business",
       "sources": [
         {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-sons-ipo-plan-likely-clears-board-hurdle-but-noel-tata-remains-firmly-opposed/articleshow/136290644.cms"
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/amazon-kindle-users-alert-ebook-purchases-move-to-amazon-com-upi-other-local-payment-options-discontinued-11796147201032.html"
         },
         {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/-amazon-shut-down-india-kindle-store-indian-buyers-use-amazoncom-upi-support"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/amazon-to-shut-kindle-e-book-store-in-india/"
+        }
+      ]
+    },
+    {
+      "title": "Aakash dispute ends as Manipal, Byju’s lenders seal NCLT-backed deal",
+      "score": 45.62,
+      "source_count": 3,
+      "published_at": "2026-12-01 14:03 UTC",
+      "topic": "business",
+      "sources": [
+        {
           "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/tata-sons-board-approves-listing-plan-despite-noel-tata-s-opposition-amid-escalating-legal-battle-11796037935077.html"
+          "url": "https://www.livemint.com/companies/news/byjus-aakash-education-memg-glas-trust-settlement-nclt-11796118286973.html"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/manipal-group-byjus-settle-aakash-dispute/"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/aakash-dispute-ends-nclt-approves-settlement-manipal-byjus-glas-trust"
+        }
+      ]
+    },
+    {
+      "title": "Google to let users opt out of AI training on future Search activity",
+      "score": 30.89,
+      "source_count": 2,
+      "published_at": "2026-12-01 22:15 UTC",
+      "topic": "tech",
+      "sources": [
+        {
+          "name": "MediaNama",
+          "url": "https://www.medianama.com/2026/12/223-google-ai-training-future-search-activity/"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
+        }
+      ]
+    },
+    {
+      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "score": 30.73,
+      "source_count": 2,
+      "published_at": "2026-12-01 20:45 UTC",
+      "topic": "tech",
+      "sources": [
+        {
+          "name": "Gadgets 360",
+          "url": "https://www.gadgets360.com/ai/news/google-plans-to-make-search-more-personal-with-ai-agents-and-user-data-report-12400632"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report"
+        }
+      ]
+    },
+    {
+      "title": "Soket AI Closes $27 Mn Seed Round, Targets 120 Bn Parameter Model",
+      "score": 29.65,
+      "source_count": 2,
+      "published_at": "2026-12-01 10:24 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/start-ups/centre-leads-soket-ai-s-27-million-seed-round-amid-sovereign-ai-push-11796110921353.html"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/soket-ai-closes-27-mn-seed-round-targets-120-bn-parameter-model/"
+        }
+      ]
+    },
+    {
+      "title": "Warren Buffett, 'Oracle' to Legions of investors, dies at 96",
+      "score": 29.56,
+      "source_count": 2,
+      "published_at": "2026-12-01 23:54 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/people/warren-buffett-death-berkshire-hathaway-11796167156901.html"
         },
         {
           "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/tata-sons-tata-trusts-board-powers-chandrasekaran-reappointment-legal-dispute-126120100102_1.html"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/11/tata-sons-board-backs-listing-amid-tata-trusts-opposition"
+          "url": "https://www.business-standard.com/world-news/warren-buffett-dies-at-96-oracle-of-investors-life-legacy-investment-journey-126120200081_1.html"
         }
       ]
     },
     {
-      "title": "Anthropic delays the training of its latest AI model over safety concerns",
-      "score": 30.38,
+      "title": "Best Buy confirms Blu-ray discs are returning to most of its stores",
+      "score": 29.32,
       "source_count": 2,
-      "published_at": "2026-11-30 22:04 UTC",
-      "topic": "business",
+      "published_at": "2026-12-01 21:33 UTC",
+      "topic": "tech",
       "sources": [
         {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns-11796076283379.html"
+          "name": "The Verge",
+          "url": "https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores"
         },
         {
           "name": "Ars Technica",
-          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
+          "url": "https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest/"
         }
       ]
     },
     {
-      "title": "481 secrets missing? Apple points at OpenAI’s new hire",
-      "score": 29.51,
+      "title": "Apple launches its first (RED) products in three years",
+      "score": 29.27,
       "source_count": 2,
-      "published_at": "2026-12-01 04:10 UTC",
-      "topic": "business",
+      "published_at": "2026-12-01 06:41 UTC",
+      "topic": "tech",
       "sources": [
         {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/international/business/apple-claims-openai-stole-481-trade-secrets-calls-out-hardware-chief/articleshow/136310753.cms"
+          "name": "Gadgets 360",
+          "url": "https://www.gadgets360.com/wearables/news/apple-red-collection-homepod-mini-2-watch-series-12-airpods-pro-3-max-2-price-in-india-launch-sale-specifications-features-12399998"
         },
         {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/apple-alleges-openai-stole-481-trade-secrets-through-talent-raid-what-was-allegedly-taken-and-why-does-it-matter-11796097707916.html"
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/"
         }
       ]
     },
     {
-      "title": "MediaNama in November 2026: the top 20 stories",
-      "score": 29.39,
+      "title": "Pakistan Directs Netflix To Block Indian Content In Tit-For-Tat",
+      "score": 29.21,
       "source_count": 2,
-      "published_at": "2026-12-01 03:00 UTC",
-      "topic": "marketing_and_branding",
-      "sources": [
-        {
-          "name": "Adweek",
-          "url": "https://www.adweek.com/creativity/the-20-best-ads-of-2026/"
-        },
-        {
-          "name": "MediaNama",
-          "url": "https://www.medianama.com/2026/12/223-medianama-in-november-2026-the-top-20-stories/"
-        }
-      ]
-    },
-    {
-      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "score": 28.43,
-      "source_count": 2,
-      "published_at": "2026-11-30 03:22 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/11/lovables-indian-rival-to-shut-down-ikea-double-india-production"
-        },
-        {
-          "name": "TechCrunch - Startups",
-          "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
-        }
-      ]
-    },
-    {
-      "title": "ED Searches Aspora, Dodo Payments Over Alleged FEMA Violations",
-      "score": 28.3,
-      "source_count": 2,
-      "published_at": "2026-11-30 16:31 UTC",
+      "published_at": "2026-12-01 20:35 UTC",
       "topic": "startups",
       "sources": [
         {
           "name": "Inc42",
-          "url": "https://inc42.com/buzz/ed-searches-aspora-dodo-payments-over-alleged-fema-violations/"
+          "url": "https://inc42.com/buzz/pakistan-directs-netflix-to-block-indian-content-in-tit-for-tat/"
         },
         {
           "name": "YourStory",
-          "url": "https://yourstory.com/2026/11/ed-raids-aspora-and-dodo-payments-over-alleged-crypto-linked-fema-violations"
+          "url": "https://yourstory.com/2026/12/pakistan-asks-netflix-suspend-indian-content-new-delhi-streaming-curbs"
         }
       ]
     },
     {
-      "title": "India’s Luxury Market 2027 Outlook: Growth, Challenges & Opportunities",
-      "score": 17.79,
-      "source_count": 1,
-      "published_at": "2026-12-01 03:16 UTC",
-      "topic": "marketing_and_branding",
-      "sources": [
-        {
-          "name": "ET Brand Equity - Marketing",
-          "url": "https://brandequity.economictimes.indiatimes.com/news/marketing/indias-luxury-market-2027-outlook-growth-challenges-opportunities/136305905"
-        }
-      ]
-    },
-    {
-      "title": "IndiGo flies past Air India overseas as Pakistan airspace closure bites",
-      "score": 16.45,
-      "source_count": 1,
-      "published_at": "2026-12-01 04:46 UTC",
+      "title": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
+      "score": 29.02,
+      "source_count": 2,
+      "published_at": "2026-12-01 18:40 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/indigo-air-india-air-india-express-international-passengers-pakistan-airspace-aviation-dgca-international-flights-11796055168710.html"
-        }
-      ]
-    },
-    {
-      "title": "From analytics to autonomy: How enterprises can let AI act without losing control",
-      "score": 16.45,
-      "source_count": 1,
-      "published_at": "2026-12-01 04:46 UTC",
-      "topic": "startups",
-      "sources": [
+          "url": "https://www.livemint.com/companies/people/nvidia-ceo-jensen-huang-denies-china-chip-sales-violations-says-us-never-warned-him-about-alice-huang-11796134865097.html"
+        },
         {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/from-analytics-autonomy-how-enterprises-can-let-ai-act-without-losing-control"
-        }
-      ]
-    },
-    {
-      "title": "This startup uses AI to predict building and bridge collapses from space",
-      "score": 16.45,
-      "source_count": 1,
-      "published_at": "2026-11-30 14:23 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "TechCrunch - Startups",
-          "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/"
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/"
         }
       ]
     }
