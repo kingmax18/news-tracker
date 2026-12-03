@@ -1,182 +1,166 @@
 {
-  "generated_at": "2026-12-02 00:30:53 UTC",
+  "generated_at": "2026-12-03 01:09:36 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "Amazon To Shut Kindle E-Book Store In India",
-      "score": 47.52,
-      "source_count": 3,
-      "published_at": "2026-12-01 17:55 UTC",
+      "title": "Tata Steel keeps expansion plans on track despite scaling back APL Apollo deal",
+      "score": 31.05,
+      "source_count": 2,
+      "published_at": "2026-12-03 00:30 UTC",
       "topic": "business",
       "sources": [
         {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/amazon-kindle-users-alert-ebook-purchases-move-to-amazon-com-upi-other-local-payment-options-discontinued-11796147201032.html"
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/steel/tata-steel-reworks-apl-apollo-deal-after-shareholder-backlash/articleshow/136388598.cms"
         },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/-amazon-shut-down-india-kindle-store-indian-buyers-use-amazoncom-upi-support"
-        },
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/amazon-to-shut-kindle-e-book-store-in-india/"
-        }
-      ]
-    },
-    {
-      "title": "Aakash dispute ends as Manipal, Byju’s lenders seal NCLT-backed deal",
-      "score": 45.62,
-      "source_count": 3,
-      "published_at": "2026-12-01 14:03 UTC",
-      "topic": "business",
-      "sources": [
         {
           "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/byjus-aakash-education-memg-glas-trust-settlement-nclt-11796118286973.html"
-        },
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/manipal-group-byjus-settle-aakash-dispute/"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/aakash-dispute-ends-nclt-approves-settlement-manipal-byjus-glas-trust"
+          "url": "https://www.livemint.com/companies/news/tata-steel-apl-apollo-revised-deal-update-11796202032828.html"
         }
       ]
     },
     {
-      "title": "Google to let users opt out of AI training on future Search activity",
-      "score": 30.89,
+      "title": "D2C Perfume Brand Secret Alchemist Raises $6 Mn To Expand Distribution",
+      "score": 30.95,
       "source_count": 2,
-      "published_at": "2026-12-01 22:15 UTC",
-      "topic": "tech",
-      "sources": [
-        {
-          "name": "MediaNama",
-          "url": "https://www.medianama.com/2026/12/223-google-ai-training-future-search-activity/"
-        },
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
-        }
-      ]
-    },
-    {
-      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
-      "score": 30.73,
-      "source_count": 2,
-      "published_at": "2026-12-01 20:45 UTC",
-      "topic": "tech",
-      "sources": [
-        {
-          "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/ai/news/google-plans-to-make-search-more-personal-with-ai-agents-and-user-data-report-12400632"
-        },
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report"
-        }
-      ]
-    },
-    {
-      "title": "Soket AI Closes $27 Mn Seed Round, Targets 120 Bn Parameter Model",
-      "score": 29.65,
-      "source_count": 2,
-      "published_at": "2026-12-01 10:24 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/start-ups/centre-leads-soket-ai-s-27-million-seed-round-amid-sovereign-ai-push-11796110921353.html"
-        },
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/soket-ai-closes-27-mn-seed-round-targets-120-bn-parameter-model/"
-        }
-      ]
-    },
-    {
-      "title": "Warren Buffett, 'Oracle' to Legions of investors, dies at 96",
-      "score": 29.56,
-      "source_count": 2,
-      "published_at": "2026-12-01 23:54 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/people/warren-buffett-death-berkshire-hathaway-11796167156901.html"
-        },
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/world-news/warren-buffett-dies-at-96-oracle-of-investors-life-legacy-investment-journey-126120200081_1.html"
-        }
-      ]
-    },
-    {
-      "title": "Best Buy confirms Blu-ray discs are returning to most of its stores",
-      "score": 29.32,
-      "source_count": 2,
-      "published_at": "2026-12-01 21:33 UTC",
-      "topic": "tech",
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores"
-        },
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest/"
-        }
-      ]
-    },
-    {
-      "title": "Apple launches its first (RED) products in three years",
-      "score": 29.27,
-      "source_count": 2,
-      "published_at": "2026-12-01 06:41 UTC",
-      "topic": "tech",
-      "sources": [
-        {
-          "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/wearables/news/apple-red-collection-homepod-mini-2-watch-series-12-airpods-pro-3-max-2-price-in-india-launch-sale-specifications-features-12399998"
-        },
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/"
-        }
-      ]
-    },
-    {
-      "title": "Pakistan Directs Netflix To Block Indian Content In Tit-For-Tat",
-      "score": 29.21,
-      "source_count": 2,
-      "published_at": "2026-12-01 20:35 UTC",
+      "published_at": "2026-12-02 09:05 UTC",
       "topic": "startups",
       "sources": [
         {
           "name": "Inc42",
-          "url": "https://inc42.com/buzz/pakistan-directs-netflix-to-block-indian-content-in-tit-for-tat/"
+          "url": "https://inc42.com/buzz/d2c-perfume-brand-secret-alchemist-raises-6-mn-to-expand-distribution/"
         },
         {
           "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/pakistan-asks-netflix-suspend-indian-content-new-delhi-streaming-curbs"
+          "url": "https://yourstory.com/2026/12/perfume-brand-secret-alchemist-raises-6-million-funding"
         }
       ]
     },
     {
-      "title": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
-      "score": 29.02,
+      "title": "Pernod Ricard moves Allahabad HC over customs guarantees for Scotch imports",
+      "score": 30.12,
       "source_count": 2,
-      "published_at": "2026-12-01 18:40 UTC",
+      "published_at": "2026-12-02 15:32 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/people/nvidia-ceo-jensen-huang-denies-china-chip-sales-violations-says-us-never-warned-him-about-alice-huang-11796134865097.html"
+          "url": "https://www.livemint.com/companies/news/pernod-ricard-sues-india-over-scotch-shipments-and-bank-guarantees-despite-india-uk-trade-deal-heres-why-11796206569320.html"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/companies/news/pernod-ricard-moves-allahabad-hc-over-customs-guarantees-for-scotch-imports-126120201285_1.html"
+        }
+      ]
+    },
+    {
+      "title": "Azim Premji Commits $1.5 Bn To Premji Invest’s New AI Fund",
+      "score": 30.07,
+      "source_count": 2,
+      "published_at": "2026-12-02 15:02 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/azim-premji-commits-1-5-bn-to-premji-invests-new-ai-fund/"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/azim-premji-to-infuse-15-billion-into-his-investment-firm-premji-invest-report"
+        }
+      ]
+    },
+    {
+      "title": "Jhunjhunwalas back Akasa again; new investors join",
+      "score": 28.69,
+      "source_count": 2,
+      "published_at": "2026-12-02 16:11 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/jhunjhunwala-family-premji-invest-back-akasa-air-again-as-mit-amansa-join-investor-list/articleshow/136381774.cms"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/akasa-air-to-raise-funds-from-two-global-investors"
+        }
+      ]
+    },
+    {
+      "title": "Sridhar Vembu says Zoho Schools is shifting focus beyond software training",
+      "score": 28.21,
+      "source_count": 2,
+      "published_at": "2026-12-02 11:37 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/zoho-schools-halts-new-software-training-due-to-poor-job-prospects/"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/sridhar-vembu-zoho-schools-shifting-focus-beyond-software-training"
+        }
+      ]
+    },
+    {
+      "title": "Why Gen Z turns to nostalgia for comfort in a changing world",
+      "score": 28.1,
+      "source_count": 2,
+      "published_at": "2026-12-02 10:30 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "BBC News - Business",
+          "url": "https://www.bbc.co.uk/sounds/play/w3ct990r?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/why-gen-z-turns-to-nostalgia-for-comfort-in-a-changing-world"
+        }
+      ]
+    },
+    {
+      "title": "New Android drop makes it easier to multitask, share photos, and keep up with email",
+      "score": 27.81,
+      "source_count": 2,
+      "published_at": "2026-12-02 07:44 UTC",
+      "topic": "tech",
+      "sources": [
+        {
+          "name": "Gadgets 360",
+          "url": "https://www.gadgets360.com/mobiles/news/google-december-2026-android-drop-adds-tap-to-share-gemini-features-and-more-12406034"
         },
         {
           "name": "Ars Technica",
-          "url": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/"
+          "url": "https://arstechnica.com/gadgets/2026/12/december-android-drop-brings-expanded-theme-colors-family-link-improvements-and-more/"
+        }
+      ]
+    },
+    {
+      "title": "Jio takes first step towards global expansion with $480 mn Accenture venture",
+      "score": 18.38,
+      "source_count": 1,
+      "published_at": "2026-12-02 14:25 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/jio-takes-first-step-towards-global-expansion-with-480-mn-accenture-venture-11796216587159.html"
+        }
+      ]
+    },
+    {
+      "title": "Honda Alpha Launched as Brand’s First Made-in-India Electric SUV With 502km Range, ADAS",
+      "score": 17.89,
+      "source_count": 1,
+      "published_at": "2026-12-02 09:45 UTC",
+      "topic": "tech",
+      "sources": [
+        {
+          "name": "Gadgets 360",
+          "url": "https://www.gadgets360.com/auto/news/honda-alpha-electric-suv-price-in-india-launch-sale-date-features-specifications-12406405"
         }
       ]
     }

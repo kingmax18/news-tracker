@@ -1,44 +1,44 @@
 # Daily Trending News Shortlist
-> **Generated on:** December 02, 2026 at 00:30 UTC | **Top Stories:** 10
+> **Generated on:** December 03, 2026 at 01:09 UTC | **Top Stories:** 10
 
 ---
 
-### 1. Amazon To Shut Kindle E-Book Store In India [3 sources]
-- **Topic:** `Business` | **Score:** `47.52` | **Published:** 2026-12-01 17:55 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/amazon-kindle-users-alert-ebook-purchases-move-to-amazon-com-upi-other-local-payment-options-discontinued-11796147201032.html) • [YourStory](https://yourstory.com/2026/12/-amazon-shut-down-india-kindle-store-indian-buyers-use-amazoncom-upi-support) • [Inc42](https://inc42.com/buzz/amazon-to-shut-kindle-e-book-store-in-india/)
+### 1. Tata Steel keeps expansion plans on track despite scaling back APL Apollo deal [2 sources]
+- **Topic:** `Business` | **Score:** `31.05` | **Published:** 2026-12-03 00:30 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/indl-goods/svs/steel/tata-steel-reworks-apl-apollo-deal-after-shareholder-backlash/articleshow/136388598.cms) • [Livemint - Companies & Markets](https://www.livemint.com/companies/news/tata-steel-apl-apollo-revised-deal-update-11796202032828.html)
 
-### 2. Aakash dispute ends as Manipal, Byju’s lenders seal NCLT-backed deal [3 sources]
-- **Topic:** `Business` | **Score:** `45.62` | **Published:** 2026-12-01 14:03 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/byjus-aakash-education-memg-glas-trust-settlement-nclt-11796118286973.html) • [Inc42](https://inc42.com/buzz/manipal-group-byjus-settle-aakash-dispute/) • [YourStory](https://yourstory.com/2026/12/aakash-dispute-ends-nclt-approves-settlement-manipal-byjus-glas-trust)
+### 2. D2C Perfume Brand Secret Alchemist Raises $6 Mn To Expand Distribution [2 sources]
+- **Topic:** `Startups` | **Score:** `30.95` | **Published:** 2026-12-02 09:05 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/d2c-perfume-brand-secret-alchemist-raises-6-mn-to-expand-distribution/) • [YourStory](https://yourstory.com/2026/12/perfume-brand-secret-alchemist-raises-6-million-funding)
 
-### 3. Google to let users opt out of AI training on future Search activity [2 sources]
-- **Topic:** `Tech` | **Score:** `30.89` | **Published:** 2026-12-01 22:15 UTC
-- **Coverage:** [MediaNama](https://www.medianama.com/2026/12/223-google-ai-training-future-search-activity/) • [The Verge](https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history)
+### 3. Pernod Ricard moves Allahabad HC over customs guarantees for Scotch imports [2 sources]
+- **Topic:** `Business` | **Score:** `30.12` | **Published:** 2026-12-02 15:32 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/pernod-ricard-sues-india-over-scotch-shipments-and-bank-guarantees-despite-india-uk-trade-deal-heres-why-11796206569320.html) • [Business Standard](https://www.business-standard.com/companies/news/pernod-ricard-moves-allahabad-hc-over-customs-guarantees-for-scotch-imports-126120201285_1.html)
 
-### 4. Google reportedly plans to ‘fundamentally shift’ Search with AI [2 sources]
-- **Topic:** `Tech` | **Score:** `30.73` | **Published:** 2026-12-01 20:45 UTC
-- **Coverage:** [Gadgets 360](https://www.gadgets360.com/ai/news/google-plans-to-make-search-more-personal-with-ai-agents-and-user-data-report-12400632) • [The Verge](https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report)
+### 4. Azim Premji Commits $1.5 Bn To Premji Invest’s New AI Fund [2 sources]
+- **Topic:** `Startups` | **Score:** `30.07` | **Published:** 2026-12-02 15:02 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/azim-premji-commits-1-5-bn-to-premji-invests-new-ai-fund/) • [YourStory](https://yourstory.com/2026/12/azim-premji-to-infuse-15-billion-into-his-investment-firm-premji-invest-report)
 
-### 5. Soket AI Closes $27 Mn Seed Round, Targets 120 Bn Parameter Model [2 sources]
-- **Topic:** `Business` | **Score:** `29.65` | **Published:** 2026-12-01 10:24 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/start-ups/centre-leads-soket-ai-s-27-million-seed-round-amid-sovereign-ai-push-11796110921353.html) • [Inc42](https://inc42.com/buzz/soket-ai-closes-27-mn-seed-round-targets-120-bn-parameter-model/)
+### 5. Jhunjhunwalas back Akasa again; new investors join [2 sources]
+- **Topic:** `Business` | **Score:** `28.69` | **Published:** 2026-12-02 16:11 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/jhunjhunwala-family-premji-invest-back-akasa-air-again-as-mit-amansa-join-investor-list/articleshow/136381774.cms) • [YourStory](https://yourstory.com/2026/12/akasa-air-to-raise-funds-from-two-global-investors)
 
-### 6. Warren Buffett, 'Oracle' to Legions of investors, dies at 96 [2 sources]
-- **Topic:** `Business` | **Score:** `29.56` | **Published:** 2026-12-01 23:54 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/people/warren-buffett-death-berkshire-hathaway-11796167156901.html) • [Business Standard](https://www.business-standard.com/world-news/warren-buffett-dies-at-96-oracle-of-investors-life-legacy-investment-journey-126120200081_1.html)
+### 6. Sridhar Vembu says Zoho Schools is shifting focus beyond software training [2 sources]
+- **Topic:** `Startups` | **Score:** `28.21` | **Published:** 2026-12-02 11:37 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/zoho-schools-halts-new-software-training-due-to-poor-job-prospects/) • [YourStory](https://yourstory.com/2026/12/sridhar-vembu-zoho-schools-shifting-focus-beyond-software-training)
 
-### 7. Best Buy confirms Blu-ray discs are returning to most of its stores [2 sources]
-- **Topic:** `Tech` | **Score:** `29.32` | **Published:** 2026-12-01 21:33 UTC
-- **Coverage:** [The Verge](https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores) • [Ars Technica](https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest/)
+### 7. Why Gen Z turns to nostalgia for comfort in a changing world [2 sources]
+- **Topic:** `Business` | **Score:** `28.1` | **Published:** 2026-12-02 10:30 UTC
+- **Coverage:** [BBC News - Business](https://www.bbc.co.uk/sounds/play/w3ct990r?at_medium=RSS&at_campaign=rss) • [YourStory](https://yourstory.com/2026/12/why-gen-z-turns-to-nostalgia-for-comfort-in-a-changing-world)
 
-### 8. Apple launches its first (RED) products in three years [2 sources]
-- **Topic:** `Tech` | **Score:** `29.27` | **Published:** 2026-12-01 06:41 UTC
-- **Coverage:** [Gadgets 360](https://www.gadgets360.com/wearables/news/apple-red-collection-homepod-mini-2-watch-series-12-airpods-pro-3-max-2-price-in-india-launch-sale-specifications-features-12399998) • [Ars Technica](https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/)
+### 8. New Android drop makes it easier to multitask, share photos, and keep up with email [2 sources]
+- **Topic:** `Tech` | **Score:** `27.81` | **Published:** 2026-12-02 07:44 UTC
+- **Coverage:** [Gadgets 360](https://www.gadgets360.com/mobiles/news/google-december-2026-android-drop-adds-tap-to-share-gemini-features-and-more-12406034) • [Ars Technica](https://arstechnica.com/gadgets/2026/12/december-android-drop-brings-expanded-theme-colors-family-link-improvements-and-more/)
 
-### 9. Pakistan Directs Netflix To Block Indian Content In Tit-For-Tat [2 sources]
-- **Topic:** `Startups` | **Score:** `29.21` | **Published:** 2026-12-01 20:35 UTC
-- **Coverage:** [Inc42](https://inc42.com/buzz/pakistan-directs-netflix-to-block-indian-content-in-tit-for-tat/) • [YourStory](https://yourstory.com/2026/12/pakistan-asks-netflix-suspend-indian-content-new-delhi-streaming-curbs)
+### 9. Jio takes first step towards global expansion with $480 mn Accenture venture [1 source]
+- **Topic:** `Business` | **Score:** `18.38` | **Published:** 2026-12-02 14:25 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/jio-takes-first-step-towards-global-expansion-with-480-mn-accenture-venture-11796216587159.html)
 
-### 10. Jensen Huang: "I do not believe that I ever provided" secret info to Alice Huang [2 sources]
-- **Topic:** `Business` | **Score:** `29.02` | **Published:** 2026-12-01 18:40 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/people/nvidia-ceo-jensen-huang-denies-china-chip-sales-violations-says-us-never-warned-him-about-alice-huang-11796134865097.html) • [Ars Technica](https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/)
+### 10. Honda Alpha Launched as Brand’s First Made-in-India Electric SUV With 502km Range, ADAS [1 source]
+- **Topic:** `Tech` | **Score:** `17.89` | **Published:** 2026-12-02 09:45 UTC
+- **Coverage:** [Gadgets 360](https://www.gadgets360.com/auto/news/honda-alpha-electric-suv-price-in-india-launch-sale-date-features-specifications-12406405)
