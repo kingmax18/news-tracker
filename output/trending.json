@@ -1,166 +1,194 @@
 {
-  "generated_at": "2026-12-03 01:09:36 UTC",
+  "generated_at": "2026-12-04 03:38:03 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "Tata Steel keeps expansion plans on track despite scaling back APL Apollo deal",
-      "score": 31.05,
-      "source_count": 2,
-      "published_at": "2026-12-03 00:30 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/steel/tata-steel-reworks-apl-apollo-deal-after-shareholder-backlash/articleshow/136388598.cms"
-        },
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/tata-steel-apl-apollo-revised-deal-update-11796202032828.html"
-        }
-      ]
-    },
-    {
-      "title": "D2C Perfume Brand Secret Alchemist Raises $6 Mn To Expand Distribution",
-      "score": 30.95,
-      "source_count": 2,
-      "published_at": "2026-12-02 09:05 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/d2c-perfume-brand-secret-alchemist-raises-6-mn-to-expand-distribution/"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/perfume-brand-secret-alchemist-raises-6-million-funding"
-        }
-      ]
-    },
-    {
-      "title": "Pernod Ricard moves Allahabad HC over customs guarantees for Scotch imports",
-      "score": 30.12,
-      "source_count": 2,
-      "published_at": "2026-12-02 15:32 UTC",
+      "title": "At Flipkart, new CEO Rohit Bhagat inherits a business in transition",
+      "score": 65.25,
+      "source_count": 4,
+      "published_at": "2026-12-04 00:00 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/pernod-ricard-sues-india-over-scotch-shipments-and-bank-guarantees-despite-india-uk-trade-deal-heres-why-11796206569320.html"
-        },
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/pernod-ricard-moves-allahabad-hc-over-customs-guarantees-for-scotch-imports-126120201285_1.html"
-        }
-      ]
-    },
-    {
-      "title": "Azim Premji Commits $1.5 Bn To Premji Invest’s New AI Fund",
-      "score": 30.07,
-      "source_count": 2,
-      "published_at": "2026-12-02 15:02 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/azim-premji-commits-1-5-bn-to-premji-invests-new-ai-fund/"
+          "url": "https://www.livemint.com/companies/at-flipkart-new-ceo-rohit-bhagat-inherits-a-business-in-transition-11796294908483.html"
         },
         {
           "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/azim-premji-to-infuse-15-billion-into-his-investment-firm-premji-invest-report"
+          "url": "https://yourstory.com/2026/12/flipkart-names-rohit-bhagat-as-executive-chair-ceo"
+        },
+        {
+          "name": "MediaNama",
+          "url": "https://www.medianama.com/2026/12/223-flipkart-rohit-bhagat-new-ceo/"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/flipkart-picks-phonepe-chair-rohit-bhagat-to-succeed-kalyan-krishnamurthy/"
         }
       ]
     },
     {
-      "title": "Jhunjhunwalas back Akasa again; new investors join",
-      "score": 28.69,
-      "source_count": 2,
-      "published_at": "2026-12-02 16:11 UTC",
+      "title": "Anthropic To Set Up A Frontier AI Lab In India By Early 2027",
+      "score": 48.27,
+      "source_count": 3,
+      "published_at": "2026-12-03 13:49 UTC",
       "topic": "business",
       "sources": [
         {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/jhunjhunwala-family-premji-invest-back-akasa-air-again-as-mit-amansa-join-investor-list/articleshow/136381774.cms"
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/anthropic-to-open-ai-lab-in-india-by-early-2027-plans-to-work-with-government-and-local-institutions-11796302308172.html"
         },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/akasa-air-to-raise-funds-from-two-global-investors"
-        }
-      ]
-    },
-    {
-      "title": "Sridhar Vembu says Zoho Schools is shifting focus beyond software training",
-      "score": 28.21,
-      "source_count": 2,
-      "published_at": "2026-12-02 11:37 UTC",
-      "topic": "startups",
-      "sources": [
         {
           "name": "Inc42",
-          "url": "https://inc42.com/buzz/zoho-schools-halts-new-software-training-due-to-poor-job-prospects/"
+          "url": "https://inc42.com/buzz/anthropic-to-set-up-a-frontier-ai-lab-in-india-by-early-2027/"
         },
         {
           "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/sridhar-vembu-zoho-schools-shifting-focus-beyond-software-training"
+          "url": "https://yourstory.com/2026/12/anthropic-to-set-up-applied-frontier-ai-lab-in-india"
         }
       ]
     },
     {
-      "title": "Why Gen Z turns to nostalgia for comfort in a changing world",
-      "score": 28.1,
-      "source_count": 2,
-      "published_at": "2026-12-02 10:30 UTC",
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "score": 47.73,
+      "source_count": 3,
+      "published_at": "2026-12-03 23:02 UTC",
       "topic": "business",
       "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/people/jensen-huang-makes-big-admission-on-nvidia-chips-smuggled-into-china-what-he-told-us-senators-11796313283747.html"
+        },
         {
           "name": "BBC News - Business",
-          "url": "https://www.bbc.co.uk/sounds/play/w3ct990r?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/why-gen-z-turns-to-nostalgia-for-comfort-in-a-changing-world"
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments"
         }
       ]
     },
     {
-      "title": "New Android drop makes it easier to multitask, share photos, and keep up with email",
-      "score": 27.81,
-      "source_count": 2,
-      "published_at": "2026-12-02 07:44 UTC",
-      "topic": "tech",
+      "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+      "score": 45.68,
+      "source_count": 3,
+      "published_at": "2026-12-03 17:45 UTC",
+      "topic": "business",
       "sources": [
         {
-          "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/mobiles/news/google-december-2026-android-drop-adds-tap-to-share-gemini-features-and-more-12406034"
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/what-jensen-huang-revealed-about-alice-huang-during-senate-hearing-when-they-first-met-when-their-relationship-ended-and-more/articleshow/136430332.cms"
         },
         {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/gadgets/2026/12/december-android-drop-brings-expanded-theme-colors-family-link-improvements-and-more/"
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/jensen-huang-admits-he-hid-affair-with-alice-huang-as-nvidia-s-october-statement-comes-under-scrutiny-11796315184108.html"
+        },
+        {
+          "name": "BBC News - Business",
+          "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "title": "Jio takes first step towards global expansion with $480 mn Accenture venture",
-      "score": 18.38,
-      "source_count": 1,
-      "published_at": "2026-12-02 14:25 UTC",
+      "title": "Tesla-SpaceX merger: How Elon Musk plans to combine electric cars, rockets, robotics and AI",
+      "score": 31.05,
+      "source_count": 2,
+      "published_at": "2026-12-04 02:58 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/jio-takes-first-step-towards-global-expansion-with-480-mn-accenture-venture-11796216587159.html"
+          "url": "https://www.livemint.com/companies/tesla-spacex-merger-how-elon-musk-plans-to-combine-electric-cars-rockets-robotics-and-ai-11796350572138.html"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence"
         }
       ]
     },
     {
-      "title": "Honda Alpha Launched as Brand’s First Made-in-India Electric SUV With 502km Range, ADAS",
-      "score": 17.89,
-      "source_count": 1,
-      "published_at": "2026-12-02 09:45 UTC",
+      "title": "US Senators say Huang 'lying' during testimony",
+      "score": 29.48,
+      "source_count": 2,
+      "published_at": "2026-12-04 02:14 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/us-senators-say-jensen-huang-lying-not-forthcoming-during-testimony/articleshow/136437823.cms"
+        },
+        {
+          "name": "BBC News - Business",
+          "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "Huang under fire in US Senate: 5 key takeaways",
+      "score": 29.48,
+      "source_count": 2,
+      "published_at": "2026-12-04 02:17 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/us-senators-unite-in-grilling-nvidias-jensen-huang-over-national-security-concerns-key-takeaways/articleshow/136437546.cms"
+        },
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/people/you-sold-out-your-country-jensen-huang-grilled-at-senate-hearing-lawmakers-refuse-to-trust-nvidia-ceo-takeaways-11796350084076.html"
+        }
+      ]
+    },
+    {
+      "title": "Razorpay Files UDRHP, Eyes ₹2,700 Cr Fresh Issue In IPO",
+      "score": 29.45,
+      "source_count": 2,
+      "published_at": "2026-12-04 02:00 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/razorpay-files-udrhp-eyes-%e2%82%b92700-cr-fresh-issue-in-ipo/"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/razorpay-updated-drhp-to-raise-rs-2700-cr-fresh-issue"
+        }
+      ]
+    },
+    {
+      "title": "Meta to limit the reach of unlabelled AI-generated content on Instagram and Facebook",
+      "score": 29.41,
+      "source_count": 2,
+      "published_at": "2026-12-03 11:08 UTC",
       "topic": "tech",
       "sources": [
         {
           "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/auto/news/honda-alpha-electric-suv-price-in-india-launch-sale-date-features-specifications-12406405"
+          "url": "https://www.gadgets360.com/apps/news/meta-revises-ai-labelling-policy-facebook-instagram-pages-content-rules-12411826"
+        },
+        {
+          "name": "MediaNama",
+          "url": "https://www.medianama.com/2026/12/223-meta-limit-unlabelled-ai-content-instagram-facebook/"
+        }
+      ]
+    },
+    {
+      "title": "SpiceJet operates no scheduled flights on Thursday",
+      "score": 29.39,
+      "source_count": 2,
+      "published_at": "2026-12-04 01:25 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/spicejet-operates-no-scheduled-flights-on-thursday-after-dgca-cuts-daily-cap-by-70/articleshow/136437299.cms"
+        },
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/spicejet-operates-no-scheduled-flights-on-thursday-as-financial-crisis-deepens-report-11796312371221.html"
         }
       ]
     }
