@@ -1,154 +1,146 @@
 {
-  "generated_at": "2026-12-04 14:07:09 UTC",
+  "generated_at": "2026-12-04 22:13:43 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "OYO parent PRISM to file RHP next week, pre-pones IPO launch to December: Sources",
-      "score": 30.91,
+      "title": "Expired flavouring found at Reliance Campa bottler",
+      "score": 29.21,
       "source_count": 2,
-      "published_at": "2026-12-04 12:06 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/oyo-parent-prism-to-launch-ipo-next-week/"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/oyo-parent-prism-rhp-next-week-prepones-ipo-launch-december"
-        }
-      ]
-    },
-    {
-      "title": "Starlink says no pending reply to Indian authorities",
-      "score": 30.9,
-      "source_count": 2,
-      "published_at": "2026-12-04 11:56 UTC",
+      "published_at": "2026-12-04 18:13 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/telecom/telecom-news/starlink-complied-with-security-requirements-in-india-says-no-pending-reply-to-authorities/articleshow/136446968.cms"
+          "url": "https://economictimes.indiatimes.com/industry/cons-products/food/fssai-finds-expired-flavouring-at-reliances-campa-bottler-of-ex-cricketer-muralitharan/articleshow/136454649.cms"
         },
         {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/starlink-complied-security-requirements-india"
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/muttiah-muralitharan-linked-factory-bottling-reliances-campa-drinks-flagged-over-expired-flavouring-11796407606663.html"
         }
       ]
     },
     {
-      "title": "InCred Sets ₹123-₹130 IPO Price Band, Eyes $1 Bn Valuation",
-      "score": 29.44,
+      "title": "Flipkart moves to transfer NBFC licence to PhonePe; duo seek RBI nod",
+      "score": 28.91,
       "source_count": 2,
-      "published_at": "2026-12-04 12:21 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/incred-sets-%e2%82%b9123-%e2%82%b9130-ipo-price-band-eyes-1-bn-valuation/"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/incred-holdings-sets-ipo-price-band-at-rs-123-130-targets-1-billion-valuation"
-        }
-      ]
-    },
-    {
-      "title": "RBI To Expand Account Aggregator Framework To Joint Accounts",
-      "score": 29.05,
-      "source_count": 2,
-      "published_at": "2026-12-04 08:37 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-widens-account-aggregator-framework-to-cover-joint-accounts-and-businesses/articleshow/136441306.cms"
-        },
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/rbi-to-expand-account-aggregator-framework-to-joint-legal-entity-accounts/"
-        }
-      ]
-    },
-    {
-      "title": "Madras HC proposes mediation in Lakshmi Venu's bid to split TVS assets",
-      "score": 26.82,
-      "source_count": 2,
-      "published_at": "2026-12-03 11:12 UTC",
+      "published_at": "2026-12-04 15:24 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/madras-hc-proposes-mediation-in-lakshmi-venus-bid-to-split-tvs-assets-11796282437086.html"
+          "url": "https://www.livemint.com/companies/news/flipkart-moves-to-hand-nbfc-licence-to-phonepe-duo-seek-rbi-nod-11796387071640.html"
         },
         {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/madras-hc-nudges-tvs-family-mediation-lakshmi-venus-asset-dispute"
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/flipkart-seeks-rbi-nod-to-transfer-lending-business-to-phonepe-report/"
         }
       ]
     },
     {
-      "title": "Samsung Galaxy S27 Ultra Gets BIS Certification, Hinting at Imminent Launch in India",
-      "score": 17.94,
+      "title": "Snapshot: Networks Cover Jensen Huang Senate Testimony",
+      "score": 28.88,
+      "source_count": 2,
+      "published_at": "2026-12-04 15:03 UTC",
+      "topic": "marketing_and_branding",
+      "sources": [
+        {
+          "name": "Adweek",
+          "url": "https://www.adweek.com/tvnewser/snapshot-networks-cover-jensen-huang-senate-testimony/"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute"
+        }
+      ]
+    },
+    {
+      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+      "score": 17.86,
       "source_count": 1,
-      "published_at": "2026-12-04 13:34 UTC",
+      "published_at": "2026-12-04 20:51 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "TechCrunch - Startups",
+          "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/"
+        }
+      ]
+    },
+    {
+      "title": "Elon Musk-led Starlink in India: What we know about pricing, availability and launch timeline - Details so far",
+      "score": 17.5,
+      "source_count": 1,
+      "published_at": "2026-12-04 17:23 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/elon-musk-led-starlink-in-india-what-we-know-about-pricing-availability-and-launch-timeline-details-so-far-11796404066862.html"
+        }
+      ]
+    },
+    {
+      "title": "Xiaomi 18 Pro Colour Options Teased for India Ahead of 2027 Launch",
+      "score": 17.17,
+      "source_count": 1,
+      "published_at": "2026-12-04 14:14 UTC",
       "topic": "tech",
       "sources": [
         {
           "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/mobiles/news/samsung-galaxy-s27-plus-pro-ultra-price-leak-expected-features-12418090"
+          "url": "https://www.gadgets360.com/mobiles/news/xiaomi-18-pro-colour-options-teased-for-india-ahead-of-2027-launch-12418396"
         }
       ]
     },
     {
-      "title": "Acer Googlebook 14 Launched in India Alongside Refreshed Acer Swift Air 14: Price, Specifications",
-      "score": 17.77,
+      "title": "India's roaring growth story faces a 'silent killer",
+      "score": 16.75,
       "source_count": 1,
-      "published_at": "2026-12-04 11:56 UTC",
+      "published_at": "2026-12-04 10:13 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/economy/indicators/rbi-mpc-inflation-india-gdp-8-per-cent-roaring-growth-story-amid-global-weakness-faces-a-silent-killer-economic-challenges-kharif-crops-food-price-increase-fuel-rate-pm-kisan-farmers-policy-middle-class-bills/articleshow/136448870.cms"
+        }
+      ]
+    },
+    {
+      "title": "Meta Open to Launch a Smartphone-Like Device Built Around Muse AI Agent: Report",
+      "score": 16.73,
+      "source_count": 1,
+      "published_at": "2026-12-04 10:04 UTC",
       "topic": "tech",
       "sources": [
         {
           "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/laptops/news/acer-googlebook-14-swift-air-14-price-india-launch-availability-features-12417578"
+          "url": "https://www.gadgets360.com/ai/news/meta-muse-ai-agent-smartphone-launch-hardware-report-12416732"
         }
       ]
     },
     {
-      "title": "India “has not done anything” on testing AI where it is used, IIT Madras’s Ravindran says at GTS",
-      "score": 17.68,
+      "title": "Gaurav Munjal’s New Consumer AI Startup Magic Raises $11 Mn At $55 Mn Valuation",
+      "score": 16.72,
       "source_count": 1,
-      "published_at": "2026-12-04 11:01 UTC",
-      "topic": "tech",
+      "published_at": "2026-12-04 09:56 UTC",
+      "topic": "startups",
       "sources": [
         {
-          "name": "MediaNama",
-          "url": "https://www.medianama.com/2026/12/223-india-not-done-anything-testing-ai-ravindran-gts/"
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/gaurav-munjals-new-consumer-ai-startup-magic-raises-11-mn-at-55-mn-valuation-_/"
         }
       ]
     },
     {
-      "title": "iQOO 16s India Launch Confirmed; Design Teased Ahead of Official Debut",
-      "score": 17.66,
+      "title": "Realme 17 Ultra Chipset and Performance Details Revealed in First Geekbench Listing; India Launch Seems Imminent",
+      "score": 16.51,
       "source_count": 1,
-      "published_at": "2026-12-04 10:53 UTC",
-      "topic": "tech",
-      "sources": [
-        {
-          "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/mobiles/news/iqoo-16s-india-launch-confirm-design-reveal-12417028"
-        }
-      ]
-    },
-    {
-      "title": "Blaupunkt SBW600 Blockbuster Launched in India With 10.4.2-Channel Audio, Dolby Atmos: Price, Specifications",
-      "score": 17.58,
-      "source_count": 1,
-      "published_at": "2026-12-04 10:05 UTC",
+      "published_at": "2026-12-04 07:54 UTC",
       "topic": "tech",
       "sources": [
         {
           "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/audio/news/blaupunkt-sbw600-blockbuster-price-in-india-launch-sale-features-specifications-12416973"
+          "url": "https://www.gadgets360.com/mobiles/news/realme-17-ultra-india-launch-near-chipset-performance-details-revealed-geekbench-specifications-features-12416381"
         }
       ]
     }
