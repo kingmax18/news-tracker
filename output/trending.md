@@ -1,44 +1,44 @@
 # Daily Trending News Shortlist
-> **Generated on:** December 04, 2026 at 03:38 UTC | **Top Stories:** 10
+> **Generated on:** December 04, 2026 at 14:07 UTC | **Top Stories:** 10
 
 ---
 
-### 1. At Flipkart, new CEO Rohit Bhagat inherits a business in transition [4 sources]
-- **Topic:** `Business` | **Score:** `65.25` | **Published:** 2026-12-04 00:00 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/at-flipkart-new-ceo-rohit-bhagat-inherits-a-business-in-transition-11796294908483.html) • [YourStory](https://yourstory.com/2026/12/flipkart-names-rohit-bhagat-as-executive-chair-ceo) • [MediaNama](https://www.medianama.com/2026/12/223-flipkart-rohit-bhagat-new-ceo/) • [Inc42](https://inc42.com/buzz/flipkart-picks-phonepe-chair-rohit-bhagat-to-succeed-kalyan-krishnamurthy/)
+### 1. OYO parent PRISM to file RHP next week, pre-pones IPO launch to December: Sources [2 sources]
+- **Topic:** `Startups` | **Score:** `30.91` | **Published:** 2026-12-04 12:06 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/oyo-parent-prism-to-launch-ipo-next-week/) • [YourStory](https://yourstory.com/2026/12/oyo-parent-prism-rhp-next-week-prepones-ipo-launch-december)
 
-### 2. Anthropic To Set Up A Frontier AI Lab In India By Early 2027 [3 sources]
-- **Topic:** `Business` | **Score:** `48.27` | **Published:** 2026-12-03 13:49 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/anthropic-to-open-ai-lab-in-india-by-early-2027-plans-to-work-with-government-and-local-institutions-11796302308172.html) • [Inc42](https://inc42.com/buzz/anthropic-to-set-up-a-frontier-ai-lab-in-india-by-early-2027/) • [YourStory](https://yourstory.com/2026/12/anthropic-to-set-up-applied-frontier-ai-lab-in-india)
+### 2. Starlink says no pending reply to Indian authorities [2 sources]
+- **Topic:** `Business` | **Score:** `30.9` | **Published:** 2026-12-04 11:56 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/telecom/telecom-news/starlink-complied-with-security-requirements-in-india-says-no-pending-reply-to-authorities/articleshow/136446968.cms) • [YourStory](https://yourstory.com/2026/12/starlink-complied-security-requirements-india)
 
-### 3. Jensen Huang says AI chips were smuggled into China in bruising Senate hearing [3 sources]
-- **Topic:** `Business` | **Score:** `47.73` | **Published:** 2026-12-03 23:02 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/people/jensen-huang-makes-big-admission-on-nvidia-chips-smuggled-into-china-what-he-told-us-senators-11796313283747.html) • [BBC News - Business](https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss) • [The Verge](https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments)
+### 3. InCred Sets ₹123-₹130 IPO Price Band, Eyes $1 Bn Valuation [2 sources]
+- **Topic:** `Startups` | **Score:** `29.44` | **Published:** 2026-12-04 12:21 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/incred-sets-%e2%82%b9123-%e2%82%b9130-ipo-price-band-eyes-1-bn-valuation/) • [YourStory](https://yourstory.com/2026/12/incred-holdings-sets-ipo-price-band-at-rs-123-130-targets-1-billion-valuation)
 
-### 4. Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker [3 sources]
-- **Topic:** `Business` | **Score:** `45.68` | **Published:** 2026-12-03 17:45 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/international/world-news/what-jensen-huang-revealed-about-alice-huang-during-senate-hearing-when-they-first-met-when-their-relationship-ended-and-more/articleshow/136430332.cms) • [Livemint - Companies & Markets](https://www.livemint.com/companies/jensen-huang-admits-he-hid-affair-with-alice-huang-as-nvidia-s-october-statement-comes-under-scrutiny-11796315184108.html) • [BBC News - Business](https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss)
+### 4. RBI To Expand Account Aggregator Framework To Joint Accounts [2 sources]
+- **Topic:** `Business` | **Score:** `29.05` | **Published:** 2026-12-04 08:37 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/economy/policy/rbi-widens-account-aggregator-framework-to-cover-joint-accounts-and-businesses/articleshow/136441306.cms) • [Inc42](https://inc42.com/buzz/rbi-to-expand-account-aggregator-framework-to-joint-legal-entity-accounts/)
 
-### 5. Tesla-SpaceX merger: How Elon Musk plans to combine electric cars, rockets, robotics and AI [2 sources]
-- **Topic:** `Business` | **Score:** `31.05` | **Published:** 2026-12-04 02:58 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/tesla-spacex-merger-how-elon-musk-plans-to-combine-electric-cars-rockets-robotics-and-ai-11796350572138.html) • [The Verge](https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence)
+### 5. Madras HC proposes mediation in Lakshmi Venu's bid to split TVS assets [2 sources]
+- **Topic:** `Business` | **Score:** `26.82` | **Published:** 2026-12-03 11:12 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/madras-hc-proposes-mediation-in-lakshmi-venus-bid-to-split-tvs-assets-11796282437086.html) • [YourStory](https://yourstory.com/2026/12/madras-hc-nudges-tvs-family-mediation-lakshmi-venus-asset-dispute)
 
-### 6. US Senators say Huang 'lying' during testimony [2 sources]
-- **Topic:** `Business` | **Score:** `29.48` | **Published:** 2026-12-04 02:14 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/international/world-news/us-senators-say-jensen-huang-lying-not-forthcoming-during-testimony/articleshow/136437823.cms) • [BBC News - Business](https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss)
+### 6. Samsung Galaxy S27 Ultra Gets BIS Certification, Hinting at Imminent Launch in India [1 source]
+- **Topic:** `Tech` | **Score:** `17.94` | **Published:** 2026-12-04 13:34 UTC
+- **Coverage:** [Gadgets 360](https://www.gadgets360.com/mobiles/news/samsung-galaxy-s27-plus-pro-ultra-price-leak-expected-features-12418090)
 
-### 7. Huang under fire in US Senate: 5 key takeaways [2 sources]
-- **Topic:** `Business` | **Score:** `29.48` | **Published:** 2026-12-04 02:17 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/international/world-news/us-senators-unite-in-grilling-nvidias-jensen-huang-over-national-security-concerns-key-takeaways/articleshow/136437546.cms) • [Livemint - Companies & Markets](https://www.livemint.com/companies/people/you-sold-out-your-country-jensen-huang-grilled-at-senate-hearing-lawmakers-refuse-to-trust-nvidia-ceo-takeaways-11796350084076.html)
+### 7. Acer Googlebook 14 Launched in India Alongside Refreshed Acer Swift Air 14: Price, Specifications [1 source]
+- **Topic:** `Tech` | **Score:** `17.77` | **Published:** 2026-12-04 11:56 UTC
+- **Coverage:** [Gadgets 360](https://www.gadgets360.com/laptops/news/acer-googlebook-14-swift-air-14-price-india-launch-availability-features-12417578)
 
-### 8. Razorpay Files UDRHP, Eyes ₹2,700 Cr Fresh Issue In IPO [2 sources]
-- **Topic:** `Startups` | **Score:** `29.45` | **Published:** 2026-12-04 02:00 UTC
-- **Coverage:** [Inc42](https://inc42.com/buzz/razorpay-files-udrhp-eyes-%e2%82%b92700-cr-fresh-issue-in-ipo/) • [YourStory](https://yourstory.com/2026/12/razorpay-updated-drhp-to-raise-rs-2700-cr-fresh-issue)
+### 8. India “has not done anything” on testing AI where it is used, IIT Madras’s Ravindran says at GTS [1 source]
+- **Topic:** `Tech` | **Score:** `17.68` | **Published:** 2026-12-04 11:01 UTC
+- **Coverage:** [MediaNama](https://www.medianama.com/2026/12/223-india-not-done-anything-testing-ai-ravindran-gts/)
 
-### 9. Meta to limit the reach of unlabelled AI-generated content on Instagram and Facebook [2 sources]
-- **Topic:** `Tech` | **Score:** `29.41` | **Published:** 2026-12-03 11:08 UTC
-- **Coverage:** [Gadgets 360](https://www.gadgets360.com/apps/news/meta-revises-ai-labelling-policy-facebook-instagram-pages-content-rules-12411826) • [MediaNama](https://www.medianama.com/2026/12/223-meta-limit-unlabelled-ai-content-instagram-facebook/)
+### 9. iQOO 16s India Launch Confirmed; Design Teased Ahead of Official Debut [1 source]
+- **Topic:** `Tech` | **Score:** `17.66` | **Published:** 2026-12-04 10:53 UTC
+- **Coverage:** [Gadgets 360](https://www.gadgets360.com/mobiles/news/iqoo-16s-india-launch-confirm-design-reveal-12417028)
 
-### 10. SpiceJet operates no scheduled flights on Thursday [2 sources]
-- **Topic:** `Business` | **Score:** `29.39` | **Published:** 2026-12-04 01:25 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/spicejet-operates-no-scheduled-flights-on-thursday-after-dgca-cuts-daily-cap-by-70/articleshow/136437299.cms) • [Livemint - Companies & Markets](https://www.livemint.com/companies/news/spicejet-operates-no-scheduled-flights-on-thursday-as-financial-crisis-deepens-report-11796312371221.html)
+### 10. Blaupunkt SBW600 Blockbuster Launched in India With 10.4.2-Channel Audio, Dolby Atmos: Price, Specifications [1 source]
+- **Topic:** `Tech` | **Score:** `17.58` | **Published:** 2026-12-04 10:05 UTC
+- **Coverage:** [Gadgets 360](https://www.gadgets360.com/audio/news/blaupunkt-sbw600-blockbuster-price-in-india-launch-sale-features-specifications-12416973)
