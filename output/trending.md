@@ -1,44 +1,44 @@
 # Daily Trending News Shortlist
-> **Generated on:** December 05, 2026 at 14:45 UTC | **Top Stories:** 10
+> **Generated on:** December 05, 2026 at 22:02 UTC | **Top Stories:** 10
 
 ---
 
-### 1. ITC In Talks To Acquire Wellness Brand Vahdam At ₹1,200 Cr Valuation: Report [2 sources]
-- **Topic:** `Business` | **Score:** `30.5` | **Published:** 2026-12-05 08:44 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/itc-in-advanced-talks-to-acquire-vahdam-for-rs-1-200-crore-here-s-all-you-need-to-know-about-the-premium-tea-brand-11796459873008.html) • [Inc42](https://inc42.com/buzz/itc-in-talks-to-acquire-wellness-brand-vahdam-at-%e2%82%b91200-cr-valuation-report/)
+### 1. Tata Sons row: Nirmala Sitharaman urges Parsi elders to help resolve dispute, says prolonged feud could hurt brand [1 source]
+- **Topic:** `Business` | **Score:** `15.82` | **Published:** 2026-12-05 15:29 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/tata-sons-row-nirmala-sitharaman-urges-parsi-elders-to-help-resolve-dispute-says-prolonged-feud-could-hurt-brand-11796479674268.html)
 
-### 2. Kusha Kapila’s innerwear brand Underneat mints  ₹1.3 crore profit,  ₹80 crore revenue in FY26 [1 source]
-- **Topic:** `Business` | **Score:** `17.9` | **Published:** 2026-12-05 13:45 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/kusha-kapila-s-innerwear-brand-underneat-mints-1-3-crore-profit-80-crore-revenue-in-fy26-11796476365002.html)
+### 2. Alienkind Logs ₹5.8 Cr Loss On ₹6.5 Cr Revenue In FY26 [1 source]
+- **Topic:** `Startups` | **Score:** `15.76` | **Published:** 2026-12-05 14:59 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/alienkind-logs-%e2%82%b95-8-cr-loss-on-%e2%82%b96-5-cr-revenue-in-fy26/)
 
-### 3. Madhuri Dixit’s Son Ryan Nene’s AI Startup Interlatent Secures Y Combinator Backing [1 source]
-- **Topic:** `Startups` | **Score:** `17.64` | **Published:** 2026-12-05 11:18 UTC
-- **Coverage:** [Inc42](https://inc42.com/buzz/madhuri-dixits-son-ryan-nenes-ai-startup-interlatent-secures-y-combinator-backing/)
+### 3. Air India cuts free airport lounge access for Maharaja Club members: Which airports will retain the benefit [1 source]
+- **Topic:** `Business` | **Score:** `15.35` | **Published:** 2026-12-05 11:02 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/air-india-cuts-free-airport-lounge-access-for-maharaja-club-members-which-airports-will-retain-the-benefit-11796466684619.html)
 
-### 4. Burn, Bust & Broken Bets: India’s Startup Shutdowns In 2026 [1 source]
-- **Topic:** `Startups` | **Score:** `17.23` | **Published:** 2026-12-05 07:24 UTC
-- **Coverage:** [Inc42](https://inc42.com/buzz/burn-bust-broken-bets-indias-startup-shutdowns-in-2026/)
+### 4. AI can crunch numbers and value businesses. But can it make you a better investor? Aswath Damodaran offers a reality check [1 source]
+- **Topic:** `Business` | **Score:** `15.34` | **Published:** 2026-12-05 10:52 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/markets/stocks/news/ai-can-crunch-numbers-and-value-businesses-but-can-it-make-you-a-better-investor-aswath-damodaran-offers-a-reality-check/articleshow/136477648.cms)
 
-### 5. Scale AI layoffs: Meta-backed startup cuts dozens of jobs in frontier data team amid restructuring [1 source]
-- **Topic:** `Business` | **Score:** `16.96` | **Published:** 2026-12-05 04:47 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/scale-ai-layoffs-meta-backed-startup-cuts-dozens-of-jobs-in-frontier-data-team-amid-restructuring-11796444709847.html)
+### 5. InCred’s H1 FY27 Profit Jumps 65% YoY To ₹320 Cr, Eyes Secured Lending Expansion [1 source]
+- **Topic:** `Startups` | **Score:** `15.27` | **Published:** 2026-12-05 10:14 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/increds-h1-fy27-profit-jumps-65-yoy-to-%e2%82%b9320-cr-eyes-secured-lending-expansion/)
 
-### 6. India hopes to resolve Scotch issue with UK soon [1 source]
-- **Topic:** `Business` | **Score:** `16.39` | **Published:** 2026-12-05 13:42 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/cons-products/liquor/india-hopes-to-resolve-bulk-scotch-import-issue-with-uk-soon-finance-minister-sitharaman/articleshow/136482097.cms)
+### 6. Yo, one of the most pointless apps ever, is back [1 source]
+- **Topic:** `Tech` | **Score:** `14.88` | **Published:** 2026-12-05 20:55 UTC
+- **Coverage:** [The Verge](https://www.theverge.com/tech/1050940/yo-social-app-back)
 
-### 7. How to Check a Used Smartphone Before Buying in India: A Step-by-Step Guide [1 source]
-- **Topic:** `Tech` | **Score:** `16.37` | **Published:** 2026-12-05 13:30 UTC
-- **Coverage:** [Gadgets 360](https://www.gadgets360.com/how-to/features/how-to-check-a-used-smartphone-before-buying-in-india-a-step-by-step-guide-12402369)
+### 7. Fortnite launches its ‘next era’ with a new way to play [1 source]
+- **Topic:** `Tech` | **Score:** `14.84` | **Published:** 2026-12-05 20:33 UTC
+- **Coverage:** [The Verge](https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person)
 
-### 8. Indian Soonicorn Tracker: List Of India’s Unicorns Of Tomorrow [1 source]
-- **Topic:** `Startups` | **Score:** `16.34` | **Published:** 2026-12-05 13:15 UTC
-- **Coverage:** [Inc42](https://inc42.com/features/indian-soonicorn-tracker-list-of-indias-unicorns-of-tomorrow/)
+### 8. US official: China tested a new kind of space weapon nobody else has [1 source]
+- **Topic:** `Tech` | **Score:** `14.83` | **Published:** 2026-12-05 20:24 UTC
+- **Coverage:** [Ars Technica](https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/)
 
-### 9. India, Canada discuss progress of trade pact talks [1 source]
-- **Topic:** `Business` | **Score:** `16.33` | **Published:** 2026-12-05 13:05 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-discuss-progress-of-cepa-talks-focus-on-market-access-investments/articleshow/136481336.cms)
+### 9. Congress keeps DMK guessing as INDIA bloc strains [1 source]
+- **Topic:** `Business` | **Score:** `14.78` | **Published:** 2026-12-05 05:34 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/politics-and-nation/congress-to-engage-rjd-ncp-sp-but-keeps-dmk-at-arms-length-after-delimitation-vote/articleshow/136471979.cms)
 
-### 10. Best Phones for Video Recording Under Rs. 30,000 in India: Redmi Note 15 5G, Motorola Edge 70 Fusion and More [1 source]
-- **Topic:** `Tech` | **Score:** `16.16` | **Published:** 2026-12-05 11:30 UTC
-- **Coverage:** [Gadgets 360](https://www.gadgets360.com/mobiles/features/best-phones-for-video-recording-under-rs-30000-in-india-redmi-note-15-5g-motorola-edge-70-fusion-and-more-12402011)
+### 10. OpenAI and Anthropic found ‘weaknesses’ in internet cryptography [1 source]
+- **Topic:** `Tech` | **Score:** `14.77` | **Published:** 2026-12-05 19:49 UTC
+- **Coverage:** [The Verge](https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography)
