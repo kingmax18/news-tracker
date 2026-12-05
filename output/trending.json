@@ -1,146 +1,142 @@
 {
-  "generated_at": "2026-12-04 22:13:43 UTC",
+  "generated_at": "2026-12-05 04:48:20 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "Expired flavouring found at Reliance Campa bottler",
-      "score": 29.21,
+      "title": "Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+      "score": 30.85,
       "source_count": 2,
-      "published_at": "2026-12-04 18:13 UTC",
+      "published_at": "2026-12-05 02:08 UTC",
       "topic": "business",
       "sources": [
         {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/cons-products/food/fssai-finds-expired-flavouring-at-reliances-campa-bottler-of-ex-cricketer-muralitharan/articleshow/136454649.cms"
+          "name": "BBC News - Business",
+          "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/muttiah-muralitharan-linked-factory-bottling-reliances-campa-drinks-flagged-over-expired-flavouring-11796407606663.html"
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/"
         }
       ]
     },
     {
-      "title": "Flipkart moves to transfer NBFC licence to PhonePe; duo seek RBI nod",
-      "score": 28.91,
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "score": 29.39,
       "source_count": 2,
-      "published_at": "2026-12-04 15:24 UTC",
+      "published_at": "2026-12-05 02:34 UTC",
       "topic": "business",
       "sources": [
         {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/flipkart-moves-to-hand-nbfc-licence-to-phonepe-duo-seek-rbi-nod-11796387071640.html"
-        },
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/flipkart-seeks-rbi-nod-to-transfer-lending-business-to-phonepe-report/"
-        }
-      ]
-    },
-    {
-      "title": "Snapshot: Networks Cover Jensen Huang Senate Testimony",
-      "score": 28.88,
-      "source_count": 2,
-      "published_at": "2026-12-04 15:03 UTC",
-      "topic": "marketing_and_branding",
-      "sources": [
-        {
-          "name": "Adweek",
-          "url": "https://www.adweek.com/tvnewser/snapshot-networks-cover-jensen-huang-senate-testimony/"
+          "name": "BBC News - Business",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "The Verge",
-          "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute"
+          "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
         }
       ]
     },
     {
-      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
-      "score": 17.86,
+      "title": "Indian equities may rebound in 2027, Nifty 50 seen at 28,500 as earnings growth accelerates: Goldman Sachs",
+      "score": 16.39,
       "source_count": 1,
-      "published_at": "2026-12-04 20:51 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "TechCrunch - Startups",
-          "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/"
-        }
-      ]
-    },
-    {
-      "title": "Elon Musk-led Starlink in India: What we know about pricing, availability and launch timeline - Details so far",
-      "score": 17.5,
-      "source_count": 1,
-      "published_at": "2026-12-04 17:23 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/elon-musk-led-starlink-in-india-what-we-know-about-pricing-availability-and-launch-timeline-details-so-far-11796404066862.html"
-        }
-      ]
-    },
-    {
-      "title": "Xiaomi 18 Pro Colour Options Teased for India Ahead of 2027 Launch",
-      "score": 17.17,
-      "source_count": 1,
-      "published_at": "2026-12-04 14:14 UTC",
-      "topic": "tech",
-      "sources": [
-        {
-          "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/mobiles/news/xiaomi-18-pro-colour-options-teased-for-india-ahead-of-2027-launch-12418396"
-        }
-      ]
-    },
-    {
-      "title": "India's roaring growth story faces a 'silent killer",
-      "score": 16.75,
-      "source_count": 1,
-      "published_at": "2026-12-04 10:13 UTC",
+      "published_at": "2026-12-05 03:47 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/economy/indicators/rbi-mpc-inflation-india-gdp-8-per-cent-roaring-growth-story-amid-global-weakness-faces-a-silent-killer-economic-challenges-kharif-crops-food-price-increase-fuel-rate-pm-kisan-farmers-policy-middle-class-bills/articleshow/136448870.cms"
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/indian-equities-may-rebound-in-2027-nifty-50-seen-at-28500-as-earnings-growth-accelerates-goldman-sachs/articleshow/136470176.cms"
         }
       ]
     },
     {
-      "title": "Meta Open to Launch a Smartphone-Like Device Built Around Muse AI Agent: Report",
-      "score": 16.73,
+      "title": "From Astrobase To Secret Alchemist  — Indian Startups Raised About $219 Mn This Week",
+      "score": 16.36,
       "source_count": 1,
-      "published_at": "2026-12-04 10:04 UTC",
-      "topic": "tech",
-      "sources": [
-        {
-          "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/ai/news/meta-muse-ai-agent-smartphone-launch-hardware-report-12416732"
-        }
-      ]
-    },
-    {
-      "title": "Gaurav Munjal’s New Consumer AI Startup Magic Raises $11 Mn At $55 Mn Valuation",
-      "score": 16.72,
-      "source_count": 1,
-      "published_at": "2026-12-04 09:56 UTC",
+      "published_at": "2026-12-05 03:30 UTC",
       "topic": "startups",
       "sources": [
         {
           "name": "Inc42",
-          "url": "https://inc42.com/buzz/gaurav-munjals-new-consumer-ai-startup-magic-raises-11-mn-at-55-mn-valuation-_/"
+          "url": "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week/"
         }
       ]
     },
     {
-      "title": "Realme 17 Ultra Chipset and Performance Details Revealed in First Geekbench Listing; India Launch Seems Imminent",
-      "score": 16.51,
+      "title": "Best 7,000mAh Battery Phones Under Rs. 25,000 in India: Moto G77 Power, OnePlus N6x and More",
+      "score": 16.36,
       "source_count": 1,
-      "published_at": "2026-12-04 07:54 UTC",
+      "published_at": "2026-12-05 03:30 UTC",
       "topic": "tech",
       "sources": [
         {
           "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/mobiles/news/realme-17-ultra-india-launch-near-chipset-performance-details-revealed-geekbench-specifications-features-12416381"
+          "url": "https://www.gadgets360.com/mobiles/features/best-7000mah-battery-phones-under-rs-25000-in-india-moto-g77-power-oneplus-n6x-oppo-k14-12397980"
+        }
+      ]
+    },
+    {
+      "title": "No more wafers’: TSMC CEO's joking remark flags AI chip supply crunch as company adds $100 billion to US investments",
+      "score": 16.35,
+      "source_count": 1,
+      "published_at": "2026-12-05 03:21 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/no-more-wafers-tsmc-ceos-joking-remark-flags-ai-chip-supply-crunch-as-company-adds-100-billion-to-us-investments-11796439158126.html"
+        }
+      ]
+    },
+    {
+      "title": "Google surpasses Nvidia in market cap as Jensen Huang's company delayed an SEC quarterly filing over ‘material weakness",
+      "score": 16.34,
+      "source_count": 1,
+      "published_at": "2026-12-05 03:14 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/google-surpasses-nvidia-in-market-cap-as-jensen-huangs-company-delayed-an-sec-quarterly-filing-over-material-weakness-11796437144277.html"
+        }
+      ]
+    },
+    {
+      "title": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huangs affairs",
+      "score": 16.18,
+      "source_count": 1,
+      "published_at": "2026-12-05 01:42 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/nvidia-misses-quarterly-filing-deadline-for-first-time-in-20-years-amid-jensen-huang-controversy-what-we-know-so-far-11796433618680.html"
+        }
+      ]
+    },
+    {
+      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "score": 15.95,
+      "source_count": 1,
+      "published_at": "2026-12-04 23:32 UTC",
+      "topic": "tech",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"
+        }
+      ]
+    },
+    {
+      "title": "Starlink Says It Meets India’s Security Norms, Awaits Approvals For Launch",
+      "score": 15.82,
+      "source_count": 1,
+      "published_at": "2026-12-04 07:51 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/starlink-says-it-meets-indias-security-norms-awaits-approvals-for-launch/"
         }
       ]
     }
