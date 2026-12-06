@@ -1,44 +1,44 @@
 # Daily Trending News Shortlist
-> **Generated on:** December 06, 2026 at 04:22 UTC | **Top Stories:** 10
+> **Generated on:** December 06, 2026 at 14:44 UTC | **Top Stories:** 10
 
 ---
 
-### 1. The sari is having a moment, with biz in its folds [2 sources]
-- **Topic:** `Business` | **Score:** `29.42` | **Published:** 2026-12-06 02:23 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/the-sari-economy-reinvention-adds-new-value-to-indias-six-yard-classic/articleshow/136491921.cms) • [The Verge](https://www.theverge.com/entertainment/1050453/solitaire-games-2026)
+### 1. Why Nikhil Kamath dropped his startup city plan [2 sources]
+- **Topic:** `Business` | **Score:** `32.29` | **Published:** 2026-12-06 11:34 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/new-updates/nikhil-kamath-wanted-to-build-a-startup-city-near-goa-maharashtra-border-reveals-why-he-abandoned-the-plan/articleshow/136497552.cms) • [Livemint - Companies & Markets](https://www.livemint.com/companies/people/nikhil-kamaths-goa-startup-city-plan-stalled-after-an-18-month-land-hunt-can-gift-city-help-india-build-its-own-dubai-11796553127435.html)
 
-### 2. India's dirty air is taxing the working poor [1 source]
-- **Topic:** `Business` | **Score:** `16.32` | **Published:** 2026-12-06 02:36 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/india/the-smog-tax-indias-outdoor-workers-pay-with-their-health-and-wages/articleshow/136491922.cms)
+### 2. Adani Ports acquires Karanja Terminal for Rs 682 cr, plans Rs 2,000 Cr expansion near Mumbai [2 sources]
+- **Topic:** `Business` | **Score:** `30.48` | **Published:** 2026-12-06 08:34 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/adani-ports-acquires-karanja-terminal-for-rs-682-crore-plans-rs-2-000-crore-investment-over-next-decade-what-we-know-11796542106190.html) • [YourStory](https://yourstory.com/2026/12/adani-ports-acquires-karanja-terminal-for-rs-682-cr)
 
-### 3. Health, security, AI: test your business creativity with Edition 261 of our weekly quiz! [1 source]
-- **Topic:** `Startups` | **Score:** `16.31` | **Published:** 2026-12-06 02:35 UTC
-- **Coverage:** [YourStory](https://yourstory.com/2026/12/health-security-ai-business-creativity-entrepreneur-quiz)
+### 3. FirstCry parent cuts Swara Baby Products' IPO size to Rs 632 cr from Rs 800 Cr [2 sources]
+- **Topic:** `Business` | **Score:** `28.99` | **Published:** 2026-12-06 08:39 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/firstcry-parent-brainbees-solutions-swara-baby-ipo-cut-rs-800-crore-to-631-crore-file-prospectus-markets-subscribe-66-pc-11796535008774.html) • [YourStory](https://yourstory.com/2026/12/firstcry-parent-cuts-swara-baby-products-ipo-size)
 
-### 4. Big Tech's battle to own the AI workspace [1 source]
-- **Topic:** `Business` | **Score:** `16.29` | **Published:** 2026-12-06 02:20 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/company/corporate-trends/battle-for-ai-workspace-future-of-work-microsoft-anthropic-openai/articleshow/136491920.cms)
+### 4. Turn AI from a job eliminator into a job creator’: Narayana Murthy's message to India's IT industry [1 source]
+- **Topic:** `Business` | **Score:** `17.71` | **Published:** 2026-12-06 11:58 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/turn-ai-from-a-job-eliminator-into-a-job-creator-narayana-murthys-message-to-indias-it-industry-11796556954557.html)
 
-### 5. India’s alternative to Chicken’s Neck takes shape [1 source]
-- **Topic:** `Business` | **Score:** `16.27` | **Published:** 2026-12-06 02:11 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/india/kaladan-project-india-myanmar-highway-northeast-connectivity-chicken-neck-corridor/articleshow/136491870.cms)
+### 5. Rocket Crash: Reality Check For India’s AI Dream [1 source]
+- **Topic:** `Startups` | **Score:** `17.04` | **Published:** 2026-12-06 05:30 UTC
+- **Coverage:** [Inc42](https://inc42.com/features/rocket-crash-reality-check-for-indias-ai-dream/)
 
-### 6. Keralam goes big on power with Rs 7,080 crore plan [1 source]
-- **Topic:** `Business` | **Score:** `14.93` | **Published:** 2026-12-06 03:40 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/energy/power/keralam-clears-rs-7080-crore-power-project-linking-kakkayam-and-kuttiady-dams/articleshow/136492552.cms)
+### 6. Business secretary warns against laws to slow AI development [1 source]
+- **Topic:** `Business` | **Score:** `16.5` | **Published:** 2026-12-06 14:43 UTC
+- **Coverage:** [BBC News - Business](https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss)
 
-### 7. Elon Musk asks X users to use X Money, says service is ‘post-quantum’ ready amid NSA’s advisory | Details [1 source]
-- **Topic:** `Business` | **Score:** `14.93` | **Published:** 2026-12-06 03:41 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/elon-musk-asks-x-users-to-use-x-money-says-service-is-post-quantum-ready-amid-nsa-s-advisory-details-11796527796066.html)
+### 7. Air India addresses claims on Kolkata–Delhi flight [1 source]
+- **Topic:** `Business` | **Score:** `16.17` | **Published:** 2026-12-06 11:36 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/air-india-addresses-claims-regarding-ai2502-kolkatadelhi-flight-defends-pilot-on-flight-announcement/articleshow/136498882.cms)
 
-### 8. Bengaluru couple compares living costs in Goa [1 source]
-- **Topic:** `Business` | **Score:** `14.92` | **Published:** 2026-12-06 03:34 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/new-updates/bengaluru-couple-moves-to-goa-compares-cost-of-living-in-both-cities-reveals-expenses-on-house-help-groceries-petrol-transport-movie-outings-and-more/articleshow/136492261.cms)
+### 8. Tata Sons prepares for IPO by August 2027, but Tata Trusts dispute could delay India's potential stock market listing [1 source]
+- **Topic:** `Business` | **Score:** `16.1` | **Published:** 2026-12-06 10:52 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/tata-sons-prepares-for-ipo-by-august-2027-but-tata-trusts-dispute-could-delay-indias-potential-stock-market-listing-11796551474645.html)
 
-### 9. What will Bumble CEO Whitney Wolfe Herd get after $1.3 billion Ithaca deal? Inside her $5.7 million exit payout [1 source]
-- **Topic:** `Business` | **Score:** `14.83` | **Published:** 2026-12-06 02:41 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/people/what-will-bumble-ceo-whitney-wolfe-herd-get-after-1-3-billion-ithaca-deal-inside-her-5-7-million-exit-payout-11796523462009.html)
+### 9. BofA's former India CEO Kaku Nakhate dies [1 source]
+- **Topic:** `Business` | **Score:** `15.93` | **Published:** 2026-12-06 09:16 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/india/bank-of-americas-former-india-ceo-kaku-nakhate-dies/articleshow/136496794.cms)
 
-### 10. Skilled tradespeople vs engineers: SpaceX President says specialised workers earning more as US faces labour shortage [1 source]
-- **Topic:** `Business` | **Score:** `14.82` | **Published:** 2026-12-06 02:36 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/skilled-tradespeople-vs-engineers-spacex-president-says-specialised-workers-earning-more-as-us-faces-labour-shortage-11796523757681.html)
+### 10. Honda weighs flex-fuel hybrid vehicles for India [1 source]
+- **Topic:** `Business` | **Score:** `15.9` | **Published:** 2026-12-06 08:56 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/auto/cars-uvs/honda-weighs-flex-fuel-hybrid-vehicles-for-india-as-automaker-looks-to-widen-powertrain-options/articleshow/136496445.cms)

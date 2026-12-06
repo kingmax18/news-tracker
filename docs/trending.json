@@ -1,138 +1,146 @@
 {
-  "generated_at": "2026-12-06 04:22:21 UTC",
+  "generated_at": "2026-12-06 14:44:30 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "The sari is having a moment, with biz in its folds",
-      "score": 29.42,
+      "title": "Why Nikhil Kamath dropped his startup city plan",
+      "score": 32.29,
       "source_count": 2,
-      "published_at": "2026-12-06 02:23 UTC",
+      "published_at": "2026-12-06 11:34 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/the-sari-economy-reinvention-adds-new-value-to-indias-six-yard-classic/articleshow/136491921.cms"
+          "url": "https://economictimes.indiatimes.com/news/new-updates/nikhil-kamath-wanted-to-build-a-startup-city-near-goa-maharashtra-border-reveals-why-he-abandoned-the-plan/articleshow/136497552.cms"
         },
         {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026"
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/people/nikhil-kamaths-goa-startup-city-plan-stalled-after-an-18-month-land-hunt-can-gift-city-help-india-build-its-own-dubai-11796553127435.html"
         }
       ]
     },
     {
-      "title": "India's dirty air is taxing the working poor",
-      "score": 16.32,
-      "source_count": 1,
-      "published_at": "2026-12-06 02:36 UTC",
+      "title": "Adani Ports acquires Karanja Terminal for Rs 682 cr, plans Rs 2,000 Cr expansion near Mumbai",
+      "score": 30.48,
+      "source_count": 2,
+      "published_at": "2026-12-06 08:34 UTC",
       "topic": "business",
       "sources": [
         {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/india/the-smog-tax-indias-outdoor-workers-pay-with-their-health-and-wages/articleshow/136491922.cms"
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/adani-ports-acquires-karanja-terminal-for-rs-682-crore-plans-rs-2-000-crore-investment-over-next-decade-what-we-know-11796542106190.html"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/adani-ports-acquires-karanja-terminal-for-rs-682-cr"
         }
       ]
     },
     {
-      "title": "Health, security, AI: test your business creativity with Edition 261 of our weekly quiz!",
-      "score": 16.31,
+      "title": "FirstCry parent cuts Swara Baby Products' IPO size to Rs 632 cr from Rs 800 Cr",
+      "score": 28.99,
+      "source_count": 2,
+      "published_at": "2026-12-06 08:39 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/firstcry-parent-brainbees-solutions-swara-baby-ipo-cut-rs-800-crore-to-631-crore-file-prospectus-markets-subscribe-66-pc-11796535008774.html"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/firstcry-parent-cuts-swara-baby-products-ipo-size"
+        }
+      ]
+    },
+    {
+      "title": "Turn AI from a job eliminator into a job creator’: Narayana Murthy's message to India's IT industry",
+      "score": 17.71,
       "source_count": 1,
-      "published_at": "2026-12-06 02:35 UTC",
+      "published_at": "2026-12-06 11:58 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/turn-ai-from-a-job-eliminator-into-a-job-creator-narayana-murthys-message-to-indias-it-industry-11796556954557.html"
+        }
+      ]
+    },
+    {
+      "title": "Rocket Crash: Reality Check For India’s AI Dream",
+      "score": 17.04,
+      "source_count": 1,
+      "published_at": "2026-12-06 05:30 UTC",
       "topic": "startups",
       "sources": [
         {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/health-security-ai-business-creativity-entrepreneur-quiz"
+          "name": "Inc42",
+          "url": "https://inc42.com/features/rocket-crash-reality-check-for-indias-ai-dream/"
         }
       ]
     },
     {
-      "title": "Big Tech's battle to own the AI workspace",
-      "score": 16.29,
+      "title": "Business secretary warns against laws to slow AI development",
+      "score": 16.5,
       "source_count": 1,
-      "published_at": "2026-12-06 02:20 UTC",
+      "published_at": "2026-12-06 14:43 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "BBC News - Business",
+          "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "Air India addresses claims on Kolkata–Delhi flight",
+      "score": 16.17,
+      "source_count": 1,
+      "published_at": "2026-12-06 11:36 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/battle-for-ai-workspace-future-of-work-microsoft-anthropic-openai/articleshow/136491920.cms"
+          "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/air-india-addresses-claims-regarding-ai2502-kolkatadelhi-flight-defends-pilot-on-flight-announcement/articleshow/136498882.cms"
         }
       ]
     },
     {
-      "title": "India’s alternative to Chicken’s Neck takes shape",
-      "score": 16.27,
+      "title": "Tata Sons prepares for IPO by August 2027, but Tata Trusts dispute could delay India's potential stock market listing",
+      "score": 16.1,
       "source_count": 1,
-      "published_at": "2026-12-06 02:11 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/india/kaladan-project-india-myanmar-highway-northeast-connectivity-chicken-neck-corridor/articleshow/136491870.cms"
-        }
-      ]
-    },
-    {
-      "title": "Keralam goes big on power with Rs 7,080 crore plan",
-      "score": 14.93,
-      "source_count": 1,
-      "published_at": "2026-12-06 03:40 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/energy/power/keralam-clears-rs-7080-crore-power-project-linking-kakkayam-and-kuttiady-dams/articleshow/136492552.cms"
-        }
-      ]
-    },
-    {
-      "title": "Elon Musk asks X users to use X Money, says service is ‘post-quantum’ ready amid NSA’s advisory | Details",
-      "score": 14.93,
-      "source_count": 1,
-      "published_at": "2026-12-06 03:41 UTC",
+      "published_at": "2026-12-06 10:52 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/elon-musk-asks-x-users-to-use-x-money-says-service-is-post-quantum-ready-amid-nsa-s-advisory-details-11796527796066.html"
+          "url": "https://www.livemint.com/companies/news/tata-sons-prepares-for-ipo-by-august-2027-but-tata-trusts-dispute-could-delay-indias-potential-stock-market-listing-11796551474645.html"
         }
       ]
     },
     {
-      "title": "Bengaluru couple compares living costs in Goa",
-      "score": 14.92,
+      "title": "BofA's former India CEO Kaku Nakhate dies",
+      "score": 15.93,
       "source_count": 1,
-      "published_at": "2026-12-06 03:34 UTC",
+      "published_at": "2026-12-06 09:16 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/new-updates/bengaluru-couple-moves-to-goa-compares-cost-of-living-in-both-cities-reveals-expenses-on-house-help-groceries-petrol-transport-movie-outings-and-more/articleshow/136492261.cms"
+          "url": "https://economictimes.indiatimes.com/news/india/bank-of-americas-former-india-ceo-kaku-nakhate-dies/articleshow/136496794.cms"
         }
       ]
     },
     {
-      "title": "What will Bumble CEO Whitney Wolfe Herd get after $1.3 billion Ithaca deal? Inside her $5.7 million exit payout",
-      "score": 14.83,
+      "title": "Honda weighs flex-fuel hybrid vehicles for India",
+      "score": 15.9,
       "source_count": 1,
-      "published_at": "2026-12-06 02:41 UTC",
+      "published_at": "2026-12-06 08:56 UTC",
       "topic": "business",
       "sources": [
         {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/people/what-will-bumble-ceo-whitney-wolfe-herd-get-after-1-3-billion-ithaca-deal-inside-her-5-7-million-exit-payout-11796523462009.html"
-        }
-      ]
-    },
-    {
-      "title": "Skilled tradespeople vs engineers: SpaceX President says specialised workers earning more as US faces labour shortage",
-      "score": 14.82,
-      "source_count": 1,
-      "published_at": "2026-12-06 02:36 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/skilled-tradespeople-vs-engineers-spacex-president-says-specialised-workers-earning-more-as-us-faces-labour-shortage-11796523757681.html"
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/industry/auto/cars-uvs/honda-weighs-flex-fuel-hybrid-vehicles-for-india-as-automaker-looks-to-widen-powertrain-options/articleshow/136496445.cms"
         }
       ]
     }
