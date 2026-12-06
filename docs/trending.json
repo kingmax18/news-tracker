@@ -1,146 +1,134 @@
 {
-  "generated_at": "2026-12-06 14:44:30 UTC",
+  "generated_at": "2026-12-06 22:06:50 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "Why Nikhil Kamath dropped his startup city plan",
-      "score": 32.29,
-      "source_count": 2,
-      "published_at": "2026-12-06 11:34 UTC",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "score": 17.96,
+      "source_count": 1,
+      "published_at": "2026-12-06 21:42 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "TechCrunch - Startups",
+          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+        }
+      ]
+    },
+    {
+      "title": "Thiel-Backed $2 Billion Startup Bets AI Collars Can Rule Cattle",
+      "score": 17.75,
+      "source_count": 1,
+      "published_at": "2026-12-06 19:45 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/thielbacked-2-billion-startup-bets-ai-collars-can-rule-cattle-11796586308289.html"
+        }
+      ]
+    },
+    {
+      "title": "Apple could build an App Store for AI agents",
+      "score": 16.2,
+      "source_count": 1,
+      "published_at": "2026-12-06 19:11 UTC",
+      "topic": "tech",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+        }
+      ]
+    },
+    {
+      "title": "A Japanese co is betting big on India's fin hub",
+      "score": 16.16,
+      "source_count": 1,
+      "published_at": "2026-12-06 18:52 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/new-updates/nikhil-kamath-wanted-to-build-a-startup-city-near-goa-maharashtra-border-reveals-why-he-abandoned-the-plan/articleshow/136497552.cms"
-        },
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/people/nikhil-kamaths-goa-startup-city-plan-stalled-after-an-18-month-land-hunt-can-gift-city-help-india-build-its-own-dubai-11796553127435.html"
+          "url": "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/sumitomo-realty-bets-big-on-mumbai-to-invest-another-50-billion-yen-by-march-2027/articleshow/136508117.cms"
         }
       ]
     },
     {
-      "title": "Adani Ports acquires Karanja Terminal for Rs 682 cr, plans Rs 2,000 Cr expansion near Mumbai",
-      "score": 30.48,
-      "source_count": 2,
-      "published_at": "2026-12-06 08:34 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/adani-ports-acquires-karanja-terminal-for-rs-682-crore-plans-rs-2-000-crore-investment-over-next-decade-what-we-know-11796542106190.html"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/adani-ports-acquires-karanja-terminal-for-rs-682-cr"
-        }
-      ]
-    },
-    {
-      "title": "FirstCry parent cuts Swara Baby Products' IPO size to Rs 632 cr from Rs 800 Cr",
-      "score": 28.99,
-      "source_count": 2,
-      "published_at": "2026-12-06 08:39 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/firstcry-parent-brainbees-solutions-swara-baby-ipo-cut-rs-800-crore-to-631-crore-file-prospectus-markets-subscribe-66-pc-11796535008774.html"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/firstcry-parent-cuts-swara-baby-products-ipo-size"
-        }
-      ]
-    },
-    {
-      "title": "Turn AI from a job eliminator into a job creator’: Narayana Murthy's message to India's IT industry",
-      "score": 17.71,
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible",
+      "score": 15.92,
       "source_count": 1,
-      "published_at": "2026-12-06 11:58 UTC",
-      "topic": "business",
+      "published_at": "2026-12-06 16:32 UTC",
+      "topic": "startups",
       "sources": [
         {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/turn-ai-from-a-job-eliminator-into-a-job-creator-narayana-murthys-message-to-indias-it-industry-11796556954557.html"
+          "name": "TechCrunch - Startups",
+          "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
         }
       ]
     },
     {
-      "title": "Rocket Crash: Reality Check For India’s AI Dream",
-      "score": 17.04,
+      "title": "YouTube is demonetizing AI music",
+      "score": 15.9,
       "source_count": 1,
-      "published_at": "2026-12-06 05:30 UTC",
+      "published_at": "2026-12-06 16:21 UTC",
+      "topic": "tech",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+        }
+      ]
+    },
+    {
+      "title": "Warren Buffett India links: Which company did he invest in? Who was his biggest connection? When did he visit New Delhi?",
+      "score": 15.89,
+      "source_count": 1,
+      "published_at": "2026-12-06 16:17 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/people/warren-buffet-india-links-which-company-did-he-invest-in-who-was-his-biggest-connection-when-did-he-visit-new-delhi-11796569771183.html"
+        }
+      ]
+    },
+    {
+      "title": "Indian Startup IPO Tracker 2026",
+      "score": 15.82,
+      "source_count": 1,
+      "published_at": "2026-12-06 15:34 UTC",
       "topic": "startups",
       "sources": [
         {
           "name": "Inc42",
-          "url": "https://inc42.com/features/rocket-crash-reality-check-for-indias-ai-dream/"
+          "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/"
         }
       ]
     },
     {
-      "title": "Business secretary warns against laws to slow AI development",
-      "score": 16.5,
+      "title": "India rejects Pak’s Balochistan mine attack claim",
+      "score": 15.81,
       "source_count": 1,
-      "published_at": "2026-12-06 14:43 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "BBC News - Business",
-          "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "Air India addresses claims on Kolkata–Delhi flight",
-      "score": 16.17,
-      "source_count": 1,
-      "published_at": "2026-12-06 11:36 UTC",
+      "published_at": "2026-12-06 15:27 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/air-india-addresses-claims-regarding-ai2502-kolkatadelhi-flight-defends-pilot-on-flight-announcement/articleshow/136498882.cms"
+          "url": "https://economictimes.indiatimes.com/news/india/india-rejects-pakistans-allegations-over-balochistan-attack-calls-them-baseless/articleshow/136503608.cms"
         }
       ]
     },
     {
-      "title": "Tata Sons prepares for IPO by August 2027, but Tata Trusts dispute could delay India's potential stock market listing",
-      "score": 16.1,
+      "title": "India-US trade deal may finally be turning the corner",
+      "score": 15.48,
       "source_count": 1,
-      "published_at": "2026-12-06 10:52 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/tata-sons-prepares-for-ipo-by-august-2027-but-tata-trusts-dispute-could-delay-indias-potential-stock-market-listing-11796551474645.html"
-        }
-      ]
-    },
-    {
-      "title": "BofA's former India CEO Kaku Nakhate dies",
-      "score": 15.93,
-      "source_count": 1,
-      "published_at": "2026-12-06 09:16 UTC",
+      "published_at": "2026-12-06 12:19 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/india/bank-of-americas-former-india-ceo-kaku-nakhate-dies/articleshow/136496794.cms"
-        }
-      ]
-    },
-    {
-      "title": "Honda weighs flex-fuel hybrid vehicles for India",
-      "score": 15.9,
-      "source_count": 1,
-      "published_at": "2026-12-06 08:56 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/auto/cars-uvs/honda-weighs-flex-fuel-hybrid-vehicles-for-india-as-automaker-looks-to-widen-powertrain-options/articleshow/136496445.cms"
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/will-soon-finalise-good-first-tranche-of-india-us-bilateral-trade-pact-piyush-goyal/articleshow/136499880.cms"
         }
       ]
     }
