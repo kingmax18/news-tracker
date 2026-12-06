@@ -1,44 +1,44 @@
 # Daily Trending News Shortlist
-> **Generated on:** December 05, 2026 at 22:02 UTC | **Top Stories:** 10
+> **Generated on:** December 06, 2026 at 04:22 UTC | **Top Stories:** 10
 
 ---
 
-### 1. Tata Sons row: Nirmala Sitharaman urges Parsi elders to help resolve dispute, says prolonged feud could hurt brand [1 source]
-- **Topic:** `Business` | **Score:** `15.82` | **Published:** 2026-12-05 15:29 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/tata-sons-row-nirmala-sitharaman-urges-parsi-elders-to-help-resolve-dispute-says-prolonged-feud-could-hurt-brand-11796479674268.html)
+### 1. The sari is having a moment, with biz in its folds [2 sources]
+- **Topic:** `Business` | **Score:** `29.42` | **Published:** 2026-12-06 02:23 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/the-sari-economy-reinvention-adds-new-value-to-indias-six-yard-classic/articleshow/136491921.cms) • [The Verge](https://www.theverge.com/entertainment/1050453/solitaire-games-2026)
 
-### 2. Alienkind Logs ₹5.8 Cr Loss On ₹6.5 Cr Revenue In FY26 [1 source]
-- **Topic:** `Startups` | **Score:** `15.76` | **Published:** 2026-12-05 14:59 UTC
-- **Coverage:** [Inc42](https://inc42.com/buzz/alienkind-logs-%e2%82%b95-8-cr-loss-on-%e2%82%b96-5-cr-revenue-in-fy26/)
+### 2. India's dirty air is taxing the working poor [1 source]
+- **Topic:** `Business` | **Score:** `16.32` | **Published:** 2026-12-06 02:36 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/india/the-smog-tax-indias-outdoor-workers-pay-with-their-health-and-wages/articleshow/136491922.cms)
 
-### 3. Air India cuts free airport lounge access for Maharaja Club members: Which airports will retain the benefit [1 source]
-- **Topic:** `Business` | **Score:** `15.35` | **Published:** 2026-12-05 11:02 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/air-india-cuts-free-airport-lounge-access-for-maharaja-club-members-which-airports-will-retain-the-benefit-11796466684619.html)
+### 3. Health, security, AI: test your business creativity with Edition 261 of our weekly quiz! [1 source]
+- **Topic:** `Startups` | **Score:** `16.31` | **Published:** 2026-12-06 02:35 UTC
+- **Coverage:** [YourStory](https://yourstory.com/2026/12/health-security-ai-business-creativity-entrepreneur-quiz)
 
-### 4. AI can crunch numbers and value businesses. But can it make you a better investor? Aswath Damodaran offers a reality check [1 source]
-- **Topic:** `Business` | **Score:** `15.34` | **Published:** 2026-12-05 10:52 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/markets/stocks/news/ai-can-crunch-numbers-and-value-businesses-but-can-it-make-you-a-better-investor-aswath-damodaran-offers-a-reality-check/articleshow/136477648.cms)
+### 4. Big Tech's battle to own the AI workspace [1 source]
+- **Topic:** `Business` | **Score:** `16.29` | **Published:** 2026-12-06 02:20 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/company/corporate-trends/battle-for-ai-workspace-future-of-work-microsoft-anthropic-openai/articleshow/136491920.cms)
 
-### 5. InCred’s H1 FY27 Profit Jumps 65% YoY To ₹320 Cr, Eyes Secured Lending Expansion [1 source]
-- **Topic:** `Startups` | **Score:** `15.27` | **Published:** 2026-12-05 10:14 UTC
-- **Coverage:** [Inc42](https://inc42.com/buzz/increds-h1-fy27-profit-jumps-65-yoy-to-%e2%82%b9320-cr-eyes-secured-lending-expansion/)
+### 5. India’s alternative to Chicken’s Neck takes shape [1 source]
+- **Topic:** `Business` | **Score:** `16.27` | **Published:** 2026-12-06 02:11 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/india/kaladan-project-india-myanmar-highway-northeast-connectivity-chicken-neck-corridor/articleshow/136491870.cms)
 
-### 6. Yo, one of the most pointless apps ever, is back [1 source]
-- **Topic:** `Tech` | **Score:** `14.88` | **Published:** 2026-12-05 20:55 UTC
-- **Coverage:** [The Verge](https://www.theverge.com/tech/1050940/yo-social-app-back)
+### 6. Keralam goes big on power with Rs 7,080 crore plan [1 source]
+- **Topic:** `Business` | **Score:** `14.93` | **Published:** 2026-12-06 03:40 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/energy/power/keralam-clears-rs-7080-crore-power-project-linking-kakkayam-and-kuttiady-dams/articleshow/136492552.cms)
 
-### 7. Fortnite launches its ‘next era’ with a new way to play [1 source]
-- **Topic:** `Tech` | **Score:** `14.84` | **Published:** 2026-12-05 20:33 UTC
-- **Coverage:** [The Verge](https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person)
+### 7. Elon Musk asks X users to use X Money, says service is ‘post-quantum’ ready amid NSA’s advisory | Details [1 source]
+- **Topic:** `Business` | **Score:** `14.93` | **Published:** 2026-12-06 03:41 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/elon-musk-asks-x-users-to-use-x-money-says-service-is-post-quantum-ready-amid-nsa-s-advisory-details-11796527796066.html)
 
-### 8. US official: China tested a new kind of space weapon nobody else has [1 source]
-- **Topic:** `Tech` | **Score:** `14.83` | **Published:** 2026-12-05 20:24 UTC
-- **Coverage:** [Ars Technica](https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/)
+### 8. Bengaluru couple compares living costs in Goa [1 source]
+- **Topic:** `Business` | **Score:** `14.92` | **Published:** 2026-12-06 03:34 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/new-updates/bengaluru-couple-moves-to-goa-compares-cost-of-living-in-both-cities-reveals-expenses-on-house-help-groceries-petrol-transport-movie-outings-and-more/articleshow/136492261.cms)
 
-### 9. Congress keeps DMK guessing as INDIA bloc strains [1 source]
-- **Topic:** `Business` | **Score:** `14.78` | **Published:** 2026-12-05 05:34 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/politics-and-nation/congress-to-engage-rjd-ncp-sp-but-keeps-dmk-at-arms-length-after-delimitation-vote/articleshow/136471979.cms)
+### 9. What will Bumble CEO Whitney Wolfe Herd get after $1.3 billion Ithaca deal? Inside her $5.7 million exit payout [1 source]
+- **Topic:** `Business` | **Score:** `14.83` | **Published:** 2026-12-06 02:41 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/people/what-will-bumble-ceo-whitney-wolfe-herd-get-after-1-3-billion-ithaca-deal-inside-her-5-7-million-exit-payout-11796523462009.html)
 
-### 10. OpenAI and Anthropic found ‘weaknesses’ in internet cryptography [1 source]
-- **Topic:** `Tech` | **Score:** `14.77` | **Published:** 2026-12-05 19:49 UTC
-- **Coverage:** [The Verge](https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography)
+### 10. Skilled tradespeople vs engineers: SpaceX President says specialised workers earning more as US faces labour shortage [1 source]
+- **Topic:** `Business` | **Score:** `14.82` | **Published:** 2026-12-06 02:36 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/skilled-tradespeople-vs-engineers-spacex-president-says-specialised-workers-earning-more-as-us-faces-labour-shortage-11796523757681.html)
