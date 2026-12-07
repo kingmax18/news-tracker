@@ -1,134 +1,142 @@
 {
-  "generated_at": "2026-12-06 22:06:50 UTC",
+  "generated_at": "2026-12-07 04:44:19 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "score": 17.96,
-      "source_count": 1,
-      "published_at": "2026-12-06 21:42 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "TechCrunch - Startups",
-          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
-        }
-      ]
-    },
-    {
-      "title": "Thiel-Backed $2 Billion Startup Bets AI Collars Can Rule Cattle",
-      "score": 17.75,
-      "source_count": 1,
-      "published_at": "2026-12-06 19:45 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/thielbacked-2-billion-startup-bets-ai-collars-can-rule-cattle-11796586308289.html"
-        }
-      ]
-    },
-    {
-      "title": "Apple could build an App Store for AI agents",
-      "score": 16.2,
-      "source_count": 1,
-      "published_at": "2026-12-06 19:11 UTC",
-      "topic": "tech",
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
-        }
-      ]
-    },
-    {
-      "title": "A Japanese co is betting big on India's fin hub",
-      "score": 16.16,
-      "source_count": 1,
-      "published_at": "2026-12-06 18:52 UTC",
+      "title": "SpiceJet's survival plans run into auditor doubts",
+      "score": 29.53,
+      "source_count": 2,
+      "published_at": "2026-12-07 03:52 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/services/property-/-cstruction/sumitomo-realty-bets-big-on-mumbai-to-invest-another-50-billion-yen-by-march-2027/articleshow/136508117.cms"
-        }
-      ]
-    },
-    {
-      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible",
-      "score": 15.92,
-      "source_count": 1,
-      "published_at": "2026-12-06 16:32 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "TechCrunch - Startups",
-          "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
-        }
-      ]
-    },
-    {
-      "title": "YouTube is demonetizing AI music",
-      "score": 15.9,
-      "source_count": 1,
-      "published_at": "2026-12-06 16:21 UTC",
-      "topic": "tech",
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
-        }
-      ]
-    },
-    {
-      "title": "Warren Buffett India links: Which company did he invest in? Who was his biggest connection? When did he visit New Delhi?",
-      "score": 15.89,
-      "source_count": 1,
-      "published_at": "2026-12-06 16:17 UTC",
-      "topic": "business",
-      "sources": [
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/spicejet-shares-in-focus-as-auditor-flags-rs-4000-cr-unverified-transactions-raises-doubt-over-survival/articleshow/136514143.cms"
+        },
         {
           "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/people/warren-buffet-india-links-which-company-did-he-invest-in-who-was-his-biggest-connection-when-did-he-visit-new-delhi-11796569771183.html"
+          "url": "https://www.livemint.com/companies/news/spicejet-posts-1-843-crore-fy26-loss-auditor-flags-doubts-over-airlines-survival-11796530628534.html"
         }
       ]
     },
     {
-      "title": "Indian Startup IPO Tracker 2026",
-      "score": 15.82,
-      "source_count": 1,
-      "published_at": "2026-12-06 15:34 UTC",
+      "title": "OYO Parent PRISM Sets ₹12-13 IPO Price Band, Eyes ₹23,000 Cr Valuation",
+      "score": 29.53,
+      "source_count": 2,
+      "published_at": "2026-12-07 03:49 UTC",
       "topic": "startups",
       "sources": [
         {
           "name": "Inc42",
-          "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/"
+          "url": "https://inc42.com/buzz/oyo-parent-prism-sets-%e2%82%b912-13-ipo-price-band-eyes-%e2%82%b923000-cr-valuation/"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/oyo-parent-prism-eyes-enterprise-value-of-rs-27000-cr-for-ipo-sources"
         }
       ]
     },
     {
-      "title": "India rejects Pak’s Balochistan mine attack claim",
-      "score": 15.81,
+      "title": "Polyhose India explores minority stake sale to raise up to $150 million",
+      "score": 16.48,
       "source_count": 1,
-      "published_at": "2026-12-06 15:27 UTC",
+      "published_at": "2026-12-07 04:30 UTC",
       "topic": "business",
       "sources": [
         {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/india/india-rejects-pakistans-allegations-over-balochistan-attack-calls-them-baseless/articleshow/136503608.cms"
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/polyhose-india-explores-minority-stake-sale-to-raise-up-to-150-million-11796611852601.html"
         }
       ]
     },
     {
-      "title": "India-US trade deal may finally be turning the corner",
-      "score": 15.48,
+      "title": "AI's next frontier is cheaper intelligence: Nadella",
+      "score": 16.35,
       "source_count": 1,
-      "published_at": "2026-12-06 12:19 UTC",
+      "published_at": "2026-12-07 03:17 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/will-soon-finalise-good-first-tranche-of-india-us-bilateral-trade-pact-piyush-goyal/articleshow/136499880.cms"
+          "url": "https://economictimes.indiatimes.com/ai/ai-insights/the-real-ai-revolution-may-be-making-intelligence-cheaper-microsofts-nadella/articleshow/136513394.cms"
+        }
+      ]
+    },
+    {
+      "title": "The Microdrama Script In 2026, Weekly Funding Rundown & More",
+      "score": 16.27,
+      "source_count": 1,
+      "published_at": "2026-12-07 02:30 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/the-microdrama-script-in-2026-weekly-funding-rundown-more/"
+        }
+      ]
+    },
+    {
+      "title": "Invest Tech Trackk Raises $8 Mn To Fuel Expansion",
+      "score": 16.11,
+      "source_count": 1,
+      "published_at": "2026-12-07 01:00 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/invest-tech-trackk-raises-8-mn-to-fuel-expansion/"
+        }
+      ]
+    },
+    {
+      "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+      "score": 16.06,
+      "source_count": 1,
+      "published_at": "2026-12-07 00:28 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "BBC News - Business",
+          "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "Hermès to LV: India's uneven luxury ride",
+      "score": 16.02,
+      "source_count": 1,
+      "published_at": "2026-12-07 00:10 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/herms-louis-vuitton-chanel-richemont-india-uneven-luxury-ride-11796487053000.html"
+        }
+      ]
+    },
+    {
+      "title": "WPP Media: Global Ad Growth to Drop 2.5 Points in 2027 Without a Major Tentpole",
+      "score": 15.49,
+      "source_count": 1,
+      "published_at": "2026-12-06 19:01 UTC",
+      "topic": "marketing_and_branding",
+      "sources": [
+        {
+          "name": "Adweek",
+          "url": "https://www.adweek.com/agencies/wpp-media-global-ad-growth-to-drop-25-points-in-2027-without-a-major-tentpole/"
+        }
+      ]
+    },
+    {
+      "title": "India tests KAL, its 1,000-km answer to the drone race",
+      "score": 15.11,
+      "source_count": 1,
+      "published_at": "2026-12-06 15:22 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/defence/india-kal-long-range-strike-drone-flight-testing-pokhran/articleshow/136503579.cms"
         }
       ]
     }
