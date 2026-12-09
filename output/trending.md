@@ -1,44 +1,44 @@
 # Daily Trending News Shortlist
-> **Generated on:** December 09, 2026 at 02:56 UTC | **Top Stories:** 10
+> **Generated on:** December 09, 2026 at 15:41 UTC | **Top Stories:** 10
 
 ---
 
-### 1. World on borrowed time with AI safety, Microsoft warns [2 sources]
-- **Topic:** `Business` | **Score:** `30.23` | **Published:** 2026-12-08 18:21 UTC
-- **Coverage:** [BBC News - Business](https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss) • [The Verge](https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety)
+### 1. IPO-bound Fibe posts Rs 225 cr profit in H1 FY27, revenue jumps 58% [3 sources]
+- **Topic:** `Startups` | **Score:** `48.02` | **Published:** 2026-12-09 13:50 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/phonepe-turns-profitable-posts-profit-of-%e2%82%b9201-cr-in-h1-fy27/) • [YourStory](https://yourstory.com/2026/12/phonepe-turns-profitable) • [MediaNama](https://www.medianama.com/2026/12/223-ipo-fibe-profit-h1-fy27-revenue/)
 
-### 2. Canva Cora AI Agent Launched in India With Advanced Visual Reasoning for Complex Creative Tasks [1 source]
-- **Topic:** `Tech` | **Score:** `18.57` | **Published:** 2026-12-08 18:00 UTC
-- **Coverage:** [Gadgets 360](https://www.gadgets360.com/ai/news/canva-cora-ai-agent-india-launch-availability-capabilities-features-12434865)
+### 2. SEBI collaborates with WhatsApp to launch opt-in Scam Alert feature [2 sources]
+- **Topic:** `Tech` | **Score:** `31.73` | **Published:** 2026-12-09 07:08 UTC
+- **Coverage:** [Gadgets 360](https://www.gadgets360.com/apps/news/whatsapp-scam-alert-india-launch-sebi-partnership-how-to-enable-support-features-12433370) • [MediaNama](https://www.medianama.com/2026/12/223-sebi-whatsapp-scam-alert-feature/)
 
-### 3. Ex-Zetwerk Executive’s Startup CBCatalyst Acquired By Xometry [1 source]
-- **Topic:** `Startups` | **Score:** `16.8` | **Published:** 2026-12-08 15:22 UTC
-- **Coverage:** [Inc42](https://inc42.com/buzz/ex-zetwerk-executives-startup-cbcatalyst-acquired-by-xometry/)
+### 3. slice raises $100M led by Goodwater Capital and Neo Group [2 sources]
+- **Topic:** `Startups` | **Score:** `30.44` | **Published:** 2026-12-09 09:06 UTC
+- **Coverage:** [YourStory](https://yourstory.com/2026/12/slice-raises-100-million-led-by-goodwater-capital-and-neo-group) • [MediaNama](https://www.medianama.com/2026/12/223-slice-goodwater-capital-neo-group-ai-native-bank/)
 
-### 4. Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M [1 source]
-- **Topic:** `Startups` | **Score:** `16.65` | **Published:** 2026-12-08 14:00 UTC
-- **Coverage:** [TechCrunch - Startups](https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/)
+### 4. Vevo is shutting down [2 sources]
+- **Topic:** `Business` | **Score:** `29.47` | **Published:** 2026-12-09 14:15 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/vevo-shutting-down-after-17-years-why-is-it-closing-will-music-videos-disappear-from-youtube-what-happens-next-11796812856083.html) • [The Verge](https://www.theverge.com/entertainment/1052757/vevo-shutting-down-2027)
 
-### 5. Boat Harry Potter Special Edition Headphones, Earbuds, Speakers and Power Bank Launched in India: Price, Specifications [1 source]
-- **Topic:** `Tech` | **Score:** `16.62` | **Published:** 2026-12-08 13:44 UTC
-- **Coverage:** [Gadgets 360](https://www.gadgets360.com/audio/news/boat-harry-potter-special-edition-collection-launched-in-india-price-features-12434770)
+### 5. Social media to be banned for under-16s from May [2 sources]
+- **Topic:** `Business` | **Score:** `29.3` | **Published:** 2026-12-09 12:33 UTC
+- **Coverage:** [BBC News - Business](https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss) • [MediaNama](https://www.medianama.com/2026/12/223-uk-social-media-ban-under-16s-2027/)
 
-### 6. 29K chats, 500 warnings: AI's role in Canada shooting [1 source]
-- **Topic:** `Business` | **Score:** `16.41` | **Published:** 2026-12-09 02:06 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/international/world-news/500-warnings-1800-refusals-29000-chats-how-chatgpt-allegedly-helped-teen-evade-safeguards-before-canada-school-shooting/articleshow/136577404.cms)
+### 6. RBI proposes NBFCs disclose loan interest rates and APRs online [2 sources]
+- **Topic:** `Business` | **Score:** `29.16` | **Published:** 2026-12-09 11:15 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/wealth/borrow/rbi-proposes-stricter-loan-interest-rate-disclosure-rules-wants-banks-to-disclose-minimum-maximum-and-weighted-interest-rates-on-loan-documents/articleshow/136581542.cms) • [MediaNama](https://www.medianama.com/2026/12/223-rbi-nbfcs-disclose-loan-interest-rates-apr/)
 
-### 7. Portronics Beem 590 Projector Launched in India With Android 12, Built in 5W Speaker: Price, Specifications [1 source]
-- **Topic:** `Tech` | **Score:** `16.4` | **Published:** 2026-12-08 11:31 UTC
-- **Coverage:** [Gadgets 360](https://www.gadgets360.com/tv/news/portronics-beem-590-projector-price-in-india-launch-specifications-features-12434383)
+### 7. Email won’t tell you when it breaks. But your missed targets will. [2 sources]
+- **Topic:** `Marketing And Branding` | **Score:** `29.06` | **Published:** 2026-12-09 10:15 UTC
+- **Coverage:** [Marketing Dive](https://www.marketingdive.com/spons/email-wont-tell-you-when-it-breaks-but-your-missed-targets-will/876338/) • [YourStory](https://yourstory.com/2026/12/the-truth-your-boss-wont-tell-you)
 
-### 8. Anthropic restricts new AI models over hacking fears as cyber-security warnings grow [1 source]
-- **Topic:** `Business` | **Score:** `16.39` | **Published:** 2026-12-09 01:52 UTC
-- **Coverage:** [BBC News - Business](https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss)
+### 8. iQOO 16, iQOO 16s Launched Globally With Up to 165Hz AMOLED Displays: Price, Specifications [1 source]
+- **Topic:** `Tech` | **Score:** `19.03` | **Published:** 2026-12-09 11:11 UTC
+- **Coverage:** [Gadgets 360](https://www.gadgets360.com/mobiles/news/iqoo-16-16s-global-launch-price-availability-specifications-features-12439430)
 
-### 9. GCCs boost AI hiring by 47% [1 source]
-- **Topic:** `Business` | **Score:** `16.25` | **Published:** 2026-12-09 00:30 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/tech/artificial-intelligence/gccs-boost-ai-hiring-by-47-even-as-overall-job-openings-decline/articleshow/136572116.cms)
+### 9. Lava Bold N4 5G With Vayu AI, Bold N4 Pro With 7,000mAh Battery Launched in India: Price, Features [1 source]
+- **Topic:** `Tech` | **Score:** `18.89` | **Published:** 2026-12-09 09:51 UTC
+- **Coverage:** [Gadgets 360](https://www.gadgets360.com/mobiles/news/lava-bold-n4-5g-n4-pro-price-india-launch-availability-specifications-features-12438793)
 
-### 10. D2C Lunchbox Brand Basil Raises ₹60 Cr To Expand Into New Categories [1 source]
-- **Topic:** `Startups` | **Score:** `16.25` | **Published:** 2026-12-09 00:30 UTC
-- **Coverage:** [Inc42](https://inc42.com/buzz/d2c-lunchbox-brand-basil-raises-%e2%82%b960-cr-to-expand-into-new-categories/)
+### 10. GEO AI startup Curium raises $9M led by General Catalyst and Nexus Venture Partners [1 source]
+- **Topic:** `Startups` | **Score:** `17.93` | **Published:** 2026-12-09 15:00 UTC
+- **Coverage:** [YourStory](https://yourstory.com/2026/12/geo-ai-startup-curium-funding-general-catalyst-nexus-venture-partners)
