@@ -1,166 +1,138 @@
 {
-  "generated_at": "2026-12-08 17:15:39 UTC",
+  "generated_at": "2026-12-09 02:56:10 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "Sachin Tendulkar becomes corporate brand ambassador for JetSynthesys",
-      "score": 47.47,
-      "source_count": 3,
-      "published_at": "2026-12-08 10:06 UTC",
-      "topic": "marketing_and_branding",
-      "sources": [
-        {
-          "name": "ET Brand Equity - Advertising",
-          "url": "https://brandequity.economictimes.indiatimes.com/news/research/advertising/sambhv-steel-ropes-in-sachin-tendulkar-as-brand-ambassador/136522013"
-        },
-        {
-          "name": "ET Brand Equity - Marketing",
-          "url": "https://brandequity.economictimes.indiatimes.com/news/marketing/sachin-tendulkar-becomes-corporate-brand-ambassador-for-jetsynthesys/136556350"
-        },
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/sachin-tendulkar-to-double-down-on-jetsynthesys-with-new-investment-report/"
-        }
-      ]
-    },
-    {
-      "title": "Sachin Bansal’s Navi Bags $100 Mn From Elevation Capital, Prosus",
-      "score": 46.64,
-      "source_count": 3,
-      "published_at": "2026-12-08 16:36 UTC",
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "score": 30.23,
+      "source_count": 2,
+      "published_at": "2026-12-08 18:21 UTC",
       "topic": "business",
       "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/navi-raises-100-million-led-by-elevation-and-prosus-as-ipo-plans-gather-pace-11796734819276.html"
-        },
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/sachin-bansals-navi-bags-100-mn-from-elevation-capital-prosus/"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/navi-raises-additional-usd-100m-from-elevation-capital-prosus"
-        }
-      ]
-    },
-    {
-      "title": "Ladakh launches Rs 100 Cr startup fund, targets 200 ventures annually",
-      "score": 30.59,
-      "source_count": 2,
-      "published_at": "2026-12-08 12:11 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/ladakh-launches-%e2%82%b9100-cr-startup-fund-to-support-local-entrepreneurship-ecosystem/"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/ladakh-launches-rs-100-cr-startup-fund-targets-200-ventures-annually"
-        }
-      ]
-    },
-    {
-      "title": "Venture Catalysts Enters Listed Equities Space With Launch Of ₹300 Cr Fund",
-      "score": 30.57,
-      "source_count": 2,
-      "published_at": "2026-12-08 11:56 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/venture-catalysts-enters-listed-equities-space-with-launch-of-%e2%82%b9300-cr-fund/"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/venture-catalysts-forays-into-listed-equities-launch-ashv-holdings-partnership-investor-hem-shah-inved-research"
-        }
-      ]
-    },
-    {
-      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-      "score": 30.4,
-      "source_count": 2,
-      "published_at": "2026-12-08 10:17 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/nvidia-agreed-to-secret-deal-with-china-for-6-9-billion-acquisition-of-israeli-firm-mellanox-in-2020-11796692627239.html"
-        },
         {
           "name": "BBC News - Business",
-          "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "Exclusive: Swiggy Instamart Plans To Exit 10 Cities Amid Business Restructuring",
-      "score": 29.34,
-      "source_count": 2,
-      "published_at": "2026-12-08 14:30 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/swiggy-instamart-plans-to-exit-10-cities-amid-business-restructuring/"
+          "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/swiggys-instamart-to-exit-10-cities-amid-restructuring-profitability-push"
+          "name": "The Verge",
+          "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
         }
       ]
     },
     {
-      "title": "AI startup Comify secures funding from Lenskart to expand in US",
-      "score": 18.64,
+      "title": "Canva Cora AI Agent Launched in India With Advanced Visual Reasoning for Complex Creative Tasks",
+      "score": 18.57,
       "source_count": 1,
-      "published_at": "2026-12-08 09:02 UTC",
-      "topic": "tech",
-      "sources": [
-        {
-          "name": "MediaNama",
-          "url": "https://www.medianama.com/2026/12/223-ai-startup-comify-funding-lenskart-us/"
-        }
-      ]
-    },
-    {
-      "title": "Realme 17 Ultra India Launch Confirmed; Brand Reveals New 'Own Your Game' Identity",
-      "score": 18.43,
-      "source_count": 1,
-      "published_at": "2026-12-08 07:00 UTC",
+      "published_at": "2026-12-08 18:00 UTC",
       "topic": "tech",
       "sources": [
         {
           "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/mobiles/news/realme-17-ultra-india-launch-confirmed-gaming-e-sports-features-specifications-12432922"
+          "url": "https://www.gadgets360.com/ai/news/canva-cora-ai-agent-india-launch-availability-capabilities-features-12434865"
         }
       ]
     },
     {
-      "title": "Proprietary AI Products Propel VCCP to 10% Net Revenue Growth",
-      "score": 18.33,
+      "title": "Ex-Zetwerk Executive’s Startup CBCatalyst Acquired By Xometry",
+      "score": 16.8,
       "source_count": 1,
-      "published_at": "2026-12-08 06:00 UTC",
-      "topic": "marketing_and_branding",
+      "published_at": "2026-12-08 15:22 UTC",
+      "topic": "startups",
       "sources": [
         {
-          "name": "Adweek",
-          "url": "https://www.adweek.com/agencies/proprietary-ai-products-propel-vccp-to-10-net-revenue-growth/"
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/ex-zetwerk-executives-startup-cbcatalyst-acquired-by-xometry/"
         }
       ]
     },
     {
-      "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
-      "score": 17.94,
+      "title": "Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M",
+      "score": 16.65,
       "source_count": 1,
-      "published_at": "2026-12-08 16:41 UTC",
+      "published_at": "2026-12-08 14:00 UTC",
       "topic": "startups",
       "sources": [
         {
           "name": "TechCrunch - Startups",
-          "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/"
+          "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/"
+        }
+      ]
+    },
+    {
+      "title": "Boat Harry Potter Special Edition Headphones, Earbuds, Speakers and Power Bank Launched in India: Price, Specifications",
+      "score": 16.62,
+      "source_count": 1,
+      "published_at": "2026-12-08 13:44 UTC",
+      "topic": "tech",
+      "sources": [
+        {
+          "name": "Gadgets 360",
+          "url": "https://www.gadgets360.com/audio/news/boat-harry-potter-special-edition-collection-launched-in-india-price-features-12434770"
+        }
+      ]
+    },
+    {
+      "title": "29K chats, 500 warnings: AI's role in Canada shooting",
+      "score": 16.41,
+      "source_count": 1,
+      "published_at": "2026-12-09 02:06 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/500-warnings-1800-refusals-29000-chats-how-chatgpt-allegedly-helped-teen-evade-safeguards-before-canada-school-shooting/articleshow/136577404.cms"
+        }
+      ]
+    },
+    {
+      "title": "Portronics Beem 590 Projector Launched in India With Android 12, Built in 5W Speaker: Price, Specifications",
+      "score": 16.4,
+      "source_count": 1,
+      "published_at": "2026-12-08 11:31 UTC",
+      "topic": "tech",
+      "sources": [
+        {
+          "name": "Gadgets 360",
+          "url": "https://www.gadgets360.com/tv/news/portronics-beem-590-projector-price-in-india-launch-specifications-features-12434383"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+      "score": 16.39,
+      "source_count": 1,
+      "published_at": "2026-12-09 01:52 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "BBC News - Business",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "GCCs boost AI hiring by 47%",
+      "score": 16.25,
+      "source_count": 1,
+      "published_at": "2026-12-09 00:30 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/gccs-boost-ai-hiring-by-47-even-as-overall-job-openings-decline/articleshow/136572116.cms"
+        }
+      ]
+    },
+    {
+      "title": "D2C Lunchbox Brand Basil Raises ₹60 Cr To Expand Into New Categories",
+      "score": 16.25,
+      "source_count": 1,
+      "published_at": "2026-12-09 00:30 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/d2c-lunchbox-brand-basil-raises-%e2%82%b960-cr-to-expand-into-new-categories/"
         }
       ]
     }
