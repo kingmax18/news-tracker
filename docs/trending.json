@@ -1,166 +1,158 @@
 {
-  "generated_at": "2026-12-09 15:41:21 UTC",
+  "generated_at": "2026-12-10 07:11:19 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "IPO-bound Fibe posts Rs 225 cr profit in H1 FY27, revenue jumps 58%",
-      "score": 48.02,
+      "title": "Oolka raises $45M in Series B led by Bessemer Venture Partners",
+      "score": 47.92,
       "source_count": 3,
-      "published_at": "2026-12-09 13:50 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/phonepe-turns-profitable-posts-profit-of-%e2%82%b9201-cr-in-h1-fy27/"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/phonepe-turns-profitable"
-        },
-        {
-          "name": "MediaNama",
-          "url": "https://www.medianama.com/2026/12/223-ipo-fibe-profit-h1-fy27-revenue/"
-        }
-      ]
-    },
-    {
-      "title": "SEBI collaborates with WhatsApp to launch opt-in Scam Alert feature",
-      "score": 31.73,
-      "source_count": 2,
-      "published_at": "2026-12-09 07:08 UTC",
-      "topic": "tech",
-      "sources": [
-        {
-          "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/apps/news/whatsapp-scam-alert-india-launch-sebi-partnership-how-to-enable-support-features-12433370"
-        },
-        {
-          "name": "MediaNama",
-          "url": "https://www.medianama.com/2026/12/223-sebi-whatsapp-scam-alert-feature/"
-        }
-      ]
-    },
-    {
-      "title": "slice raises $100M led by Goodwater Capital and Neo Group",
-      "score": 30.44,
-      "source_count": 2,
-      "published_at": "2026-12-09 09:06 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/slice-raises-100-million-led-by-goodwater-capital-and-neo-group"
-        },
-        {
-          "name": "MediaNama",
-          "url": "https://www.medianama.com/2026/12/223-slice-goodwater-capital-neo-group-ai-native-bank/"
-        }
-      ]
-    },
-    {
-      "title": "Vevo is shutting down",
-      "score": 29.47,
-      "source_count": 2,
-      "published_at": "2026-12-09 14:15 UTC",
+      "published_at": "2026-12-10 04:22 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/vevo-shutting-down-after-17-years-why-is-it-closing-will-music-videos-disappear-from-youtube-what-happens-next-11796812856083.html"
+          "url": "https://www.livemint.com/companies/oolka-raises-45-mn-led-by-bessemer-prosus-to-expand-ai-led-financial-services-11796806389237.html"
         },
         {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/entertainment/1052757/vevo-shutting-down-2027"
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/oolka-secures-45-mn-to-expand-ai-led-credit-and-personal-finance-services/"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/oolka-raises-45-million-series-b-led-by-bessemer-venture-partners"
         }
       ]
     },
     {
-      "title": "Social media to be banned for under-16s from May",
-      "score": 29.3,
+      "title": "PhysicsWallah names Puneet Kala as CTO to drive AI-led growth, innovation",
+      "score": 32.33,
       "source_count": 2,
-      "published_at": "2026-12-09 12:33 UTC",
+      "published_at": "2026-12-10 04:22 UTC",
       "topic": "business",
       "sources": [
         {
-          "name": "BBC News - Business",
-          "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss"
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/companies/news/physicswallah-names-puneet-kala-as-cto-to-drive-ai-led-growth-innovation-126120901272_1.html"
         },
         {
-          "name": "MediaNama",
-          "url": "https://www.medianama.com/2026/12/223-uk-social-media-ban-under-16s-2027/"
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/physicswallah-appoints-puneet-kala-as-cto"
         }
       ]
     },
     {
-      "title": "RBI proposes NBFCs disclose loan interest rates and APRs online",
-      "score": 29.16,
+      "title": "Govt plans to offload up to 7% stake in SAIL via OFS, eyes ₹4,279 crore",
+      "score": 29.29,
       "source_count": 2,
-      "published_at": "2026-12-09 11:15 UTC",
+      "published_at": "2026-12-10 03:58 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/wealth/borrow/rbi-proposes-stricter-loan-interest-rate-disclosure-rules-wants-banks-to-disclose-minimum-maximum-and-weighted-interest-rates-on-loan-documents/articleshow/136581542.cms"
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/sail-shares-fall-5-as-rs-4279-crore-ofs-opens-at-9-discount-heres-all-you-need-to-know/articleshow/136610296.cms"
         },
         {
-          "name": "MediaNama",
-          "url": "https://www.medianama.com/2026/12/223-rbi-nbfcs-disclose-loan-interest-rates-apr/"
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/companies/news/govt-plans-to-offload-up-to-7-stake-in-sail-via-ofs-eyes-4-279-crore-126120901324_1.html"
         }
       ]
     },
     {
-      "title": "Email won’t tell you when it breaks. But your missed targets will.",
+      "title": "Tata Sons to tell RBI it will list within 6 months of shareholder approval",
+      "score": 29.27,
+      "source_count": 2,
+      "published_at": "2026-12-10 03:46 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/tata-sons-to-tell-rbi-it-plans-ipo-within-6-months-of-shareholder-approval-as-bid-to-avoid-mandatory-listing-is-rejected-11796821083015.html"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/companies/news/tata-sons-to-tell-rbi-it-will-list-within-6-months-of-shareholder-approval-126120900974_1.html"
+        }
+      ]
+    },
+    {
+      "title": "Nvidia cuts CEO Huang's salary to $1, no bonuses or awards through 2028",
       "score": 29.06,
       "source_count": 2,
-      "published_at": "2026-12-09 10:15 UTC",
-      "topic": "marketing_and_branding",
+      "published_at": "2026-12-10 01:47 UTC",
+      "topic": "business",
       "sources": [
         {
-          "name": "Marketing Dive",
-          "url": "https://www.marketingdive.com/spons/email-wont-tell-you-when-it-breaks-but-your-missed-targets-will/876338/"
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-shares-rise-after-it-files-its-delayed-quarterly-report-slashes-ceo-huangs-pay/articleshow/136608004.cms"
         },
         {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/the-truth-your-boss-wont-tell-you"
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/world-news/nvidia-cuts-ceo-huang-s-salary-to-1-no-bonuses-or-awards-through-2028-126121000023_1.html"
         }
       ]
     },
     {
-      "title": "iQOO 16, iQOO 16s Launched Globally With Up to 165Hz AMOLED Displays: Price, Specifications",
-      "score": 19.03,
+      "title": "Amazon bets on AI, exports as it outlines India push at Smbhav 2026",
+      "score": 17.91,
       "source_count": 1,
-      "published_at": "2026-12-09 11:11 UTC",
-      "topic": "tech",
-      "sources": [
-        {
-          "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/mobiles/news/iqoo-16-16s-global-launch-price-availability-specifications-features-12439430"
-        }
-      ]
-    },
-    {
-      "title": "Lava Bold N4 5G With Vayu AI, Bold N4 Pro With 7,000mAh Battery Launched in India: Price, Features",
-      "score": 18.89,
-      "source_count": 1,
-      "published_at": "2026-12-09 09:51 UTC",
-      "topic": "tech",
-      "sources": [
-        {
-          "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/mobiles/news/lava-bold-n4-5g-n4-pro-price-india-launch-availability-specifications-features-12438793"
-        }
-      ]
-    },
-    {
-      "title": "GEO AI startup Curium raises $9M led by General Catalyst and Nexus Venture Partners",
-      "score": 17.93,
-      "source_count": 1,
-      "published_at": "2026-12-09 15:00 UTC",
+      "published_at": "2026-12-10 06:19 UTC",
       "topic": "startups",
       "sources": [
         {
           "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/geo-ai-startup-curium-funding-general-catalyst-nexus-venture-partners"
+          "url": "https://yourstory.com/2026/12/amazon-bets-on-ai-exports-and-rail-as-it-outlines-india-push-at-smbhav-2026"
+        }
+      ]
+    },
+    {
+      "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+      "score": 16.75,
+      "source_count": 1,
+      "published_at": "2026-12-09 19:11 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "TechCrunch - Startups",
+          "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
+        }
+      ]
+    },
+    {
+      "title": "From sushi to silicon, Japan's hungry for India",
+      "score": 16.46,
+      "source_count": 1,
+      "published_at": "2026-12-10 06:48 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-japan-trade-relations-10-trillion-yen-from-sushi-to-semiconductors-japan-is-hungry-for-india/articleshow/136612187.cms"
+        }
+      ]
+    },
+    {
+      "title": "Techie warns AI could wipe out 50% of jobs",
+      "score": 16.46,
+      "source_count": 1,
+      "published_at": "2026-12-10 06:45 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/new-updates/techie-predicts-50-of-jobs-could-be-wiped-out-shares-scary-prediction-about-the-future-of-jobs-and-which-careers-may-survive/articleshow/136613328.cms"
+        }
+      ]
+    },
+    {
+      "title": "Four shifts that will reshape enterprise marketing in India in 2027",
+      "score": 16.38,
+      "source_count": 1,
+      "published_at": "2026-12-10 06:02 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/shifts-reshape-enterprise-marketing-india-2027"
         }
       ]
     }
