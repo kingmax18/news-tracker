@@ -1,44 +1,44 @@
 # Daily Trending News Shortlist
-> **Generated on:** December 11, 2026 at 02:04 UTC | **Top Stories:** 10
+> **Generated on:** December 11, 2026 at 18:44 UTC | **Top Stories:** 10
 
 ---
 
-### 1. Tata Sons sends 180-day listing roadmap to RBI amid ongoing court battle [3 sources]
-- **Topic:** `Business` | **Score:** `45.83` | **Published:** 2026-12-10 17:38 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/company/corporate-trends/tata-sons-formally-informs-rbi-of-listing-plans/articleshow/136628528.cms) • [Livemint - Companies & Markets](https://www.livemint.com/companies/tata-sons-ipo-roadmap-rbi-listing-mandate-tata-trusts-bombay-high-court-dispute-11796915818663.html) • [Business Standard](https://www.business-standard.com/companies/news/tata-sons-sends-180-day-listing-roadmap-to-rbi-amid-ongoing-court-battle-126121001369_1.html)
+### 1. Sachin Bansal retains control of Navi with 81% stake ahead of IPO [4 sources]
+- **Topic:** `Business` | **Score:** `66.04` | **Published:** 2026-12-11 08:16 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/markets/stocks/news/sachin-bansals-fintech-navi-limited-files-drhp-with-sebi-for-rs-3000-crore-ipo/articleshow/136644917.cms) • [Inc42](https://inc42.com/buzz/sachin-bansals-navi-files-drhp-for-%e2%82%b93000-cr-ipo/) • [YourStory](https://yourstory.com/2026/12/sachin-bansals-navi-files-drhp-for-rs-3000-cr-ipo) • [MediaNama](https://www.medianama.com/2026/12/223-navi-files-drhp-for-rs-3000-crore-ipo/)
 
-### 2. Huang says Nvidia will overhaul chip sales model amid smuggling concerns [2 sources]
-- **Topic:** `Business` | **Score:** `31.04` | **Published:** 2026-12-11 01:17 UTC
-- **Coverage:** [BBC News - Business](https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss) • [The Verge](https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing)
+### 2. Wealthtech Startup ZFunds Raises ₹50 Cr To Scale AI Tools, Add Insurance [2 sources]
+- **Topic:** `Startups` | **Score:** `31.34` | **Published:** 2026-12-11 06:24 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/wealthtech-startup-zfunds-raises-%e2%82%b950-cr-to-scale-ai-tools-add-insurance/) • [YourStory](https://yourstory.com/2026/12/zfunds-raises-rs-50-crore-led-by-elevation-capital)
 
-### 3. [Update] Apple Opens Seventh India Store In Hyderabad’s Kukatpally [2 sources]
-- **Topic:** `Startups` | **Score:** `30.58` | **Published:** 2026-12-10 20:52 UTC
-- **Coverage:** [Inc42](https://inc42.com/buzz/apple-to-open-seventh-india-store-in-hyderabads-kukatpally/) • [Gadgets 360](https://www.gadgets360.com/mobiles/news/apple-kukatpally-hyderabad-store-opening-date-announced-exclusive-wallpapers-stickers-playlist-12438109)
+### 3. Sun Pharma completes $11.75 bn Organon buyout; focus shifts to integration [2 sources]
+- **Topic:** `Business` | **Score:** `30.85` | **Published:** 2026-12-11 16:04 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/sun-pharmaceutical-completes-acquisition-of-us-based-organon-co/articleshow/136658976.cms) • [Business Standard](https://www.business-standard.com/companies/news/sun-pharma-completes-11-75-bn-organon-buyout-focus-shifts-to-integration-126121101150_1.html)
 
-### 4. JSW raises stake in MG Motor India to 47.5%, tightens control [2 sources]
-- **Topic:** `Business` | **Score:** `30.33` | **Published:** 2026-12-10 18:25 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/auto/cars-uvs/jsw-hikes-stake-in-jv-co-with-chinese-partner-saic-to-47-5/articleshow/136634294.cms) • [Livemint - Companies & Markets](https://www.livemint.com/companies/news/jsw-raises-stake-in-mg-motor-india-to-47-5-tightens-control-11796877013052.html)
+### 4. The passport data of world leaders was exposed by flaws in border systems [2 sources]
+- **Topic:** `Tech` | **Score:** `29.41` | **Published:** 2026-12-11 16:40 UTC
+- **Coverage:** [The Verge](https://www.theverge.com/tech/1054819/cybersecurity-researcher-passport-immigration-system-flaws) • [Ars Technica](https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/)
 
-### 5. DoT drops mandatory Jan 1 deadline for SIM-binding norms for OTT platforms [2 sources]
-- **Topic:** `Business` | **Score:** `30.24` | **Published:** 2026-12-10 17:36 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/india-drops-mandatory-sim-binding-plan-for-whatsapp-other-apps-amid-metas-opposition-11796916038630.html) • [Business Standard](https://www.business-standard.com/technology/tech-news/dot-drops-mandatory-jan-1-deadline-for-sim-binding-norms-for-ott-platforms-126121001488_1.html)
+### 5. Oil price falls to lowest since August on US-Iran war peace hopes [2 sources]
+- **Topic:** `Business` | **Score:** `29.12` | **Published:** 2026-12-11 13:53 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-brent-crude-falls-below-85/bbl-for-first-time-since-august/articleshow/136652635.cms) • [BBC News - Business](https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss)
 
-### 6. Dove Men Returns to Super Bowl For the First Time in 12 Years [2 sources]
-- **Topic:** `Marketing And Branding` | **Score:** `30.04` | **Published:** 2026-12-10 15:41 UTC
-- **Coverage:** [Marketing Dive](https://www.marketingdive.com/news/dove-men-sets-super-bowl-return-as-it-mounts-brand-refresh/876941/) • [Adweek](https://www.adweek.com/brand-marketing/dove-men-returns-to-super-bowl-for-the-first-time-in-12-years/)
+### 6. [Update] Fibe IPO Subscribed 38% On Day 2, Receives Muted Retail Demand [2 sources]
+- **Topic:** `Startups` | **Score:** `29.12` | **Published:** 2026-12-11 13:56 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/fibe-ipo-subscribed-33-on-day-2-so-far-qib-quota-fully-booked/) • [YourStory](https://yourstory.com/2026/12/oyo-ipo-subscribed-40-on-day-one-of-bidding)
 
-### 7. The Game Awards 2026: All the biggest news and trailers [2 sources]
-- **Topic:** `Tech` | **Score:** `29.46` | **Published:** 2026-12-11 00:30 UTC
-- **Coverage:** [Gadgets 360](https://www.gadgets360.com/games/news/the-game-awards-2026-how-to-watch-what-expect-12444946) • [The Verge](https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements)
+### 7. The Game Awards 2026 Full Winners List: GTA 6 Wins Game of the Year [2 sources]
+- **Topic:** `Business` | **Score:** `29.0` | **Published:** 2026-12-11 12:45 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/entertainment/grand-theft-auto-vi-wins-game-of-the-year-at-los-angeles-ceremony-with-record-breaking-sales/articleshow/136643966.cms) • [Gadgets 360](https://www.gadgets360.com/games/news/gta-6-wins-goty-the-game-awards-2026-rockstar-games-full-list-of-winners-12448436)
 
-### 8. US patent office rejects all 10 Oura patent claims challenged by Ultrahuman [2 sources]
-- **Topic:** `Business` | **Score:** `28.67` | **Published:** 2026-12-10 16:55 UTC
-- **Coverage:** [Business Standard](https://www.business-standard.com/companies/start-ups/us-patent-office-rejects-all-10-oura-patent-claims-challenged-by-ultrahuman-126121001513_1.html) • [Inc42](https://inc42.com/buzz/ultrahuman-gets-breakthrough-in-oura-dispute-as-us-rejects-latters-patent-claims/)
+### 8. DoT makes SIM binding need-based, drops mandatory implementation clause [2 sources]
+- **Topic:** `Startups` | **Score:** `29.0` | **Published:** 2026-12-11 12:46 UTC
+- **Coverage:** [YourStory](https://yourstory.com/2026/12/dot-makes-sim-binding-need-based-drops-mandatory-implementation-clause) • [MediaNama](https://www.medianama.com/2026/12/223-dot-softens-sim-binding-mandate/)
 
-### 9. Dario Amodei is TIME's Person of the Year [2 sources]
-- **Topic:** `Business` | **Score:** `28.42` | **Published:** 2026-12-10 14:33 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/world/us/time-person-of-the-year-2026-last-year-dario-amodei-shared-times-cover-with-seven-other-ai-leaders-this-year-the-anthropic-ceo-has-it-to-himself-what-changed-in-12-months/articleshow/136625818.cms) • [Livemint - Companies & Markets](https://www.livemint.com/companies/people/anthropic-ceo-dario-amodei-is-time-s-2026-person-of-the-year-salvation-of-our-species-or-world-s-most-dangerous-man-11796910711298.html)
+### 9. SpiceJet calls BSE trading suspension a ‘death knell’, moves SAT [2 sources]
+- **Topic:** `Business` | **Score:** `28.97` | **Published:** 2026-12-11 12:30 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/death-knell-spicejet-challeneges-bse-trade-suspension-sebi-says-investors-must-have-true-picture-flight-suspension-sat/articleshow/136647714.cms) • [Livemint - Companies & Markets](https://www.livemint.com/companies/news/spicejet-calls-bse-trading-suspension-a-death-knell-moves-sat-11796984331890.html)
 
-### 10. What Jensen Huang's $1 Nvidia salary actually means [2 sources]
-- **Topic:** `Business` | **Score:** `28.12` | **Published:** 2026-12-10 11:37 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/nvidia-cuts-ceo-jensen-huang-s-salary-to-1-amid-governance-crisis-export-probe-risks-11796900728471.html) • [BBC News - Business](https://www.bbc.co.uk/news/videos/c5742ymzkpyxo?at_medium=RSS&at_campaign=rss)
+### 10. Smallest AI sees 20x revenue growth, names Anant Singh as third co-founder [1 source]
+- **Topic:** `Startups` | **Score:** `18.41` | **Published:** 2026-12-11 08:14 UTC
+- **Coverage:** [YourStory](https://yourstory.com/2026/12/smallest-ai-sees-20x-revenue-growth-names-anant-singh-third-co-founder-)
