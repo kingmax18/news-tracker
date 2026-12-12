@@ -1,178 +1,146 @@
 {
-  "generated_at": "2026-12-11 18:44:48 UTC",
+  "generated_at": "2026-12-12 10:47:20 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "Sachin Bansal retains control of Navi with 81% stake ahead of IPO",
-      "score": 66.04,
-      "source_count": 4,
-      "published_at": "2026-12-11 08:16 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/sachin-bansals-fintech-navi-limited-files-drhp-with-sebi-for-rs-3000-crore-ipo/articleshow/136644917.cms"
-        },
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/sachin-bansals-navi-files-drhp-for-%e2%82%b93000-cr-ipo/"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/sachin-bansals-navi-files-drhp-for-rs-3000-cr-ipo"
-        },
-        {
-          "name": "MediaNama",
-          "url": "https://www.medianama.com/2026/12/223-navi-files-drhp-for-rs-3000-crore-ipo/"
-        }
-      ]
-    },
-    {
-      "title": "Wealthtech Startup ZFunds Raises ₹50 Cr To Scale AI Tools, Add Insurance",
-      "score": 31.34,
+      "title": "Facing WhatsApp Restrictions, Instinct Takes Its AI Assistant To Android And iOS",
+      "score": 31.24,
       "source_count": 2,
-      "published_at": "2026-12-11 06:24 UTC",
+      "published_at": "2026-12-11 21:33 UTC",
       "topic": "startups",
       "sources": [
         {
           "name": "Inc42",
-          "url": "https://inc42.com/buzz/wealthtech-startup-zfunds-raises-%e2%82%b950-cr-to-scale-ai-tools-add-insurance/"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/zfunds-raises-rs-50-crore-led-by-elevation-capital"
-        }
-      ]
-    },
-    {
-      "title": "Sun Pharma completes $11.75 bn Organon buyout; focus shifts to integration",
-      "score": 30.85,
-      "source_count": 2,
-      "published_at": "2026-12-11 16:04 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/sun-pharmaceutical-completes-acquisition-of-us-based-organon-co/articleshow/136658976.cms"
-        },
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/sun-pharma-completes-11-75-bn-organon-buyout-focus-shifts-to-integration-126121101150_1.html"
-        }
-      ]
-    },
-    {
-      "title": "The passport data of world leaders was exposed by flaws in border systems",
-      "score": 29.41,
-      "source_count": 2,
-      "published_at": "2026-12-11 16:40 UTC",
-      "topic": "tech",
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/tech/1054819/cybersecurity-researcher-passport-immigration-system-flaws"
-        },
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/"
-        }
-      ]
-    },
-    {
-      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-      "score": 29.12,
-      "source_count": 2,
-      "published_at": "2026-12-11 13:53 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-brent-crude-falls-below-85/bbl-for-first-time-since-august/articleshow/136652635.cms"
-        },
-        {
-          "name": "BBC News - Business",
-          "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "[Update] Fibe IPO Subscribed 38% On Day 2, Receives Muted Retail Demand",
-      "score": 29.12,
-      "source_count": 2,
-      "published_at": "2026-12-11 13:56 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/fibe-ipo-subscribed-33-on-day-2-so-far-qib-quota-fully-booked/"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/oyo-ipo-subscribed-40-on-day-one-of-bidding"
-        }
-      ]
-    },
-    {
-      "title": "The Game Awards 2026 Full Winners List: GTA 6 Wins Game of the Year",
-      "score": 29.0,
-      "source_count": 2,
-      "published_at": "2026-12-11 12:45 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/entertainment/grand-theft-auto-vi-wins-game-of-the-year-at-los-angeles-ceremony-with-record-breaking-sales/articleshow/136643966.cms"
+          "url": "https://inc42.com/buzz/amid-skirmishes-with-meta-instinct-brings-personal-ai-agents-to-android-ios-apps/"
         },
         {
           "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/games/news/gta-6-wins-goty-the-game-awards-2026-rockstar-games-full-list-of-winners-12448436"
+          "url": "https://www.gadgets360.com/ai/news/meta-to-restrict-instinct-ai-assistant-on-whatsapp-in-india-from-december-14-12450178"
         }
       ]
     },
     {
-      "title": "DoT makes SIM binding need-based, drops mandatory implementation clause",
-      "score": 29.0,
+      "title": "MediaNama This Week: Top 10 Stories (5 December – 11 December 2026)",
+      "score": 30.36,
       "source_count": 2,
-      "published_at": "2026-12-11 12:46 UTC",
+      "published_at": "2026-12-12 03:30 UTC",
       "topic": "startups",
       "sources": [
         {
           "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/dot-makes-sim-binding-need-based-drops-mandatory-implementation-clause"
+          "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-11-2026"
         },
         {
           "name": "MediaNama",
-          "url": "https://www.medianama.com/2026/12/223-dot-softens-sim-binding-mandate/"
+          "url": "https://www.medianama.com/2026/12/223-medianama-this-week-top-10-stories-5-december-11-december-2026/"
         }
       ]
     },
     {
-      "title": "SpiceJet calls BSE trading suspension a ‘death knell’, moves SAT",
-      "score": 28.97,
+      "title": "Tata Trusts, Tata Sons assess impact of RBI's proposed NBFC rules: Report",
+      "score": 29.43,
       "source_count": 2,
-      "published_at": "2026-12-11 12:30 UTC",
+      "published_at": "2026-12-12 08:56 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/death-knell-spicejet-challeneges-bse-trade-suspension-sebi-says-investors-must-have-true-picture-flight-suspension-sat/articleshow/136647714.cms"
+          "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/tata-trusts-tata-sons-seek-legal-opinion-on-nbfc-control-proposal/articleshow/136666349.cms"
         },
         {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/spicejet-calls-bse-trading-suspension-a-death-knell-moves-sat-11796984331890.html"
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/companies/news/tata-trusts-tata-sons-assess-impact-of-rbi-s-proposed-nbfc-rules-report-126121200284_1.html"
         }
       ]
     },
     {
-      "title": "Smallest AI sees 20x revenue growth, names Anant Singh as third co-founder",
-      "score": 18.41,
+      "title": "Razorpay Rize Brings AI to Solve One of India's Biggest Startup Hurdles: Getting Incorporated",
+      "score": 18.95,
       "source_count": 1,
-      "published_at": "2026-12-11 08:14 UTC",
+      "published_at": "2026-12-12 05:30 UTC",
       "topic": "startups",
       "sources": [
         {
           "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/smallest-ai-sees-20x-revenue-growth-names-anant-singh-third-co-founder-"
+          "url": "https://yourstory.com/2026/12/razorpay-rize-brings-ai-to-solve-one-of-indias-biggest-startup-hurdles-getting-incorporated"
+        }
+      ]
+    },
+    {
+      "title": "India's first desi AK-203 ‘Sher’ is ready",
+      "score": 16.39,
+      "source_count": 1,
+      "published_at": "2026-12-12 09:43 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/defence/indias-first-fully-indigenous-ak-203-rifle-sher-handed-over-to-rajnath-singh-minister-calls-it-roar-of-atmanirbhar-bharat/articleshow/136677377.cms"
+        }
+      ]
+    },
+    {
+      "title": "Polycab taps Mumbai’s Lohar Chawl for year-round brand visibility among electrical traders",
+      "score": 16.37,
+      "source_count": 1,
+      "published_at": "2026-12-12 09:35 UTC",
+      "topic": "marketing_and_branding",
+      "sources": [
+        {
+          "name": "ET Brand Equity - Marketing",
+          "url": "https://brandequity.economictimes.indiatimes.com/news/marketing/polycab-taps-mumbais-lohar-chawl-for-year-round-brand-visibility-among-electrical-traders/136676002"
+        }
+      ]
+    },
+    {
+      "title": "Founders, Feuds And Fallout: Startup Controversies That Defined 2026",
+      "score": 16.37,
+      "source_count": 1,
+      "published_at": "2026-12-12 09:30 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/founders-feuds-and-fallout-startup-controversies-that-defined-2026/"
+        }
+      ]
+    },
+    {
+      "title": "Myntra-Kantar maps India's distinct fashion zones",
+      "score": 16.36,
+      "source_count": 1,
+      "published_at": "2026-12-12 09:29 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/indias-fashion-market-is-splitting-into-4-style-zones-what-myntra-kantar-data-reveals/articleshow/136676611.cms"
+        }
+      ]
+    },
+    {
+      "title": "A flurry of deals is changing India's trade pitch",
+      "score": 16.34,
+      "source_count": 1,
+      "published_at": "2026-12-12 09:15 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/pm-modi-eyes-key-trade-deals-in-global-trip-as-us-talks-drag-on/articleshow/136676718.cms"
+        }
+      ]
+    },
+    {
+      "title": "Lulu Group India opens 8th Bengaluru outlet in Electronic City: Check list of stores in city, nationwide tally",
+      "score": 16.28,
+      "source_count": 1,
+      "published_at": "2026-12-12 08:42 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/lulu-group-india-opens-8th-bengaluru-outlet-in-electronic-city-check-list-of-stores-in-city-nationwide-tally-11797063858091.html"
         }
       ]
     }
