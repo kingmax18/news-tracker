@@ -1,154 +1,138 @@
 {
-  "generated_at": "2026-12-13 03:22:37 UTC",
+  "generated_at": "2026-12-13 20:27:08 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "Marriott invests Rs 50 crore in Oyo parent PRISM’s IPO: Sources",
-      "score": 45.31,
-      "source_count": 3,
-      "published_at": "2026-12-12 13:57 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/oyo-parent-prisms-ipo-attracts-bids-worth-over-rs-800-crore-on-day-1-employee-portion-subscribed-3-06-times/articleshow/136673179.cms"
-        },
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/marriott-bids-for-50-cr-worth-of-shares-in-oyo-parent-prism-s-ipo-report-126121200568_1.html"
-        },
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/marriott-invests-%e2%82%b950-cr-in-oyo-parent-prisms-ipo/"
-        }
-      ]
-    },
-    {
-      "title": "India-US trade deal may see 'substantial completion' at G20: US official",
-      "score": 30.0,
+      "title": "PRISM’s Ritesh Agarwal On Building A Global Brand, IPO Timing & More",
+      "score": 31.9,
       "source_count": 2,
-      "published_at": "2026-12-12 16:37 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-countries-can-announce-substantial-conclusion-of-pact-on-g20-sidelines/articleshow/136684443.cms"
-        },
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/economy/news/india-us-trade-deal-may-see-substantial-completion-at-g20-us-official-126121200993_1.html"
-        }
-      ]
-    },
-    {
-      "title": "Enforce SIM Binding For New Accounts By Jan 1: Govt To Messaging Apps",
-      "score": 28.54,
-      "source_count": 2,
-      "published_at": "2026-12-12 16:57 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/telecom/no-sim-no-chat-indias-new-sim-binding-rules-for-whatsapp-and-messaging-apps-begin-january-1-2027/articleshow/136681925.cms"
-        },
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/enforce-sim-binding-for-new-accounts-by-jan-1-govt-to-messaging-apps/"
-        }
-      ]
-    },
-    {
-      "title": "Who hijacked PNB’s SMS route? A ₹176-crore trail",
-      "score": 27.48,
-      "source_count": 2,
-      "published_at": "2026-12-12 06:49 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/telecom/tanla-platforms-karix-mobile-and-valuefirst-rope-in-ip-messenger-truecaller-flout-contractual-terms-whistleblower-says/articleshow/136673115.cms"
-        },
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/pnb-customers-banking-alerts-routed-through-truecaller-whistleblower-flags-data-privacy-risks-in-176-crore-sms-deal-11797057074459.html"
-        }
-      ]
-    },
-    {
-      "title": "How Basil grew to Rs 80 Cr revenue building a kids’ brand",
-      "score": 17.88,
-      "source_count": 1,
-      "published_at": "2026-12-13 02:15 UTC",
+      "published_at": "2026-12-13 13:30 UTC",
       "topic": "startups",
       "sources": [
         {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/how-basil-grew-to-rs-80-cr-revenue-building-a-kids-brand"
-        }
-      ]
-    },
-    {
-      "title": "From aerospace to AI: 22 Gujarat startups secure funding at SFIC 2026",
-      "score": 16.51,
-      "source_count": 1,
-      "published_at": "2026-12-12 13:07 UTC",
-      "topic": "startups",
-      "sources": [
+          "name": "Inc42",
+          "url": "https://inc42.com/features/prisms-ritesh-agarwal-on-building-a-global-brand-ipo-timing-more/"
+        },
         {
           "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/gujarat-startups-funding-280-crore-sfic-2026"
+          "url": "https://yourstory.com/2026/12/oyo-parent-prism-to-focus-on-organic-growth-debt-cut-over-buyouts-post-ipo-ritesh-agarwal"
         }
       ]
     },
     {
-      "title": "India, Canada conclude trade deal talks, Ottawa to cut tariffs on 98% lines",
-      "score": 16.45,
+      "title": "India must brace for drone swarms: Rajnath",
+      "score": 16.3,
       "source_count": 1,
-      "published_at": "2026-12-13 02:55 UTC",
+      "published_at": "2026-12-13 18:30 UTC",
       "topic": "business",
       "sources": [
         {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/economy/news/india-canada-conclude-cepa-trade-deal-negotiations-tariffs-investment-126121300097_1.html"
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/defence/rajnath-singh-launches-rs-500-crore-drone-hub-at-iit-kanpur-says-india-must-brace-for-drone-swarms/articleshow/136708142.cms"
         }
       ]
     },
     {
-      "title": "CoreWeave's Nasdaq-100 exit, $65 billion market value wipeout: What's going wrong at the AI cloud firm?",
-      "score": 16.41,
+      "title": "Noida startup clocks  ₹2.5L in sales on  ₹1.5L spend at 2-day Delhi Comic Con; co-founder shares ‘pro-tip’ for brands",
+      "score": 16.29,
       "source_count": 1,
-      "published_at": "2026-12-13 02:30 UTC",
+      "published_at": "2026-12-13 18:28 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/coreweaves-nasdaq-100-exit-65-billion-market-value-wipeout-whats-going-wrong-at-the-ai-cloud-firm-11797127318407.html"
+          "url": "https://www.livemint.com/companies/news/noida-startup-clocks-2-5l-in-sales-on-1-5l-spend-at-2-day-delhi-comic-con-co-founder-shares-pro-tip-for-brands-11797183075667.html"
         }
       ]
     },
     {
-      "title": "Finance, AI, health: Test your business creativity with Edition 262 of our weekly quiz!",
-      "score": 16.41,
+      "title": "India vs Sri Lanka 1st ODI: Live streaming details",
+      "score": 16.12,
       "source_count": 1,
-      "published_at": "2026-12-13 02:30 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/finance-ai-health-business-creativity-entrepreneur-quiz"
-        }
-      ]
-    },
-    {
-      "title": "India to offer Canada yellow pea concession under CEPA",
-      "score": 16.4,
-      "source_count": 1,
-      "published_at": "2026-12-13 02:27 UTC",
+      "published_at": "2026-12-13 16:45 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/economy/agriculture/india-to-offer-canada-quota-based-yellow-pea-concession-under-cepa/articleshow/136692839.cms"
+          "url": "https://economictimes.indiatimes.com/news/sports/cricket/sri-lanka-beat-india-by-6-wickets-in-high-scoring-first-odi-take-1-0-series-lead/articleshow/136705599.cms"
+        }
+      ]
+    },
+    {
+      "title": "Guardrails will build confidence around AI agents: Salesforce South Asia CEO",
+      "score": 16.09,
+      "source_count": 1,
+      "published_at": "2026-12-13 16:32 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/guardrails-will-build-confidence-around-ai-agents-salesforce-south-asia-ceo"
+        }
+      ]
+    },
+    {
+      "title": "Nitin Gadkari unveils India's 'Road Doctor",
+      "score": 15.98,
+      "source_count": 1,
+      "published_at": "2026-12-13 15:26 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/industry/transportation/roadways/nitin-gadkari-unveils-indias-road-doctor-just-like-doctors-identify-health-problems-this-rs-60-crore-vehicle-can-spot-road-damage-even-before-it-becomes-visible/articleshow/136704306.cms"
+        }
+      ]
+    },
+    {
+      "title": "CCAvenue parent AvenuesAI lands  ₹90-crore Middle East deal to power AI-led fraud and credit scoring",
+      "score": 15.98,
+      "source_count": 1,
+      "published_at": "2026-12-13 15:27 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/ccavenue-parent-avenuesai-lands-90-crore-middle-east-deal-to-power-ai-led-fraud-and-credit-scoring-11797173345853.html"
+        }
+      ]
+    },
+    {
+      "title": "Startup IPO Party Fizzles: Why 2026 Did Not Match The Highs Of 2025",
+      "score": 15.76,
+      "source_count": 1,
+      "published_at": "2026-12-13 13:21 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/features/startup-ipo-party-fizzles-why-2026-did-not-match-the-highs-of-2025/"
+        }
+      ]
+    },
+    {
+      "title": "Goldman Sachs weighs 10% cut in junior banker hiring as AI boosts productivity: What lies ahead for freshers?",
+      "score": 15.57,
+      "source_count": 1,
+      "published_at": "2026-12-13 11:28 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/goldman-sachs-weighs-10-per-cent-cut-in-junior-banker-hiring-as-ai-boosts-productivity-what-it-means-11797158129061.html"
+        }
+      ]
+    },
+    {
+      "title": "India, Canada sign pact, aim $50B bilateral trade by 2030",
+      "score": 15.57,
+      "source_count": 1,
+      "published_at": "2026-12-13 11:30 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/india-canada-sign-pact-aim-50-billion-bilateral-trade-by-2030"
         }
       ]
     }
