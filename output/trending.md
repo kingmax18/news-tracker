@@ -1,44 +1,44 @@
 # Daily Trending News Shortlist
-> **Generated on:** December 13, 2026 at 20:27 UTC | **Top Stories:** 10
+> **Generated on:** December 14, 2026 at 09:13 UTC | **Top Stories:** 10
 
 ---
 
-### 1. PRISM’s Ritesh Agarwal On Building A Global Brand, IPO Timing & More [2 sources]
-- **Topic:** `Startups` | **Score:** `31.9` | **Published:** 2026-12-13 13:30 UTC
-- **Coverage:** [Inc42](https://inc42.com/features/prisms-ritesh-agarwal-on-building-a-global-brand-ipo-timing-more/) • [YourStory](https://yourstory.com/2026/12/oyo-parent-prism-to-focus-on-organic-growth-debt-cut-over-buyouts-post-ipo-ritesh-agarwal)
+### 1. Microsoft outage: IndiGo cancels 287 flights, normal ops likely by evening [7 sources]
+- **Topic:** `Business` | **Score:** `130.39` | **Published:** 2026-12-14 08:10 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/new-updates/indigo-flight-status-today-269-flights-cancelled-amid-microsoft-outage-airline-issues-fresh-travel-update-check-list-of-affected-flights/articleshow/136713150.cms) • [Inc42](https://inc42.com/buzz/indigo-restores-systems-after-microsoft-azure-outage-around-12-of-flights-cancelled/) • [YourStory](https://yourstory.com/2026/12/microsoft-azure-outage-disrupts-270-indigo-flights) • [Gadgets 360](https://www.gadgets360.com/internet/news/indigo-flights-cancelled-india-microsoft-azure-global-outage-delhi-mumbai-sectors-affected-12460504) • [MediaNama](https://www.medianama.com/2026/12/223-azure-outage-indigo-meta-kotak-hdfc-disruptions/) • [Livemint - Companies & Markets](https://www.livemint.com/companies/news/indigo-reschedules-flights-offers-refunds-after-flight-operations-impacted-amid-global-microsoft-azure-outage-details-11797210848570.html) • [Business Standard](https://www.business-standard.com/industry/aviation/microsoft-azure-outage-disrupts-indigo-287-flights-cancelled-moca-126121400517_1.html)
 
-### 2. India must brace for drone swarms: Rajnath [1 source]
-- **Topic:** `Business` | **Score:** `16.3` | **Published:** 2026-12-13 18:30 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/defence/rajnath-singh-launches-rs-500-crore-drone-hub-at-iit-kanpur-says-india-must-brace-for-drone-swarms/articleshow/136708142.cms)
+### 2. Kotak Mahindra Bank Outage Hits UPI Payments, Digital Banking [3 sources]
+- **Topic:** `Business` | **Score:** `46.54` | **Published:** 2026-12-14 07:32 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/banking/finance/banking/kotak-mahindra-bank-digital-services-outage-net-banking-upi/articleshow/136716838.cms) • [Inc42](https://inc42.com/buzz/kotak-mahindra-bank-outage-hits-upi-payments-digital-banking/) • [YourStory](https://yourstory.com/2026/12/kotak-mahindra-bank-services-disrupted-nationwide)
 
-### 3. Noida startup clocks  ₹2.5L in sales on  ₹1.5L spend at 2-day Delhi Comic Con; co-founder shares ‘pro-tip’ for brands [1 source]
-- **Topic:** `Business` | **Score:** `16.29` | **Published:** 2026-12-13 18:28 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/noida-startup-clocks-2-5l-in-sales-on-1-5l-spend-at-2-day-delhi-comic-con-co-founder-shares-pro-tip-for-brands-11797183075667.html)
+### 3. Bombay HC dismisses Volkswagen appeal against $1.2 billion tax demand [2 sources]
+- **Topic:** `Business` | **Score:** `30.84` | **Published:** 2026-12-14 06:29 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/bombay-hc-skoda-volkswagen-tax-plea-customs-duty-case-auto-industry-india-11797222386975.html) • [Business Standard](https://www.business-standard.com/companies/news/bombay-hc-upholds-1-4-bn-tax-demand-against-automaker-skoda-volkswagen-126121400344_1.html)
 
-### 4. India vs Sri Lanka 1st ODI: Live streaming details [1 source]
-- **Topic:** `Business` | **Score:** `16.12` | **Published:** 2026-12-13 16:45 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/sports/cricket/sri-lanka-beat-india-by-6-wickets-in-high-scoring-first-odi-take-1-0-series-lead/articleshow/136705599.cms)
+### 4. Meta Apps Face Disruptions, WhatsApp Draws Over 11K Outage Reports [2 sources]
+- **Topic:** `Startups` | **Score:** `30.8` | **Published:** 2026-12-14 06:05 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/meta-apps-face-disruptions-whatsapp-draws-over-11k-outage-reports/) • [YourStory](https://yourstory.com/2026/12/meta-platforms-face-disruption-reports-in-india)
 
-### 5. Guardrails will build confidence around AI agents: Salesforce South Asia CEO [1 source]
-- **Topic:** `Startups` | **Score:** `16.09` | **Published:** 2026-12-13 16:32 UTC
-- **Coverage:** [YourStory](https://yourstory.com/2026/12/guardrails-will-build-confidence-around-ai-agents-salesforce-south-asia-ceo)
+### 5. Constl raises $60 million in equity investment from 360 ONE Asset [2 sources]
+- **Topic:** `Business` | **Score:** `29.53` | **Published:** 2026-12-14 08:17 UTC
+- **Coverage:** [Business Standard](https://www.business-standard.com/companies/news/constl-raises-60-million-equity-investment-from-360-one-asset-126121400528_1.html) • [YourStory](https://yourstory.com/2026/12/constl-raises-60m-in-equity-from-360-one-asset)
 
-### 6. Nitin Gadkari unveils India's 'Road Doctor [1 source]
-- **Topic:** `Business` | **Score:** `15.98` | **Published:** 2026-12-13 15:26 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/transportation/roadways/nitin-gadkari-unveils-indias-road-doctor-just-like-doctors-identify-health-problems-this-rs-60-crore-vehicle-can-spot-road-damage-even-before-it-becomes-visible/articleshow/136704306.cms)
+### 6. SC proposes ex-CJI as sole arbitrator in ₹1 trillion Kalyani family dispute [2 sources]
+- **Topic:** `Business` | **Score:** `29.41` | **Published:** 2026-12-14 07:08 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/kalyani-family-inheritance-feud-sc-proposes-appointing-former-cji-as-sole-arbitrator-to-resolve-1-lakh-crore-dispute-11797231443276.html) • [Business Standard](https://www.business-standard.com/companies/news/sc-proposes-ex-cji-as-sole-arbitrator-in-1-trillion-kalyani-family-dispute-126121400396_1.html)
 
-### 7. CCAvenue parent AvenuesAI lands  ₹90-crore Middle East deal to power AI-led fraud and credit scoring [1 source]
-- **Topic:** `Business` | **Score:** `15.98` | **Published:** 2026-12-13 15:27 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/ccavenue-parent-avenuesai-lands-90-crore-middle-east-deal-to-power-ai-led-fraud-and-credit-scoring-11797173345853.html)
+### 7. Realme 17 Ultra Design, Active Cooling System and Colour Options Teased Ahead of India Launch [1 source]
+- **Topic:** `Tech` | **Score:** `17.88` | **Published:** 2026-12-14 08:02 UTC
+- **Coverage:** [Gadgets 360](https://www.gadgets360.com/mobiles/news/realme-17-ultra-design-teased-cooling-system-colour-option-chipset-india-launch-specifications-features-12460932)
 
-### 8. Startup IPO Party Fizzles: Why 2026 Did Not Match The Highs Of 2025 [1 source]
-- **Topic:** `Startups` | **Score:** `15.76` | **Published:** 2026-12-13 13:21 UTC
-- **Coverage:** [Inc42](https://inc42.com/features/startup-ipo-party-fizzles-why-2026-did-not-match-the-highs-of-2025/)
+### 8. Coverfox Targets ₹450 Cr Revenue In FY27 After Over 3X Growth In FY26 [1 source]
+- **Topic:** `Startups` | **Score:** `17.78` | **Published:** 2026-12-14 07:08 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/coverfox-targets-%e2%82%b9450-cr-revenue-in-fy27-after-over-3x-growth-in-fy26/)
 
-### 9. Goldman Sachs weighs 10% cut in junior banker hiring as AI boosts productivity: What lies ahead for freshers? [1 source]
-- **Topic:** `Business` | **Score:** `15.57` | **Published:** 2026-12-13 11:28 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/goldman-sachs-weighs-10-per-cent-cut-in-junior-banker-hiring-as-ai-boosts-productivity-what-it-means-11797158129061.html)
+### 9. Year in review: Startup funding stays flat at $11 billion [1 source]
+- **Topic:** `Business` | **Score:** `17.26` | **Published:** 2026-12-14 02:07 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/rapido-eyes-ipo-in-fy28-startup-funding-stays-flat/articleshow/136713448.cms)
 
-### 10. India, Canada sign pact, aim $50B bilateral trade by 2030 [1 source]
-- **Topic:** `Startups` | **Score:** `15.57` | **Published:** 2026-12-13 11:30 UTC
-- **Coverage:** [YourStory](https://yourstory.com/2026/12/india-canada-sign-pact-aim-50-billion-bilateral-trade-by-2030)
+### 10. India's startup lift-off hinges on scaling R&D spending to $100 billion [1 source]
+- **Topic:** `Business` | **Score:** `17.09` | **Published:** 2026-12-14 00:30 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/start-ups/india-startup-lift-off-hinges-on-scaling-r-d-spending-to-100-billion-11797156759264.html)
