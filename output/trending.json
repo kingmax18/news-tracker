@@ -1,182 +1,186 @@
 {
-  "generated_at": "2026-12-14 09:13:10 UTC",
+  "generated_at": "2026-12-15 08:58:38 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "Microsoft outage: IndiGo cancels 287 flights, normal ops likely by evening",
-      "score": 130.39,
-      "source_count": 7,
-      "published_at": "2026-12-14 08:10 UTC",
+      "title": "ixigo To Acquire Majority Stake In Yatra India For Up To ₹1,408 Cr",
+      "score": 68.44,
+      "source_count": 4,
+      "published_at": "2026-12-15 07:07 UTC",
       "topic": "business",
       "sources": [
         {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/new-updates/indigo-flight-status-today-269-flights-cancelled-amid-microsoft-outage-airline-issues-fresh-travel-update-check-list-of-affected-flights/articleshow/136713150.cms"
-        },
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/indigo-restores-systems-after-microsoft-azure-outage-around-12-of-flights-cancelled/"
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/what-ixigo-gets-from-its-rs-1408-crore-deal-11797310923175.html"
         },
         {
           "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/microsoft-azure-outage-disrupts-270-indigo-flights"
-        },
-        {
-          "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/internet/news/indigo-flights-cancelled-india-microsoft-azure-global-outage-delhi-mumbai-sectors-affected-12460504"
+          "url": "https://yourstory.com/2026/12/ixigo-acquire-controlling-stake-yatra-rs-1408-crore"
         },
         {
           "name": "MediaNama",
-          "url": "https://www.medianama.com/2026/12/223-azure-outage-indigo-meta-kotak-hdfc-disruptions/"
-        },
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/indigo-reschedules-flights-offers-refunds-after-flight-operations-impacted-amid-global-microsoft-azure-outage-details-11797210848570.html"
-        },
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/industry/aviation/microsoft-azure-outage-disrupts-indigo-287-flights-cancelled-moca-126121400517_1.html"
-        }
-      ]
-    },
-    {
-      "title": "Kotak Mahindra Bank Outage Hits UPI Payments, Digital Banking",
-      "score": 46.54,
-      "source_count": 3,
-      "published_at": "2026-12-14 07:32 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/kotak-mahindra-bank-digital-services-outage-net-banking-upi/articleshow/136716838.cms"
+          "url": "https://www.medianama.com/2026/12/223-ixigo-acquire-majority-stake-yatra/"
         },
         {
           "name": "Inc42",
-          "url": "https://inc42.com/buzz/kotak-mahindra-bank-outage-hits-upi-payments-digital-banking/"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/kotak-mahindra-bank-services-disrupted-nationwide"
+          "url": "https://inc42.com/buzz/ixigo-to-acquire-majority-stake-in-yatra-india-for-up-to-%e2%82%b91408-cr/"
         }
       ]
     },
     {
-      "title": "Bombay HC dismisses Volkswagen appeal against $1.2 billion tax demand",
-      "score": 30.84,
-      "source_count": 2,
-      "published_at": "2026-12-14 06:29 UTC",
+      "title": "NVIDIA To Pick Up 14% Stake In L&T’s AI Infra Arm For ₹219 Cr",
+      "score": 49.67,
+      "source_count": 3,
+      "published_at": "2026-12-15 08:37 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/bombay-hc-skoda-volkswagen-tax-plea-customs-duty-case-auto-industry-india-11797222386975.html"
+          "url": "https://www.livemint.com/companies/nvidia-acquires-14-04-stake-in-l-t-subsidiary-ltn-compute-for-rs-218-6-crore-to-boost-ai-infra-in-india-11797303324414.html"
         },
         {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/bombay-hc-upholds-1-4-bn-tax-demand-against-automaker-skoda-volkswagen-126121400344_1.html"
+          "name": "MediaNama",
+          "url": "https://www.medianama.com/2026/12/223-nvidia-14-stake-lt-ai-compute-arm/"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/nvidia-to-pick-up-14-stake-in-lts-ai-infra-arm-for-%e2%82%b9219-cr/"
         }
       ]
     },
     {
-      "title": "Meta Apps Face Disruptions, WhatsApp Draws Over 11K Outage Reports",
-      "score": 30.8,
+      "title": "Home Appliances Brand SOLARA Bags ₹250 Cr For Manufacturing, Offline Expansion",
+      "score": 33.89,
       "source_count": 2,
-      "published_at": "2026-12-14 06:05 UTC",
+      "published_at": "2026-12-15 06:44 UTC",
       "topic": "startups",
       "sources": [
         {
           "name": "Inc42",
-          "url": "https://inc42.com/buzz/meta-apps-face-disruptions-whatsapp-draws-over-11k-outage-reports/"
+          "url": "https://inc42.com/buzz/home-appliances-brand-solara-bags-%e2%82%b9250-cr-for-manufacturing-offline-expansion/"
         },
         {
           "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/meta-platforms-face-disruption-reports-in-india"
+          "url": "https://yourstory.com/2026/12/kitchen-appliances-brand-solara-raises-rs-250-cr-growth-equity-faering-capital"
         }
       ]
     },
     {
-      "title": "Constl raises $60 million in equity investment from 360 ONE Asset",
-      "score": 29.53,
+      "title": "Embassy Reit, Hilton to bring India's first Waldorf Astoria to Bengaluru",
+      "score": 31.1,
       "source_count": 2,
-      "published_at": "2026-12-14 08:17 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/constl-raises-60-million-equity-investment-from-360-one-asset-126121400528_1.html"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/constl-raises-60m-in-equity-from-360-one-asset"
-        }
-      ]
-    },
-    {
-      "title": "SC proposes ex-CJI as sole arbitrator in ₹1 trillion Kalyani family dispute",
-      "score": 29.41,
-      "source_count": 2,
-      "published_at": "2026-12-14 07:08 UTC",
+      "published_at": "2026-12-15 08:47 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/kalyani-family-inheritance-feud-sc-proposes-appointing-former-cji-as-sole-arbitrator-to-resolve-1-lakh-crore-dispute-11797231443276.html"
+          "url": "https://www.livemint.com/companies/news/embassy-reit-hilton-waldorf-astoria-hotel-industry-india-11797311032888.html"
         },
         {
           "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/sc-proposes-ex-cji-as-sole-arbitrator-in-1-trillion-kalyani-family-dispute-126121400396_1.html"
+          "url": "https://www.business-standard.com/companies/news/embassy-reit-hilton-to-bring-waldorf-astoria-to-india-in-bengaluru-in-2027-126121500625_1.html"
         }
       ]
     },
     {
-      "title": "Realme 17 Ultra Design, Active Cooling System and Colour Options Teased Ahead of India Launch",
-      "score": 17.88,
-      "source_count": 1,
-      "published_at": "2026-12-14 08:02 UTC",
-      "topic": "tech",
+      "title": "G20 summit opens with leaders split on AI governance, trade and Ukraine",
+      "score": 30.74,
+      "source_count": 2,
+      "published_at": "2026-12-15 05:15 UTC",
+      "topic": "business",
       "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/g20-summit-exposes-global-divisions-on-ai-trade-and-ukraine-as-trump-hosts-leaders-in-florida/articleshow/136746190.cms"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/g20-summit-opens-with-leaders-split-on-ai-governance-trade-and-ukraine"
+        }
+      ]
+    },
+    {
+      "title": "Creme Castle Bags $5 Mn To Build A Multi-City Dessert Brand",
+      "score": 30.25,
+      "source_count": 2,
+      "published_at": "2026-12-15 00:35 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/creme-castle-bags-5-mn-to-build-a-multi-city-dessert-brand/"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/dessert-brand-creme-castle-raises-5-million-in-series-a-led-by-sharrp-ventures"
+        }
+      ]
+    },
+    {
+      "title": "SAT dismisses SpiceJet appeal against BSE's suspension of share trading",
+      "score": 29.4,
+      "source_count": 2,
+      "published_at": "2026-12-15 06:50 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/spicejet-sat-rejects-appeal-bse-trading-suspension-fundraising-11797315631622.html"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/companies/news/sat-dismisses-spicejet-appeal-against-bse-s-suspension-of-share-trading-126121500433_1.html"
+        }
+      ]
+    },
+    {
+      "title": "ElevenLabs sets up its first India office to support 1,000 Karnataka startups",
+      "score": 29.39,
+      "source_count": 2,
+      "published_at": "2026-12-14 16:20 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/elevenlabs-opens-first-india-office-in-bengaluru/"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/elevenlabs-sets-up-its-first-india-office-to-support-1000-karnataka-startups"
+        }
+      ]
+    },
+    {
+      "title": "Tax penalty shock: 1 in 3 taxpayers paid interest for missing advance tax",
+      "score": 29.3,
+      "source_count": 2,
+      "published_at": "2026-12-15 05:51 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/wealth/tax/deadline-to-pay-advance-tax-instalment-today-december-15-2026-what-will-be-penalty-if-you-miss-due-date/articleshow/136732243.cms"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/finance/personal-finance/tax-penalty-shock-1-in-3-taxpayers-paid-interest-for-missing-advance-tax-126121500347_1.html"
+        }
+      ]
+    },
+    {
+      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+      "score": 29.03,
+      "source_count": 2,
+      "published_at": "2026-12-14 12:53 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "BBC News - Business",
+          "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
+        },
         {
           "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/mobiles/news/realme-17-ultra-design-teased-cooling-system-colour-option-chipset-india-launch-specifications-features-12460932"
-        }
-      ]
-    },
-    {
-      "title": "Coverfox Targets ₹450 Cr Revenue In FY27 After Over 3X Growth In FY26",
-      "score": 17.78,
-      "source_count": 1,
-      "published_at": "2026-12-14 07:08 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/coverfox-targets-%e2%82%b9450-cr-revenue-in-fy27-after-over-3x-growth-in-fy26/"
-        }
-      ]
-    },
-    {
-      "title": "Year in review: Startup funding stays flat at $11 billion",
-      "score": 17.26,
-      "source_count": 1,
-      "published_at": "2026-12-14 02:07 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/rapido-eyes-ipo-in-fy28-startup-funding-stays-flat/articleshow/136713448.cms"
-        }
-      ]
-    },
-    {
-      "title": "India's startup lift-off hinges on scaling R&D spending to $100 billion",
-      "score": 17.09,
-      "source_count": 1,
-      "published_at": "2026-12-14 00:30 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/start-ups/india-startup-lift-off-hinges-on-scaling-r-d-spending-to-100-billion-11797156759264.html"
+          "url": "https://www.gadgets360.com/internet/news/whatsapp-instagram-facebook-massive-outage-messages-unsent-meta-apps-12460250"
         }
       ]
     }
