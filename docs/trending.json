@@ -1,186 +1,174 @@
 {
-  "generated_at": "2026-12-15 08:58:38 UTC",
+  "generated_at": "2026-12-16 04:03:14 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "ixigo To Acquire Majority Stake In Yatra India For Up To ₹1,408 Cr",
-      "score": 68.44,
-      "source_count": 4,
-      "published_at": "2026-12-15 07:07 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/what-ixigo-gets-from-its-rs-1408-crore-deal-11797310923175.html"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/ixigo-acquire-controlling-stake-yatra-rs-1408-crore"
-        },
-        {
-          "name": "MediaNama",
-          "url": "https://www.medianama.com/2026/12/223-ixigo-acquire-majority-stake-yatra/"
-        },
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/ixigo-to-acquire-majority-stake-in-yatra-india-for-up-to-%e2%82%b91408-cr/"
-        }
-      ]
-    },
-    {
-      "title": "NVIDIA To Pick Up 14% Stake In L&T’s AI Infra Arm For ₹219 Cr",
-      "score": 49.67,
+      "title": "Country Delight raises $25 million from existing investor Temasek",
+      "score": 44.87,
       "source_count": 3,
-      "published_at": "2026-12-15 08:37 UTC",
+      "published_at": "2026-12-15 10:24 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/nvidia-acquires-14-04-stake-in-l-t-subsidiary-ltn-compute-for-rs-218-6-crore-to-boost-ai-infra-in-india-11797303324414.html"
-        },
-        {
-          "name": "MediaNama",
-          "url": "https://www.medianama.com/2026/12/223-nvidia-14-stake-lt-ai-compute-arm/"
+          "url": "https://www.livemint.com/companies/news/country-delight-raises-25-million-from-investor-temasek-11797317333448.html"
         },
         {
           "name": "Inc42",
-          "url": "https://inc42.com/buzz/nvidia-to-pick-up-14-stake-in-lts-ai-infra-arm-for-%e2%82%b9219-cr/"
-        }
-      ]
-    },
-    {
-      "title": "Home Appliances Brand SOLARA Bags ₹250 Cr For Manufacturing, Offline Expansion",
-      "score": 33.89,
-      "source_count": 2,
-      "published_at": "2026-12-15 06:44 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/home-appliances-brand-solara-bags-%e2%82%b9250-cr-for-manufacturing-offline-expansion/"
+          "url": "https://inc42.com/buzz/country-delight-bags-25-mn-from-temasek-to-scale-high-protein-dairy-business/"
         },
         {
           "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/kitchen-appliances-brand-solara-raises-rs-250-cr-growth-equity-faering-capital"
+          "url": "https://yourstory.com/2026/12/funding-country-delight-25million-from-existing-investor-temasek"
         }
       ]
     },
     {
-      "title": "Embassy Reit, Hilton to bring India's first Waldorf Astoria to Bengaluru",
-      "score": 31.1,
+      "title": "Take a look at what the India-US trade deal means",
+      "score": 30.91,
       "source_count": 2,
-      "published_at": "2026-12-15 08:47 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/embassy-reit-hilton-waldorf-astoria-hotel-industry-india-11797311032888.html"
-        },
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/embassy-reit-hilton-to-bring-waldorf-astoria-to-india-in-bengaluru-in-2027-126121500625_1.html"
-        }
-      ]
-    },
-    {
-      "title": "G20 summit opens with leaders split on AI governance, trade and Ukraine",
-      "score": 30.74,
-      "source_count": 2,
-      "published_at": "2026-12-15 05:15 UTC",
+      "published_at": "2026-12-16 02:00 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/international/world-news/g20-summit-exposes-global-divisions-on-ai-trade-and-ukraine-as-trump-hosts-leaders-in-florida/articleshow/136746190.cms"
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/take-a-pictoral-look-at-what-the-india-us-trade-deal-means-for-the-country/articleshow/136769014.cms"
         },
         {
           "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/g20-summit-opens-with-leaders-split-on-ai-governance-trade-and-ukraine"
+          "url": "https://yourstory.com/2026/12/india-us-trade-deal-ixigo-to-acquire-controlling-stake-in-yatra"
         }
       ]
     },
     {
-      "title": "Creme Castle Bags $5 Mn To Build A Multi-City Dessert Brand",
-      "score": 30.25,
+      "title": "ASTRM Intelligence Labs bags $8.3M to build AI-powered battlefield tech",
+      "score": 30.7,
       "source_count": 2,
-      "published_at": "2026-12-15 00:35 UTC",
+      "published_at": "2026-12-15 09:34 UTC",
       "topic": "startups",
       "sources": [
         {
           "name": "Inc42",
-          "url": "https://inc42.com/buzz/creme-castle-bags-5-mn-to-build-a-multi-city-dessert-brand/"
+          "url": "https://inc42.com/buzz/defence-tech-startup-astrm-raises-8-3-mn-to-build-battlefield-ai-platform/"
         },
         {
           "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/dessert-brand-creme-castle-raises-5-million-in-series-a-led-by-sharrp-ventures"
+          "url": "https://yourstory.com/2026/12/astrm-intelligence-labs-bags-83m-to-build-ai-powered-battlefield-tech"
         }
       ]
     },
     {
-      "title": "SAT dismisses SpiceJet appeal against BSE's suspension of share trading",
-      "score": 29.4,
+      "title": "Yatra Shares Zoom 9.7% After ixigo Signs Majority Acquisition Deal",
+      "score": 30.12,
       "source_count": 2,
-      "published_at": "2026-12-15 06:50 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/spicejet-sat-rejects-appeal-bse-trading-suspension-fundraising-11797315631622.html"
-        },
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/sat-dismisses-spicejet-appeal-against-bse-s-suspension-of-share-trading-126121500433_1.html"
-        }
-      ]
-    },
-    {
-      "title": "ElevenLabs sets up its first India office to support 1,000 Karnataka startups",
-      "score": 29.39,
-      "source_count": 2,
-      "published_at": "2026-12-14 16:20 UTC",
+      "published_at": "2026-12-15 18:27 UTC",
       "topic": "startups",
       "sources": [
         {
           "name": "Inc42",
-          "url": "https://inc42.com/buzz/elevenlabs-opens-first-india-office-in-bengaluru/"
+          "url": "https://inc42.com/buzz/yatra-to-delist-from-nasdaq-after-ixigo-acquisition/"
         },
         {
           "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/elevenlabs-sets-up-its-first-india-office-to-support-1000-karnataka-startups"
+          "url": "https://yourstory.com/2026/12/yatra-to-delist-nasdaq-following-acquisition-by-ixigo"
         }
       ]
     },
     {
-      "title": "Tax penalty shock: 1 in 3 taxpayers paid interest for missing advance tax",
-      "score": 29.3,
+      "title": "Nykaa parent buys Deepika Padukone’s skincare brand 82°E for  ₹40.4 crore",
+      "score": 30.01,
       "source_count": 2,
-      "published_at": "2026-12-15 05:51 UTC",
+      "published_at": "2026-12-15 17:20 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/wealth/tax/deadline-to-pay-advance-tax-instalment-today-december-15-2026-what-will-be-penalty-if-you-miss-due-date/articleshow/136732243.cms"
+          "url": "https://economictimes.indiatimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/nykaa-acquires-55-stake-in-deepika-padukones-82e-for-rs-40-4-crore/articleshow/136765845.cms"
         },
         {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/finance/personal-finance/tax-penalty-shock-1-in-3-taxpayers-paid-interest-for-missing-advance-tax-126121500347_1.html"
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/nykaa-parent-buys-deepika-padukone-s-skincare-brand-82-e-for-40-4-crore-11797352087895.html"
         }
       ]
     },
     {
-      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-      "score": 29.03,
+      "title": "InsurTech platform Probus raises Rs 65 Cr from Pentara Capital",
+      "score": 29.47,
       "source_count": 2,
-      "published_at": "2026-12-14 12:53 UTC",
+      "published_at": "2026-12-15 12:13 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/companies/news/probus-raises-65-crore-from-pentara-capital-eyes-155-crore-more-funding-126121500863_1.html"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/insurtech-platform-probus-raises-rs-65-cr-from-pentara-capital"
+        }
+      ]
+    },
+    {
+      "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+      "score": 28.27,
+      "source_count": 2,
+      "published_at": "2026-12-15 15:06 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "BBC News - Business",
-          "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/internet/news/whatsapp-instagram-facebook-massive-outage-messages-unsent-meta-apps-12460250"
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/warren-buffetts-will-millions-for-family-employees-bulk-to-charity"
+        }
+      ]
+    },
+    {
+      "title": "Karnataka HC Stays ED Notice To Myntra, Sachin Bansal Over Alleged FDI Violations",
+      "score": 28.22,
+      "source_count": 2,
+      "published_at": "2026-12-15 14:37 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/karnataka-hc-stays-ed-notice-to-myntra-sachin-bansal-over-alleged-fdi-violations/"
+        },
+        {
+          "name": "MediaNama",
+          "url": "https://www.medianama.com/2026/12/223-myntra-535-mn-fine-fdi-violations-karnataka-hc-ed-notice/"
+        }
+      ]
+    },
+    {
+      "title": "Maruti Suzuki announces fifth car price hike since May amid rising costs",
+      "score": 28.14,
+      "source_count": 2,
+      "published_at": "2026-12-15 13:51 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/maruti-suzuki-cars-to-get-costlier-fifth-price-hike-in-8-months-select-models-to-cost-up-to-30-000-more-from-jan-2027-11797341421550.html"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/companies/news/maruti-suzuki-announces-fifth-car-price-hike-since-may-amid-rising-costs-126121501233_1.html"
+        }
+      ]
+    },
+    {
+      "title": "India, Australia, Canada agree on action plan for closer cooperation on AI",
+      "score": 17.93,
+      "source_count": 1,
+      "published_at": "2026-12-16 03:25 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/external-affairs-defence-security/news/india-australia-canada-agree-on-action-plan-for-closer-cooperation-on-ai-126121501607_1.html"
         }
       ]
     }
