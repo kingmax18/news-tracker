@@ -1,182 +1,150 @@
 {
-  "generated_at": "2026-12-16 16:22:01 UTC",
+  "generated_at": "2026-12-16 23:37:04 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "Meta Brings AI Agent Muse To India After Blocking Rivals On WhatsApp",
-      "score": 50.5,
+      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+      "score": 47.97,
       "source_count": 3,
-      "published_at": "2026-12-16 09:34 UTC",
+      "published_at": "2026-12-16 21:15 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/google-to-pay-1-billion-to-settle-ftc-children-s-privacy-claims-give-schools-ai-free-search-11797440933541.html"
+        },
+        {
+          "name": "BBC News - Business",
+          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
+        }
+      ]
+    },
+    {
+      "title": "Nykaa To Acquire Majority Stake In Deepika Padukone’s 82°E For ₹40 Cr",
+      "score": 29.46,
+      "source_count": 2,
+      "published_at": "2026-12-16 07:37 UTC",
       "topic": "startups",
       "sources": [
         {
           "name": "Inc42",
-          "url": "https://inc42.com/buzz/meta-brings-ai-agent-muse-to-india-after-blocking-rivals-on-whatsapp/"
+          "url": "https://inc42.com/buzz/nykaa-to-acquire-majority-stake-in-deepika-padukones-82e-for-%e2%82%b940-cr/"
         },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/nykaa-acquires-55-stake-in-deepika-padukones-startup-for-rs-404-crore"
+        }
+      ]
+    },
+    {
+      "title": "CoinDCX Elevates COO Mridul Gupta To CEO, Sumit Gupta Retains Board Role",
+      "score": 28.36,
+      "source_count": 2,
+      "published_at": "2026-12-16 11:27 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/coindcx-elevates-coo-mridul-gupta-as-ceo-cofounder-sumit-gupta-steps-down/"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/coindcx-elevates-mridul-gupta-as-ceo-co-founder-sumit-gupta-steps-aside"
+        }
+      ]
+    },
+    {
+      "title": "Kwality Wall’s India to acquire ‘wellness’ ice-cream brand Go Zero for  ₹430 crore",
+      "score": 17.55,
+      "source_count": 1,
+      "published_at": "2026-12-16 19:15 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/kwality-walls-india-wellness-ice-cream-go-zero-acquisition-11797445589532.html"
+        }
+      ]
+    },
+    {
+      "title": "Tinder Events Launched in India; Lets Users Discover Local Experiences, Meet Potential Matches",
+      "score": 17.09,
+      "source_count": 1,
+      "published_at": "2026-12-16 14:51 UTC",
+      "topic": "tech",
+      "sources": [
         {
           "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/ai/news/meta-muse-ai-agent-launched-in-india-with-zomato-bookmyshow-makemytrip-more-12471988"
-        },
-        {
-          "name": "MediaNama",
-          "url": "https://www.medianama.com/2026/12/223-meta-muse-ai-agent-india-whatsapp-competition-concerns/"
+          "url": "https://www.gadgets360.com/apps/news/tinder-events-feature-rolls-out-in-india-starting-with-mumbai-in-partnership-with-district-12473432"
         }
       ]
     },
     {
-      "title": "Rapido's Ownly enters seven new cities, onboards one lakh restaurants",
-      "score": 46.48,
-      "source_count": 3,
-      "published_at": "2026-12-16 14:05 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/people/rapido-food-delivery-ownly-no-platform-fees-aravind-sanka-11797334983607.html"
-        },
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/rapido-expands-its-food-delivery-app-ownly-to-8-new-cities/"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/rapido-ownly-enters-seven-new-cities-onboards-one-lakh-restaurants"
-        }
-      ]
-    },
-    {
-      "title": "VIP launches Savoy Paris to reclaim premium ground after Carlton exit",
-      "score": 32.43,
-      "source_count": 2,
-      "published_at": "2026-12-16 14:32 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/vip-launches-savoy-paris-to-reclaim-premium-ground-after-carlton-exit-11797411986691.html"
-        },
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/vip-industries-unpacks-premium-luggage-bet-with-launch-of-savoy-paris-brand-126121601296_1.html"
-        }
-      ]
-    },
-    {
-      "title": "Satellite navigation startup VyomIC bags $11.5M in funding round led by Rainmatter",
-      "score": 32.27,
-      "source_count": 2,
-      "published_at": "2026-12-16 12:57 UTC",
+      "title": "India tops globally in AI talent pool: CBRE",
+      "score": 16.94,
+      "source_count": 1,
+      "published_at": "2026-12-16 13:24 UTC",
       "topic": "startups",
       "sources": [
         {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/vyomic-bags-11-5-mn-to-manufacture-satellites/"
-        },
-        {
           "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/vyomic-bags-115m-to-develop-independent-satellite-navigation-network"
+          "url": "https://yourstory.com/2026/12/india-tops-globally-in-ai-talent-pool-cbre"
         }
       ]
     },
     {
-      "title": "Tinder launches Events in India in partnership with District",
-      "score": 30.48,
-      "source_count": 2,
-      "published_at": "2026-12-16 10:11 UTC",
+      "title": "Netflix India marks 10 years with star-studded campaign film",
+      "score": 16.81,
+      "source_count": 1,
+      "published_at": "2026-12-16 12:11 UTC",
       "topic": "marketing_and_branding",
       "sources": [
         {
           "name": "ET Brand Equity - Advertising",
-          "url": "https://brandequity.economictimes.indiatimes.com/news/research/advertising/tinder-launches-events-in-india-in-partnership-with-district/136784338"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/tinder-launches-events-india-partners-with-district-help-singles-meet-offline"
+          "url": "https://brandequity.economictimes.indiatimes.com/news/research/advertising/netflix-india-marks-10-years-with-star-studded-campaign-film/136788455"
         }
       ]
     },
     {
-      "title": "GrowthCap Ventures targets 30 startups for its Rs 1,000 Cr second fund",
-      "score": 30.37,
-      "source_count": 2,
-      "published_at": "2026-12-16 09:07 UTC",
-      "topic": "startups",
+      "title": "Vivo V80 FE Price in India, Storage Variants Tipped Ahead of Launch",
+      "score": 16.34,
+      "source_count": 1,
+      "published_at": "2026-12-16 07:42 UTC",
+      "topic": "tech",
       "sources": [
         {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/growthcap-ventures-launches-%e2%82%b91000-cr-fund-ii-to-back-deeptech-ai-fintech-startups/"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/growthcap-ventures-targets-30-startups-for-its-rs-1000-cr-second-fund"
+          "name": "Gadgets 360",
+          "url": "https://www.gadgets360.com/mobiles/news/vivo-v80-fe-price-in-india-storage-variants-leak-launch-12471140"
         }
       ]
     },
     {
-      "title": "Ex-Peak XV MDs’ Mettle Capital Launches $335 Mn Maiden Fund",
-      "score": 30.09,
-      "source_count": 2,
-      "published_at": "2026-12-16 06:27 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/ex-peak-xv-mds-mettle-capital-launches-335-mn-maiden-fund/"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/former-peak-xv-trio-launch-mettle-capital-with-335m-fund"
-        }
-      ]
-    },
-    {
-      "title": "AM Naik, L&T chairman emeritus and its longest-serving boss, dies at 84",
-      "score": 29.46,
-      "source_count": 2,
-      "published_at": "2026-12-16 14:50 UTC",
+      "title": "Google says it will let schools turn off its AI features following a $1B settlement",
+      "score": 16.28,
+      "source_count": 1,
+      "published_at": "2026-12-16 21:32 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/people/am-naik-anil-manibhai-naik-l-t-chairman-emeritus-and-its-longest-serving-boss-dies-at-84-11797429512917.html"
-        },
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/people/am-naik-chairman-emeritus-of-larsen-toubro-passes-away-at-age-of-84-126121601218_1.html"
+          "url": "https://www.livemint.com/companies/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement-11797456758820.html"
         }
       ]
     },
     {
-      "title": "Who are Sonny Baker and Siddharth Joon? Meet IPL's new crorepatis",
-      "score": 29.43,
-      "source_count": 2,
-      "published_at": "2026-12-16 14:30 UTC",
-      "topic": "business",
+      "title": "Starlink Seeks Spectrum To Test India-Made Equipment: Report",
+      "score": 16.19,
+      "source_count": 1,
+      "published_at": "2026-12-16 20:36 UTC",
+      "topic": "startups",
       "sources": [
         {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/sports/cricket/mumbai-indians-squad-ipl-auction-2027-matheesha-pathirana-joins-mi-for-record-28-crore/articleshow/136778677.cms"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/matheesha-pathirana-ipl-most-expensive-buy-rs-28-cr-mini-auction"
-        }
-      ]
-    },
-    {
-      "title": "Cow Group to submit EoI for SpiceJet stake by December 18, appoints JSA Law",
-      "score": 29.39,
-      "source_count": 2,
-      "published_at": "2026-12-16 14:08 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/spicejet-revival-laxmi-prasads-cow-group-to-submit-3-billion-turnaround-plan-on-december-18-11797428139160.html"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/cow-group-formal-interest-in-spicejet-appoints-jsa-law"
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/starlink-seeks-spectrum-to-test-india-made-equipment-report/"
         }
       ]
     }

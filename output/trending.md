@@ -1,44 +1,44 @@
 # Daily Trending News Shortlist
-> **Generated on:** December 16, 2026 at 16:22 UTC | **Top Stories:** 10
+> **Generated on:** December 16, 2026 at 23:37 UTC | **Top Stories:** 10
 
 ---
 
-### 1. Meta Brings AI Agent Muse To India After Blocking Rivals On WhatsApp [3 sources]
-- **Topic:** `Startups` | **Score:** `50.5` | **Published:** 2026-12-16 09:34 UTC
-- **Coverage:** [Inc42](https://inc42.com/buzz/meta-brings-ai-agent-muse-to-india-after-blocking-rivals-on-whatsapp/) • [Gadgets 360](https://www.gadgets360.com/ai/news/meta-muse-ai-agent-launched-in-india-with-zomato-bookmyshow-makemytrip-more-12471988) • [MediaNama](https://www.medianama.com/2026/12/223-meta-muse-ai-agent-india-whatsapp-competition-concerns/)
+### 1. Google’s hard stance on AI search in schools just cost it $1 billion [3 sources]
+- **Topic:** `Business` | **Score:** `47.97` | **Published:** 2026-12-16 21:15 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/google-to-pay-1-billion-to-settle-ftc-children-s-privacy-claims-give-schools-ai-free-search-11797440933541.html) • [BBC News - Business](https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss) • [Ars Technica](https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/)
 
-### 2. Rapido's Ownly enters seven new cities, onboards one lakh restaurants [3 sources]
-- **Topic:** `Business` | **Score:** `46.48` | **Published:** 2026-12-16 14:05 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/people/rapido-food-delivery-ownly-no-platform-fees-aravind-sanka-11797334983607.html) • [Inc42](https://inc42.com/buzz/rapido-expands-its-food-delivery-app-ownly-to-8-new-cities/) • [YourStory](https://yourstory.com/2026/12/rapido-ownly-enters-seven-new-cities-onboards-one-lakh-restaurants)
+### 2. Nykaa To Acquire Majority Stake In Deepika Padukone’s 82°E For ₹40 Cr [2 sources]
+- **Topic:** `Startups` | **Score:** `29.46` | **Published:** 2026-12-16 07:37 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/nykaa-to-acquire-majority-stake-in-deepika-padukones-82e-for-%e2%82%b940-cr/) • [YourStory](https://yourstory.com/2026/12/nykaa-acquires-55-stake-in-deepika-padukones-startup-for-rs-404-crore)
 
-### 3. VIP launches Savoy Paris to reclaim premium ground after Carlton exit [2 sources]
-- **Topic:** `Business` | **Score:** `32.43` | **Published:** 2026-12-16 14:32 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/vip-launches-savoy-paris-to-reclaim-premium-ground-after-carlton-exit-11797411986691.html) • [Business Standard](https://www.business-standard.com/companies/news/vip-industries-unpacks-premium-luggage-bet-with-launch-of-savoy-paris-brand-126121601296_1.html)
+### 3. CoinDCX Elevates COO Mridul Gupta To CEO, Sumit Gupta Retains Board Role [2 sources]
+- **Topic:** `Startups` | **Score:** `28.36` | **Published:** 2026-12-16 11:27 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/coindcx-elevates-coo-mridul-gupta-as-ceo-cofounder-sumit-gupta-steps-down/) • [YourStory](https://yourstory.com/2026/12/coindcx-elevates-mridul-gupta-as-ceo-co-founder-sumit-gupta-steps-aside)
 
-### 4. Satellite navigation startup VyomIC bags $11.5M in funding round led by Rainmatter [2 sources]
-- **Topic:** `Startups` | **Score:** `32.27` | **Published:** 2026-12-16 12:57 UTC
-- **Coverage:** [Inc42](https://inc42.com/buzz/vyomic-bags-11-5-mn-to-manufacture-satellites/) • [YourStory](https://yourstory.com/2026/12/vyomic-bags-115m-to-develop-independent-satellite-navigation-network)
+### 4. Kwality Wall’s India to acquire ‘wellness’ ice-cream brand Go Zero for  ₹430 crore [1 source]
+- **Topic:** `Business` | **Score:** `17.55` | **Published:** 2026-12-16 19:15 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/kwality-walls-india-wellness-ice-cream-go-zero-acquisition-11797445589532.html)
 
-### 5. Tinder launches Events in India in partnership with District [2 sources]
-- **Topic:** `Marketing And Branding` | **Score:** `30.48` | **Published:** 2026-12-16 10:11 UTC
-- **Coverage:** [ET Brand Equity - Advertising](https://brandequity.economictimes.indiatimes.com/news/research/advertising/tinder-launches-events-in-india-in-partnership-with-district/136784338) • [YourStory](https://yourstory.com/2026/12/tinder-launches-events-india-partners-with-district-help-singles-meet-offline)
+### 5. Tinder Events Launched in India; Lets Users Discover Local Experiences, Meet Potential Matches [1 source]
+- **Topic:** `Tech` | **Score:** `17.09` | **Published:** 2026-12-16 14:51 UTC
+- **Coverage:** [Gadgets 360](https://www.gadgets360.com/apps/news/tinder-events-feature-rolls-out-in-india-starting-with-mumbai-in-partnership-with-district-12473432)
 
-### 6. GrowthCap Ventures targets 30 startups for its Rs 1,000 Cr second fund [2 sources]
-- **Topic:** `Startups` | **Score:** `30.37` | **Published:** 2026-12-16 09:07 UTC
-- **Coverage:** [Inc42](https://inc42.com/buzz/growthcap-ventures-launches-%e2%82%b91000-cr-fund-ii-to-back-deeptech-ai-fintech-startups/) • [YourStory](https://yourstory.com/2026/12/growthcap-ventures-targets-30-startups-for-its-rs-1000-cr-second-fund)
+### 6. India tops globally in AI talent pool: CBRE [1 source]
+- **Topic:** `Startups` | **Score:** `16.94` | **Published:** 2026-12-16 13:24 UTC
+- **Coverage:** [YourStory](https://yourstory.com/2026/12/india-tops-globally-in-ai-talent-pool-cbre)
 
-### 7. Ex-Peak XV MDs’ Mettle Capital Launches $335 Mn Maiden Fund [2 sources]
-- **Topic:** `Startups` | **Score:** `30.09` | **Published:** 2026-12-16 06:27 UTC
-- **Coverage:** [Inc42](https://inc42.com/buzz/ex-peak-xv-mds-mettle-capital-launches-335-mn-maiden-fund/) • [YourStory](https://yourstory.com/2026/12/former-peak-xv-trio-launch-mettle-capital-with-335m-fund)
+### 7. Netflix India marks 10 years with star-studded campaign film [1 source]
+- **Topic:** `Marketing And Branding` | **Score:** `16.81` | **Published:** 2026-12-16 12:11 UTC
+- **Coverage:** [ET Brand Equity - Advertising](https://brandequity.economictimes.indiatimes.com/news/research/advertising/netflix-india-marks-10-years-with-star-studded-campaign-film/136788455)
 
-### 8. AM Naik, L&T chairman emeritus and its longest-serving boss, dies at 84 [2 sources]
-- **Topic:** `Business` | **Score:** `29.46` | **Published:** 2026-12-16 14:50 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/people/am-naik-anil-manibhai-naik-l-t-chairman-emeritus-and-its-longest-serving-boss-dies-at-84-11797429512917.html) • [Business Standard](https://www.business-standard.com/companies/people/am-naik-chairman-emeritus-of-larsen-toubro-passes-away-at-age-of-84-126121601218_1.html)
+### 8. Vivo V80 FE Price in India, Storage Variants Tipped Ahead of Launch [1 source]
+- **Topic:** `Tech` | **Score:** `16.34` | **Published:** 2026-12-16 07:42 UTC
+- **Coverage:** [Gadgets 360](https://www.gadgets360.com/mobiles/news/vivo-v80-fe-price-in-india-storage-variants-leak-launch-12471140)
 
-### 9. Who are Sonny Baker and Siddharth Joon? Meet IPL's new crorepatis [2 sources]
-- **Topic:** `Business` | **Score:** `29.43` | **Published:** 2026-12-16 14:30 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/sports/cricket/mumbai-indians-squad-ipl-auction-2027-matheesha-pathirana-joins-mi-for-record-28-crore/articleshow/136778677.cms) • [YourStory](https://yourstory.com/2026/12/matheesha-pathirana-ipl-most-expensive-buy-rs-28-cr-mini-auction)
+### 9. Google says it will let schools turn off its AI features following a $1B settlement [1 source]
+- **Topic:** `Business` | **Score:** `16.28` | **Published:** 2026-12-16 21:32 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement-11797456758820.html)
 
-### 10. Cow Group to submit EoI for SpiceJet stake by December 18, appoints JSA Law [2 sources]
-- **Topic:** `Business` | **Score:** `29.39` | **Published:** 2026-12-16 14:08 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/spicejet-revival-laxmi-prasads-cow-group-to-submit-3-billion-turnaround-plan-on-december-18-11797428139160.html) • [YourStory](https://yourstory.com/2026/12/cow-group-formal-interest-in-spicejet-appoints-jsa-law)
+### 10. Starlink Seeks Spectrum To Test India-Made Equipment: Report [1 source]
+- **Topic:** `Startups` | **Score:** `16.19` | **Published:** 2026-12-16 20:36 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/starlink-seeks-spectrum-to-test-india-made-equipment-report/)
