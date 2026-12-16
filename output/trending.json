@@ -1,174 +1,182 @@
 {
-  "generated_at": "2026-12-16 04:03:14 UTC",
+  "generated_at": "2026-12-16 16:22:01 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "Country Delight raises $25 million from existing investor Temasek",
-      "score": 44.87,
+      "title": "Meta Brings AI Agent Muse To India After Blocking Rivals On WhatsApp",
+      "score": 50.5,
       "source_count": 3,
-      "published_at": "2026-12-15 10:24 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/country-delight-raises-25-million-from-investor-temasek-11797317333448.html"
-        },
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/country-delight-bags-25-mn-from-temasek-to-scale-high-protein-dairy-business/"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/funding-country-delight-25million-from-existing-investor-temasek"
-        }
-      ]
-    },
-    {
-      "title": "Take a look at what the India-US trade deal means",
-      "score": 30.91,
-      "source_count": 2,
-      "published_at": "2026-12-16 02:00 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/take-a-pictoral-look-at-what-the-india-us-trade-deal-means-for-the-country/articleshow/136769014.cms"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/india-us-trade-deal-ixigo-to-acquire-controlling-stake-in-yatra"
-        }
-      ]
-    },
-    {
-      "title": "ASTRM Intelligence Labs bags $8.3M to build AI-powered battlefield tech",
-      "score": 30.7,
-      "source_count": 2,
-      "published_at": "2026-12-15 09:34 UTC",
+      "published_at": "2026-12-16 09:34 UTC",
       "topic": "startups",
       "sources": [
         {
           "name": "Inc42",
-          "url": "https://inc42.com/buzz/defence-tech-startup-astrm-raises-8-3-mn-to-build-battlefield-ai-platform/"
+          "url": "https://inc42.com/buzz/meta-brings-ai-agent-muse-to-india-after-blocking-rivals-on-whatsapp/"
         },
         {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/astrm-intelligence-labs-bags-83m-to-build-ai-powered-battlefield-tech"
-        }
-      ]
-    },
-    {
-      "title": "Yatra Shares Zoom 9.7% After ixigo Signs Majority Acquisition Deal",
-      "score": 30.12,
-      "source_count": 2,
-      "published_at": "2026-12-15 18:27 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/yatra-to-delist-from-nasdaq-after-ixigo-acquisition/"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/yatra-to-delist-nasdaq-following-acquisition-by-ixigo"
-        }
-      ]
-    },
-    {
-      "title": "Nykaa parent buys Deepika Padukone’s skincare brand 82°E for  ₹40.4 crore",
-      "score": 30.01,
-      "source_count": 2,
-      "published_at": "2026-12-15 17:20 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/nykaa-acquires-55-stake-in-deepika-padukones-82e-for-rs-40-4-crore/articleshow/136765845.cms"
-        },
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/nykaa-parent-buys-deepika-padukone-s-skincare-brand-82-e-for-40-4-crore-11797352087895.html"
-        }
-      ]
-    },
-    {
-      "title": "InsurTech platform Probus raises Rs 65 Cr from Pentara Capital",
-      "score": 29.47,
-      "source_count": 2,
-      "published_at": "2026-12-15 12:13 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/probus-raises-65-crore-from-pentara-capital-eyes-155-crore-more-funding-126121500863_1.html"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/insurtech-platform-probus-raises-rs-65-cr-from-pentara-capital"
-        }
-      ]
-    },
-    {
-      "title": "Billionaire Warren Buffett leaves millions for longtime employees",
-      "score": 28.27,
-      "source_count": 2,
-      "published_at": "2026-12-15 15:06 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "BBC News - Business",
-          "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/warren-buffetts-will-millions-for-family-employees-bulk-to-charity"
-        }
-      ]
-    },
-    {
-      "title": "Karnataka HC Stays ED Notice To Myntra, Sachin Bansal Over Alleged FDI Violations",
-      "score": 28.22,
-      "source_count": 2,
-      "published_at": "2026-12-15 14:37 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/karnataka-hc-stays-ed-notice-to-myntra-sachin-bansal-over-alleged-fdi-violations/"
+          "name": "Gadgets 360",
+          "url": "https://www.gadgets360.com/ai/news/meta-muse-ai-agent-launched-in-india-with-zomato-bookmyshow-makemytrip-more-12471988"
         },
         {
           "name": "MediaNama",
-          "url": "https://www.medianama.com/2026/12/223-myntra-535-mn-fine-fdi-violations-karnataka-hc-ed-notice/"
+          "url": "https://www.medianama.com/2026/12/223-meta-muse-ai-agent-india-whatsapp-competition-concerns/"
         }
       ]
     },
     {
-      "title": "Maruti Suzuki announces fifth car price hike since May amid rising costs",
-      "score": 28.14,
-      "source_count": 2,
-      "published_at": "2026-12-15 13:51 UTC",
+      "title": "Rapido's Ownly enters seven new cities, onboards one lakh restaurants",
+      "score": 46.48,
+      "source_count": 3,
+      "published_at": "2026-12-16 14:05 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/maruti-suzuki-cars-to-get-costlier-fifth-price-hike-in-8-months-select-models-to-cost-up-to-30-000-more-from-jan-2027-11797341421550.html"
+          "url": "https://www.livemint.com/companies/people/rapido-food-delivery-ownly-no-platform-fees-aravind-sanka-11797334983607.html"
         },
         {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/maruti-suzuki-announces-fifth-car-price-hike-since-may-amid-rising-costs-126121501233_1.html"
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/rapido-expands-its-food-delivery-app-ownly-to-8-new-cities/"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/rapido-ownly-enters-seven-new-cities-onboards-one-lakh-restaurants"
         }
       ]
     },
     {
-      "title": "India, Australia, Canada agree on action plan for closer cooperation on AI",
-      "score": 17.93,
-      "source_count": 1,
-      "published_at": "2026-12-16 03:25 UTC",
+      "title": "VIP launches Savoy Paris to reclaim premium ground after Carlton exit",
+      "score": 32.43,
+      "source_count": 2,
+      "published_at": "2026-12-16 14:32 UTC",
       "topic": "business",
       "sources": [
         {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/vip-launches-savoy-paris-to-reclaim-premium-ground-after-carlton-exit-11797411986691.html"
+        },
+        {
           "name": "Business Standard",
-          "url": "https://www.business-standard.com/external-affairs-defence-security/news/india-australia-canada-agree-on-action-plan-for-closer-cooperation-on-ai-126121501607_1.html"
+          "url": "https://www.business-standard.com/companies/news/vip-industries-unpacks-premium-luggage-bet-with-launch-of-savoy-paris-brand-126121601296_1.html"
+        }
+      ]
+    },
+    {
+      "title": "Satellite navigation startup VyomIC bags $11.5M in funding round led by Rainmatter",
+      "score": 32.27,
+      "source_count": 2,
+      "published_at": "2026-12-16 12:57 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/vyomic-bags-11-5-mn-to-manufacture-satellites/"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/vyomic-bags-115m-to-develop-independent-satellite-navigation-network"
+        }
+      ]
+    },
+    {
+      "title": "Tinder launches Events in India in partnership with District",
+      "score": 30.48,
+      "source_count": 2,
+      "published_at": "2026-12-16 10:11 UTC",
+      "topic": "marketing_and_branding",
+      "sources": [
+        {
+          "name": "ET Brand Equity - Advertising",
+          "url": "https://brandequity.economictimes.indiatimes.com/news/research/advertising/tinder-launches-events-in-india-in-partnership-with-district/136784338"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/tinder-launches-events-india-partners-with-district-help-singles-meet-offline"
+        }
+      ]
+    },
+    {
+      "title": "GrowthCap Ventures targets 30 startups for its Rs 1,000 Cr second fund",
+      "score": 30.37,
+      "source_count": 2,
+      "published_at": "2026-12-16 09:07 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/growthcap-ventures-launches-%e2%82%b91000-cr-fund-ii-to-back-deeptech-ai-fintech-startups/"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/growthcap-ventures-targets-30-startups-for-its-rs-1000-cr-second-fund"
+        }
+      ]
+    },
+    {
+      "title": "Ex-Peak XV MDs’ Mettle Capital Launches $335 Mn Maiden Fund",
+      "score": 30.09,
+      "source_count": 2,
+      "published_at": "2026-12-16 06:27 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/ex-peak-xv-mds-mettle-capital-launches-335-mn-maiden-fund/"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/former-peak-xv-trio-launch-mettle-capital-with-335m-fund"
+        }
+      ]
+    },
+    {
+      "title": "AM Naik, L&T chairman emeritus and its longest-serving boss, dies at 84",
+      "score": 29.46,
+      "source_count": 2,
+      "published_at": "2026-12-16 14:50 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/people/am-naik-anil-manibhai-naik-l-t-chairman-emeritus-and-its-longest-serving-boss-dies-at-84-11797429512917.html"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/companies/people/am-naik-chairman-emeritus-of-larsen-toubro-passes-away-at-age-of-84-126121601218_1.html"
+        }
+      ]
+    },
+    {
+      "title": "Who are Sonny Baker and Siddharth Joon? Meet IPL's new crorepatis",
+      "score": 29.43,
+      "source_count": 2,
+      "published_at": "2026-12-16 14:30 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/sports/cricket/mumbai-indians-squad-ipl-auction-2027-matheesha-pathirana-joins-mi-for-record-28-crore/articleshow/136778677.cms"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/matheesha-pathirana-ipl-most-expensive-buy-rs-28-cr-mini-auction"
+        }
+      ]
+    },
+    {
+      "title": "Cow Group to submit EoI for SpiceJet stake by December 18, appoints JSA Law",
+      "score": 29.39,
+      "source_count": 2,
+      "published_at": "2026-12-16 14:08 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/spicejet-revival-laxmi-prasads-cow-group-to-submit-3-billion-turnaround-plan-on-december-18-11797428139160.html"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/cow-group-formal-interest-in-spicejet-appoints-jsa-law"
         }
       ]
     }

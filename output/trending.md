@@ -1,44 +1,44 @@
 # Daily Trending News Shortlist
-> **Generated on:** December 16, 2026 at 04:03 UTC | **Top Stories:** 10
+> **Generated on:** December 16, 2026 at 16:22 UTC | **Top Stories:** 10
 
 ---
 
-### 1. Country Delight raises $25 million from existing investor Temasek [3 sources]
-- **Topic:** `Business` | **Score:** `44.87` | **Published:** 2026-12-15 10:24 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/country-delight-raises-25-million-from-investor-temasek-11797317333448.html) • [Inc42](https://inc42.com/buzz/country-delight-bags-25-mn-from-temasek-to-scale-high-protein-dairy-business/) • [YourStory](https://yourstory.com/2026/12/funding-country-delight-25million-from-existing-investor-temasek)
+### 1. Meta Brings AI Agent Muse To India After Blocking Rivals On WhatsApp [3 sources]
+- **Topic:** `Startups` | **Score:** `50.5` | **Published:** 2026-12-16 09:34 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/meta-brings-ai-agent-muse-to-india-after-blocking-rivals-on-whatsapp/) • [Gadgets 360](https://www.gadgets360.com/ai/news/meta-muse-ai-agent-launched-in-india-with-zomato-bookmyshow-makemytrip-more-12471988) • [MediaNama](https://www.medianama.com/2026/12/223-meta-muse-ai-agent-india-whatsapp-competition-concerns/)
 
-### 2. Take a look at what the India-US trade deal means [2 sources]
-- **Topic:** `Business` | **Score:** `30.91` | **Published:** 2026-12-16 02:00 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/economy/foreign-trade/take-a-pictoral-look-at-what-the-india-us-trade-deal-means-for-the-country/articleshow/136769014.cms) • [YourStory](https://yourstory.com/2026/12/india-us-trade-deal-ixigo-to-acquire-controlling-stake-in-yatra)
+### 2. Rapido's Ownly enters seven new cities, onboards one lakh restaurants [3 sources]
+- **Topic:** `Business` | **Score:** `46.48` | **Published:** 2026-12-16 14:05 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/people/rapido-food-delivery-ownly-no-platform-fees-aravind-sanka-11797334983607.html) • [Inc42](https://inc42.com/buzz/rapido-expands-its-food-delivery-app-ownly-to-8-new-cities/) • [YourStory](https://yourstory.com/2026/12/rapido-ownly-enters-seven-new-cities-onboards-one-lakh-restaurants)
 
-### 3. ASTRM Intelligence Labs bags $8.3M to build AI-powered battlefield tech [2 sources]
-- **Topic:** `Startups` | **Score:** `30.7` | **Published:** 2026-12-15 09:34 UTC
-- **Coverage:** [Inc42](https://inc42.com/buzz/defence-tech-startup-astrm-raises-8-3-mn-to-build-battlefield-ai-platform/) • [YourStory](https://yourstory.com/2026/12/astrm-intelligence-labs-bags-83m-to-build-ai-powered-battlefield-tech)
+### 3. VIP launches Savoy Paris to reclaim premium ground after Carlton exit [2 sources]
+- **Topic:** `Business` | **Score:** `32.43` | **Published:** 2026-12-16 14:32 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/vip-launches-savoy-paris-to-reclaim-premium-ground-after-carlton-exit-11797411986691.html) • [Business Standard](https://www.business-standard.com/companies/news/vip-industries-unpacks-premium-luggage-bet-with-launch-of-savoy-paris-brand-126121601296_1.html)
 
-### 4. Yatra Shares Zoom 9.7% After ixigo Signs Majority Acquisition Deal [2 sources]
-- **Topic:** `Startups` | **Score:** `30.12` | **Published:** 2026-12-15 18:27 UTC
-- **Coverage:** [Inc42](https://inc42.com/buzz/yatra-to-delist-from-nasdaq-after-ixigo-acquisition/) • [YourStory](https://yourstory.com/2026/12/yatra-to-delist-nasdaq-following-acquisition-by-ixigo)
+### 4. Satellite navigation startup VyomIC bags $11.5M in funding round led by Rainmatter [2 sources]
+- **Topic:** `Startups` | **Score:** `32.27` | **Published:** 2026-12-16 12:57 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/vyomic-bags-11-5-mn-to-manufacture-satellites/) • [YourStory](https://yourstory.com/2026/12/vyomic-bags-115m-to-develop-independent-satellite-navigation-network)
 
-### 5. Nykaa parent buys Deepika Padukone’s skincare brand 82°E for  ₹40.4 crore [2 sources]
-- **Topic:** `Business` | **Score:** `30.01` | **Published:** 2026-12-15 17:20 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/nykaa-acquires-55-stake-in-deepika-padukones-82e-for-rs-40-4-crore/articleshow/136765845.cms) • [Livemint - Companies & Markets](https://www.livemint.com/companies/nykaa-parent-buys-deepika-padukone-s-skincare-brand-82-e-for-40-4-crore-11797352087895.html)
+### 5. Tinder launches Events in India in partnership with District [2 sources]
+- **Topic:** `Marketing And Branding` | **Score:** `30.48` | **Published:** 2026-12-16 10:11 UTC
+- **Coverage:** [ET Brand Equity - Advertising](https://brandequity.economictimes.indiatimes.com/news/research/advertising/tinder-launches-events-in-india-in-partnership-with-district/136784338) • [YourStory](https://yourstory.com/2026/12/tinder-launches-events-india-partners-with-district-help-singles-meet-offline)
 
-### 6. InsurTech platform Probus raises Rs 65 Cr from Pentara Capital [2 sources]
-- **Topic:** `Business` | **Score:** `29.47` | **Published:** 2026-12-15 12:13 UTC
-- **Coverage:** [Business Standard](https://www.business-standard.com/companies/news/probus-raises-65-crore-from-pentara-capital-eyes-155-crore-more-funding-126121500863_1.html) • [YourStory](https://yourstory.com/2026/12/insurtech-platform-probus-raises-rs-65-cr-from-pentara-capital)
+### 6. GrowthCap Ventures targets 30 startups for its Rs 1,000 Cr second fund [2 sources]
+- **Topic:** `Startups` | **Score:** `30.37` | **Published:** 2026-12-16 09:07 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/growthcap-ventures-launches-%e2%82%b91000-cr-fund-ii-to-back-deeptech-ai-fintech-startups/) • [YourStory](https://yourstory.com/2026/12/growthcap-ventures-targets-30-startups-for-its-rs-1000-cr-second-fund)
 
-### 7. Billionaire Warren Buffett leaves millions for longtime employees [2 sources]
-- **Topic:** `Business` | **Score:** `28.27` | **Published:** 2026-12-15 15:06 UTC
-- **Coverage:** [BBC News - Business](https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss) • [YourStory](https://yourstory.com/2026/12/warren-buffetts-will-millions-for-family-employees-bulk-to-charity)
+### 7. Ex-Peak XV MDs’ Mettle Capital Launches $335 Mn Maiden Fund [2 sources]
+- **Topic:** `Startups` | **Score:** `30.09` | **Published:** 2026-12-16 06:27 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/ex-peak-xv-mds-mettle-capital-launches-335-mn-maiden-fund/) • [YourStory](https://yourstory.com/2026/12/former-peak-xv-trio-launch-mettle-capital-with-335m-fund)
 
-### 8. Karnataka HC Stays ED Notice To Myntra, Sachin Bansal Over Alleged FDI Violations [2 sources]
-- **Topic:** `Startups` | **Score:** `28.22` | **Published:** 2026-12-15 14:37 UTC
-- **Coverage:** [Inc42](https://inc42.com/buzz/karnataka-hc-stays-ed-notice-to-myntra-sachin-bansal-over-alleged-fdi-violations/) • [MediaNama](https://www.medianama.com/2026/12/223-myntra-535-mn-fine-fdi-violations-karnataka-hc-ed-notice/)
+### 8. AM Naik, L&T chairman emeritus and its longest-serving boss, dies at 84 [2 sources]
+- **Topic:** `Business` | **Score:** `29.46` | **Published:** 2026-12-16 14:50 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/people/am-naik-anil-manibhai-naik-l-t-chairman-emeritus-and-its-longest-serving-boss-dies-at-84-11797429512917.html) • [Business Standard](https://www.business-standard.com/companies/people/am-naik-chairman-emeritus-of-larsen-toubro-passes-away-at-age-of-84-126121601218_1.html)
 
-### 9. Maruti Suzuki announces fifth car price hike since May amid rising costs [2 sources]
-- **Topic:** `Business` | **Score:** `28.14` | **Published:** 2026-12-15 13:51 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/maruti-suzuki-cars-to-get-costlier-fifth-price-hike-in-8-months-select-models-to-cost-up-to-30-000-more-from-jan-2027-11797341421550.html) • [Business Standard](https://www.business-standard.com/companies/news/maruti-suzuki-announces-fifth-car-price-hike-since-may-amid-rising-costs-126121501233_1.html)
+### 9. Who are Sonny Baker and Siddharth Joon? Meet IPL's new crorepatis [2 sources]
+- **Topic:** `Business` | **Score:** `29.43` | **Published:** 2026-12-16 14:30 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/sports/cricket/mumbai-indians-squad-ipl-auction-2027-matheesha-pathirana-joins-mi-for-record-28-crore/articleshow/136778677.cms) • [YourStory](https://yourstory.com/2026/12/matheesha-pathirana-ipl-most-expensive-buy-rs-28-cr-mini-auction)
 
-### 10. India, Australia, Canada agree on action plan for closer cooperation on AI [1 source]
-- **Topic:** `Business` | **Score:** `17.93` | **Published:** 2026-12-16 03:25 UTC
-- **Coverage:** [Business Standard](https://www.business-standard.com/external-affairs-defence-security/news/india-australia-canada-agree-on-action-plan-for-closer-cooperation-on-ai-126121501607_1.html)
+### 10. Cow Group to submit EoI for SpiceJet stake by December 18, appoints JSA Law [2 sources]
+- **Topic:** `Business` | **Score:** `29.39` | **Published:** 2026-12-16 14:08 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/spicejet-revival-laxmi-prasads-cow-group-to-submit-3-billion-turnaround-plan-on-december-18-11797428139160.html) • [YourStory](https://yourstory.com/2026/12/cow-group-formal-interest-in-spicejet-appoints-jsa-law)
