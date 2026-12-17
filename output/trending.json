@@ -1,138 +1,166 @@
 {
-  "generated_at": "2026-12-17 03:35:37 UTC",
+  "generated_at": "2026-12-17 11:57:54 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "Aktoria Robotics Raises $6 Mn To Scale Robot Data Collection",
-      "score": 27.64,
+      "title": "Vikas Bansal resigns as Amazon Pay CEO to pursue opportunity outside",
+      "score": 47.89,
+      "source_count": 3,
+      "published_at": "2026-12-17 08:52 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/people/amazon-pays-india-ceo-vikas-bansal-resigns-who-is-he-why-did-he-step-down-and-whats-next-11797496958216.html"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/companies/news/vikas-bansal-resigns-as-amazon-pay-ceo-to-pursue-opportunity-outside-126121700318_1.html"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/amazon-pay-india-ceo-vikas-bansal-quits/"
+        }
+      ]
+    },
+    {
+      "title": "Instamart reveals India's craziest orders of 2026",
+      "score": 31.0,
       "source_count": 2,
-      "published_at": "2026-12-16 08:31 UTC",
+      "published_at": "2026-12-17 10:46 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/new-updates/rs-34317-worth-of-dhaniya-222-page-printout-at-424-am-rs-72053-in-tips-instamart-reveals-indias-most-unbelievable-shopping-orders-of-2026/articleshow/136817525.cms"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/how-india-shopped-on-swiggy-instamart-in-2026"
+        }
+      ]
+    },
+    {
+      "title": "Artha India Ventures Closes Deeptech Focused Fund At ₹619 Cr",
+      "score": 30.96,
+      "source_count": 2,
+      "published_at": "2026-12-17 10:25 UTC",
       "topic": "startups",
       "sources": [
         {
           "name": "Inc42",
-          "url": "https://inc42.com/buzz/aktoria-robotics-raises-6-mn-to-scale-robot-data-collection/"
+          "url": "https://inc42.com/buzz/artha-india-ventures-closes-deeptech-focused-fund-at-%e2%82%b9619-cr/"
         },
         {
           "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/aktoria-robotics-raises-6-million-in-seed-led-by-accel"
+          "url": "https://yourstory.com/2026/12/artha-venture-fund-closes-fund-ii-at-rs-619-crore"
         }
       ]
     },
     {
-      "title": "Can Carlsberg India IPO deliver long-term growth for high-risk investors?",
-      "score": 17.66,
-      "source_count": 1,
-      "published_at": "2026-12-17 00:21 UTC",
+      "title": "India and EU seal historic FTA after nearly two decades",
+      "score": 30.69,
+      "source_count": 2,
+      "published_at": "2026-12-17 07:50 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/can-carlsberg-india-ipo-deliver-long-term-growth-for-high-risk-investors/articleshow/136805459.cms"
-        }
-      ]
-    },
-    {
-      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-      "score": 16.49,
-      "source_count": 1,
-      "published_at": "2026-12-17 03:28 UTC",
-      "topic": "business",
-      "sources": [
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-eu-fta-what-gets-cheaper-which-indian-sectors-gain-and-what-remains-protected/articleshow/136799420.cms"
+        },
         {
-          "name": "BBC News - Business",
-          "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss"
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/india-and-eu-seal-historic-fta-after-nearly-two-decades"
         }
       ]
     },
     {
-      "title": "Chinese cos hunt AI chips access in game with US",
-      "score": 16.37,
-      "source_count": 1,
-      "published_at": "2026-12-17 02:23 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/international/world-news/chinese-companies-hunt-for-access-to-ai-chips-in-cat-and-mouse-game-with-us/articleshow/136807066.cms"
-        }
-      ]
-    },
-    {
-      "title": "Sustainable growth for consumer startups will come from building customer loyalty before scaling up",
-      "score": 16.36,
-      "source_count": 1,
-      "published_at": "2026-12-17 02:15 UTC",
+      "title": "MapmyIndia launches Mappls World, a 3D AI mapping and navigation platform",
+      "score": 30.52,
+      "source_count": 2,
+      "published_at": "2026-12-17 06:11 UTC",
       "topic": "startups",
       "sources": [
         {
           "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/sustainable-growth-for-consumer-startups-will-come-from-building-customer-loyalty-before-scaling-up"
+          "url": "https://yourstory.com/2026/12/mapmyindia-launches-mappls-world-3d-ai-mapping"
+        },
+        {
+          "name": "Gadgets 360",
+          "url": "https://www.gadgets360.com/apps/news/mapmyindia-mappls-world-ai-powered-3d-maps-real-time-weather-simulation-12476445"
         }
       ]
     },
     {
-      "title": "Top tech and startup stories to start your day with",
-      "score": 16.31,
-      "source_count": 1,
-      "published_at": "2026-12-17 01:47 UTC",
+      "title": "Bima Sugam kicks off operations with rollout of motor insurance",
+      "score": 29.39,
+      "source_count": 2,
+      "published_at": "2026-12-17 09:41 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/bima-sugam-goes-live-commences-motor-insurance-transactions-in-beta/"
+        },
+        {
+          "name": "MediaNama",
+          "url": "https://www.medianama.com/2026/12/223-bima-sugam-operations-motor-insurance/"
+        }
+      ]
+    },
+    {
+      "title": "Reliance taps into Venezuela, with OVL and Repsol as partners",
+      "score": 28.87,
+      "source_count": 2,
+      "published_at": "2026-12-17 04:46 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/digital-lenders-profits-surge-pollution-related-insurance-claims-rise/articleshow/136806512.cms"
+          "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/reliance-industries-ongc-repsol-ink-pact-for-venezuelan-crude-oil/articleshow/136807477.cms"
+        },
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/reliance-industries-ongc-videsh-repsol-venezuela-oil-gas-deal-11797478549561.html"
         }
       ]
     },
     {
-      "title": "India-EU FTA to benefit nearly 2 bn people: Meloni",
-      "score": 16.29,
+      "title": "Ai+ Smartphone Crosses 5 Million Sales in India; Records 306 Percent YoY Shipment Growth in Q3",
+      "score": 19.27,
       "source_count": 1,
-      "published_at": "2026-12-17 01:36 UTC",
-      "topic": "business",
+      "published_at": "2026-12-17 09:45 UTC",
+      "topic": "tech",
       "sources": [
         {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-eu-fta-to-benefit-nearly-2-billion-people-represents-25-of-global-gdp-italian-pm/articleshow/136806472.cms"
+          "name": "Gadgets 360",
+          "url": "https://www.gadgets360.com/mobiles/news/ai-plus-smartphone-shipments-5-million-sales-in-india-q3-growth-12477094"
         }
       ]
     },
     {
-      "title": "India, Belgium ink pacts on counter-terrorism",
-      "score": 16.27,
+      "title": "India's deep-tech funding hits record $3.1 billion in 2026 as deals shrink",
+      "score": 17.87,
       "source_count": 1,
-      "published_at": "2026-12-17 01:23 UTC",
+      "published_at": "2026-12-17 10:45 UTC",
       "topic": "business",
       "sources": [
         {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/india/india-belgium-elevate-relations-to-strategic-partnership-ink-pacts-on-counter-terrorism-mobility/articleshow/136806309.cms"
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/companies/start-ups/india-s-deep-tech-funding-hits-record-3-1-billion-in-2026-as-deals-shrink-126121700741_1.html"
         }
       ]
     },
     {
-      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-      "score": 16.26,
+      "title": "Apple Self Service Repair Programme Launched in India; Lets Users Buy Genuine Parts to Repair iPhone, iPad and Mac",
+      "score": 17.8,
       "source_count": 1,
-      "published_at": "2026-12-17 01:19 UTC",
-      "topic": "business",
+      "published_at": "2026-12-17 10:00 UTC",
+      "topic": "tech",
       "sources": [
         {
-          "name": "BBC News - Business",
-          "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "SpaceX developing AI chips with Broadcom",
-      "score": 16.24,
-      "source_count": 1,
-      "published_at": "2026-12-17 01:03 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/international/business/spacex-developing-in-house-ai-chip-with-broadcom-sources-say/articleshow/136806021.cms"
+          "name": "Gadgets 360",
+          "url": "https://www.gadgets360.com/mobiles/news/apple-self-service-repair-india-expansion-genuine-iphone-ipad-mac-parts-12477521"
         }
       ]
     }
