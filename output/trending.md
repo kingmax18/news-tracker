@@ -1,44 +1,44 @@
 # Daily Trending News Shortlist
-> **Generated on:** December 16, 2026 at 23:37 UTC | **Top Stories:** 10
+> **Generated on:** December 17, 2026 at 03:35 UTC | **Top Stories:** 10
 
 ---
 
-### 1. Google’s hard stance on AI search in schools just cost it $1 billion [3 sources]
-- **Topic:** `Business` | **Score:** `47.97` | **Published:** 2026-12-16 21:15 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/google-to-pay-1-billion-to-settle-ftc-children-s-privacy-claims-give-schools-ai-free-search-11797440933541.html) • [BBC News - Business](https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss) • [Ars Technica](https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/)
+### 1. Aktoria Robotics Raises $6 Mn To Scale Robot Data Collection [2 sources]
+- **Topic:** `Startups` | **Score:** `27.64` | **Published:** 2026-12-16 08:31 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/aktoria-robotics-raises-6-mn-to-scale-robot-data-collection/) • [YourStory](https://yourstory.com/2026/12/aktoria-robotics-raises-6-million-in-seed-led-by-accel)
 
-### 2. Nykaa To Acquire Majority Stake In Deepika Padukone’s 82°E For ₹40 Cr [2 sources]
-- **Topic:** `Startups` | **Score:** `29.46` | **Published:** 2026-12-16 07:37 UTC
-- **Coverage:** [Inc42](https://inc42.com/buzz/nykaa-to-acquire-majority-stake-in-deepika-padukones-82e-for-%e2%82%b940-cr/) • [YourStory](https://yourstory.com/2026/12/nykaa-acquires-55-stake-in-deepika-padukones-startup-for-rs-404-crore)
+### 2. Can Carlsberg India IPO deliver long-term growth for high-risk investors? [1 source]
+- **Topic:** `Business` | **Score:** `17.66` | **Published:** 2026-12-17 00:21 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/markets/ipos/fpos/can-carlsberg-india-ipo-deliver-long-term-growth-for-high-risk-investors/articleshow/136805459.cms)
 
-### 3. CoinDCX Elevates COO Mridul Gupta To CEO, Sumit Gupta Retains Board Role [2 sources]
-- **Topic:** `Startups` | **Score:** `28.36` | **Published:** 2026-12-16 11:27 UTC
-- **Coverage:** [Inc42](https://inc42.com/buzz/coindcx-elevates-coo-mridul-gupta-as-ceo-cofounder-sumit-gupta-steps-down/) • [YourStory](https://yourstory.com/2026/12/coindcx-elevates-mridul-gupta-as-ceo-co-founder-sumit-gupta-steps-aside)
+### 3. Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks [1 source]
+- **Topic:** `Business` | **Score:** `16.49` | **Published:** 2026-12-17 03:28 UTC
+- **Coverage:** [BBC News - Business](https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss)
 
-### 4. Kwality Wall’s India to acquire ‘wellness’ ice-cream brand Go Zero for  ₹430 crore [1 source]
-- **Topic:** `Business` | **Score:** `17.55` | **Published:** 2026-12-16 19:15 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/kwality-walls-india-wellness-ice-cream-go-zero-acquisition-11797445589532.html)
+### 4. Chinese cos hunt AI chips access in game with US [1 source]
+- **Topic:** `Business` | **Score:** `16.37` | **Published:** 2026-12-17 02:23 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/international/world-news/chinese-companies-hunt-for-access-to-ai-chips-in-cat-and-mouse-game-with-us/articleshow/136807066.cms)
 
-### 5. Tinder Events Launched in India; Lets Users Discover Local Experiences, Meet Potential Matches [1 source]
-- **Topic:** `Tech` | **Score:** `17.09` | **Published:** 2026-12-16 14:51 UTC
-- **Coverage:** [Gadgets 360](https://www.gadgets360.com/apps/news/tinder-events-feature-rolls-out-in-india-starting-with-mumbai-in-partnership-with-district-12473432)
+### 5. Sustainable growth for consumer startups will come from building customer loyalty before scaling up [1 source]
+- **Topic:** `Startups` | **Score:** `16.36` | **Published:** 2026-12-17 02:15 UTC
+- **Coverage:** [YourStory](https://yourstory.com/2026/12/sustainable-growth-for-consumer-startups-will-come-from-building-customer-loyalty-before-scaling-up)
 
-### 6. India tops globally in AI talent pool: CBRE [1 source]
-- **Topic:** `Startups` | **Score:** `16.94` | **Published:** 2026-12-16 13:24 UTC
-- **Coverage:** [YourStory](https://yourstory.com/2026/12/india-tops-globally-in-ai-talent-pool-cbre)
+### 6. Top tech and startup stories to start your day with [1 source]
+- **Topic:** `Business` | **Score:** `16.31` | **Published:** 2026-12-17 01:47 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/tech/newsletters/morning-dispatch/digital-lenders-profits-surge-pollution-related-insurance-claims-rise/articleshow/136806512.cms)
 
-### 7. Netflix India marks 10 years with star-studded campaign film [1 source]
-- **Topic:** `Marketing And Branding` | **Score:** `16.81` | **Published:** 2026-12-16 12:11 UTC
-- **Coverage:** [ET Brand Equity - Advertising](https://brandequity.economictimes.indiatimes.com/news/research/advertising/netflix-india-marks-10-years-with-star-studded-campaign-film/136788455)
+### 7. India-EU FTA to benefit nearly 2 bn people: Meloni [1 source]
+- **Topic:** `Business` | **Score:** `16.29` | **Published:** 2026-12-17 01:36 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/economy/foreign-trade/india-eu-fta-to-benefit-nearly-2-billion-people-represents-25-of-global-gdp-italian-pm/articleshow/136806472.cms)
 
-### 8. Vivo V80 FE Price in India, Storage Variants Tipped Ahead of Launch [1 source]
-- **Topic:** `Tech` | **Score:** `16.34` | **Published:** 2026-12-16 07:42 UTC
-- **Coverage:** [Gadgets 360](https://www.gadgets360.com/mobiles/news/vivo-v80-fe-price-in-india-storage-variants-leak-launch-12471140)
+### 8. India, Belgium ink pacts on counter-terrorism [1 source]
+- **Topic:** `Business` | **Score:** `16.27` | **Published:** 2026-12-17 01:23 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/india/india-belgium-elevate-relations-to-strategic-partnership-ink-pacts-on-counter-terrorism-mobility/articleshow/136806309.cms)
 
-### 9. Google says it will let schools turn off its AI features following a $1B settlement [1 source]
-- **Topic:** `Business` | **Score:** `16.28` | **Published:** 2026-12-16 21:32 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement-11797456758820.html)
+### 9. US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI [1 source]
+- **Topic:** `Business` | **Score:** `16.26` | **Published:** 2026-12-17 01:19 UTC
+- **Coverage:** [BBC News - Business](https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss)
 
-### 10. Starlink Seeks Spectrum To Test India-Made Equipment: Report [1 source]
-- **Topic:** `Startups` | **Score:** `16.19` | **Published:** 2026-12-16 20:36 UTC
-- **Coverage:** [Inc42](https://inc42.com/buzz/starlink-seeks-spectrum-to-test-india-made-equipment-report/)
+### 10. SpaceX developing AI chips with Broadcom [1 source]
+- **Topic:** `Business` | **Score:** `16.24` | **Published:** 2026-12-17 01:03 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/international/business/spacex-developing-in-house-ai-chip-with-broadcom-sources-say/articleshow/136806021.cms)
