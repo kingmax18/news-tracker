@@ -1,146 +1,142 @@
 {
-  "generated_at": "2026-12-17 17:30:07 UTC",
+  "generated_at": "2026-12-17 21:32:59 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "Yatra to delist from Nasdaq after ixigo acquisition",
-      "score": 30.96,
+      "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
+      "score": 29.45,
       "source_count": 2,
-      "published_at": "2026-12-17 15:57 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/can-yatra-take-ixigo-the-extra-mile/"
-        },
-        {
-          "name": "MediaNama",
-          "url": "https://www.medianama.com/2026/12/223-yatra-online-delisting-nasdaq-ixigo/"
-        }
-      ]
-    },
-    {
-      "title": "Dream11 To Begin New Innings With AI Platform For Sports Fans",
-      "score": 30.87,
-      "source_count": 2,
-      "published_at": "2026-12-17 15:01 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/dream11-to-begin-new-innings-with-ai-platform-for-sports-fans/"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/dream11-to-relaunch-as-ai-powered-sports-platform-in-january"
-        }
-      ]
-    },
-    {
-      "title": "SC stays HC order in Vijay Mallya case; SBI says ₹8,752 crore still due",
-      "score": 29.47,
-      "source_count": 2,
-      "published_at": "2026-12-17 16:02 UTC",
+      "published_at": "2026-12-17 19:51 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/vijay-mallya-case-supreme-court-stays-diageo-win-in-2-700-crore-ubl-share-dispute-11797497169589.html"
+          "url": "https://www.livemint.com/companies/news/apple-micron-join-hands-in-8-5-billion-deal-to-make-advanced-memory-chips-in-us-amid-trumps-manufacturing-push-11797443692070.html"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/"
+        }
+      ]
+    },
+    {
+      "title": "Bengal mine blast: Toll hits 36; survival hopes for 21 'not very high",
+      "score": 29.27,
+      "source_count": 2,
+      "published_at": "2026-12-17 18:09 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/india/west-bengal-coal-mine-blast-death-toll-rises-to-36-after-three-more-bodies-spotted/articleshow/136825110.cms"
         },
         {
           "name": "Business Standard",
-          "url": "https://www.business-standard.com/india-news/sc-stays-hc-order-in-vijay-mallya-case-sbi-says-8-752-crore-still-due-126121701171_1.html"
+          "url": "https://www.business-standard.com/india-news/chinakuri-mine-death-toll-rises-to-33-experts-flag-low-survival-chances-126121701299_1.html"
         }
       ]
     },
     {
-      "title": "ChatGPT vies for a larger role in consumers’ lives with brand campaign",
-      "score": 17.82,
+      "title": "ET Leadership Dialogues: India Inc's AI test",
+      "score": 17.69,
       "source_count": 1,
-      "published_at": "2026-12-17 15:45 UTC",
-      "topic": "marketing_and_branding",
+      "published_at": "2026-12-17 18:33 UTC",
+      "topic": "business",
       "sources": [
         {
-          "name": "Marketing Dive",
-          "url": "https://www.marketingdive.com/news/chatgpt-vies-for-a-larger-role-in-consumers-lives-with-brand-campaign/886102/"
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/et-leadership-dialogues-india-incs-ai-test-look-beyond-staff-productivity/articleshow/136830997.cms"
         }
       ]
     },
     {
-      "title": "OnePlus 16 Tipped to Skip India Launch; OnePlus 17 Unlikely to Arrive in the Country Either",
-      "score": 16.94,
+      "title": "Aditya Birla Group, Times of India consortium completes RCB acquisition",
+      "score": 17.63,
       "source_count": 1,
-      "published_at": "2026-12-17 07:17 UTC",
+      "published_at": "2026-12-17 18:02 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/aditya-birla-group-times-of-india-consortium-completes-rcb-acquisition-11797527928769.html"
+        }
+      ]
+    },
+    {
+      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+      "score": 16.27,
+      "source_count": 1,
+      "published_at": "2026-12-17 19:18 UTC",
+      "topic": "tech",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/"
+        }
+      ]
+    },
+    {
+      "title": "US approves natural gas pipeline for Oracle-OpenAI's $165 billion AI data centre project",
+      "score": 16.2,
+      "source_count": 1,
+      "published_at": "2026-12-17 18:37 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/us-approves-natural-gas-pipeline-for-oracle-openais-165-billion-ai-data-centre-project-11797531075691.html"
+        }
+      ]
+    },
+    {
+      "title": "Fed’s Beth Hammack signals more rate hikes in 2027; Goolsbee flags AI spending",
+      "score": 16.14,
+      "source_count": 1,
+      "published_at": "2026-12-17 18:06 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/feds-beth-hammack-signals-more-rate-hikes-in-2027-as-inflation-risks-persist-goolsbee-flags-ai-spending/articleshow/136830391.cms"
+        }
+      ]
+    },
+    {
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "score": 15.82,
+      "source_count": 1,
+      "published_at": "2026-12-17 15:00 UTC",
+      "topic": "tech",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption"
+        }
+      ]
+    },
+    {
+      "title": "Samsung Galaxy Z TriFold 2 Tipped to Feature Larger Display, Thinner and Lighter Design; H2 2027 Launch Expected",
+      "score": 15.74,
+      "source_count": 1,
+      "published_at": "2026-12-17 14:12 UTC",
       "topic": "tech",
       "sources": [
         {
           "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/mobiles/news/oneplus-16-17-launch-in-india-unlikely-leak-12476744"
+          "url": "https://www.gadgets360.com/mobiles/news/samsung-galaxy-z-trifold-2-display-size-expected-design-report-12478473"
         }
       ]
     },
     {
-      "title": "India’s gaming story gets an AI twist. Can it win?",
-      "score": 16.83,
+      "title": "India's Finance Panel Rejects Crypto Legalisation, Seeks Reassessment of 30 Percent Tax Policy",
+      "score": 15.73,
       "source_count": 1,
-      "published_at": "2026-12-17 06:17 UTC",
-      "topic": "business",
+      "published_at": "2026-12-17 14:11 UTC",
+      "topic": "tech",
       "sources": [
         {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/media/entertainment/indias-gaming-story-needs-a-new-player-as-techs-new-wonder-kid-changes-the-rules-of-the-game/articleshow/136810684.cms"
-        }
-      ]
-    },
-    {
-      "title": "Inside Groww’s AI Plan: CTO Neeraj Singh On Building Within SEBI’s Lines",
-      "score": 16.41,
-      "source_count": 1,
-      "published_at": "2026-12-17 16:39 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/features/inside-growws-ai-plan-cto-neeraj-singh-on-building-within-sebis-lines/"
-        }
-      ]
-    },
-    {
-      "title": "Noida startup spends  ₹1.5 lakh on Delhi Comic Con stall, clocks  ₹2.5 lakh sales — founder’s blunt tip for Indian brands",
-      "score": 16.4,
-      "source_count": 1,
-      "published_at": "2026-12-17 16:31 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/noida-startup-spends-1-5-lakh-on-delhi-comic-con-stall-clocks-2-5-lakh-sales-founder-s-blunt-tip-for-indian-brands-11797523241434.html"
-        }
-      ]
-    },
-    {
-      "title": "Sociable: TikTok adds AI-powered promotions agent",
-      "score": 16.39,
-      "source_count": 1,
-      "published_at": "2026-12-17 16:28 UTC",
-      "topic": "marketing_and_branding",
-      "sources": [
-        {
-          "name": "Marketing Dive",
-          "url": "https://www.marketingdive.com/news/sociable-tiktok-adds-ai-powered-promotions-agent/886179/"
-        }
-      ]
-    },
-    {
-      "title": "Bill Gates' warning amid AI doomsday fears",
-      "score": 16.38,
-      "source_count": 1,
-      "published_at": "2026-12-17 16:21 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/international/world-news/ai-doomsday-fears-bill-gates-warns-therell-be-something-happening-every-week-as-ai-cyberattacks-rise-and-canada-tells-citizens-to-prepare-for-digital-collapse/articleshow/136827798.cms"
+          "name": "Gadgets 360",
+          "url": "https://www.gadgets360.com/cryptocurrency/news/india-finance-panel-rejects-crypto-legalisation-reassessment-tax-policy-crypto-regulations-in-india-government-rbi-central-bank-12478592"
         }
       ]
     }

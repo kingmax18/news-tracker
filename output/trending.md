@@ -1,44 +1,44 @@
 # Daily Trending News Shortlist
-> **Generated on:** December 17, 2026 at 17:30 UTC | **Top Stories:** 10
+> **Generated on:** December 17, 2026 at 21:32 UTC | **Top Stories:** 10
 
 ---
 
-### 1. Yatra to delist from Nasdaq after ixigo acquisition [2 sources]
-- **Topic:** `Startups` | **Score:** `30.96` | **Published:** 2026-12-17 15:57 UTC
-- **Coverage:** [Inc42](https://inc42.com/buzz/can-yatra-take-ixigo-the-extra-mile/) • [MediaNama](https://www.medianama.com/2026/12/223-yatra-online-delisting-nasdaq-ixigo/)
+### 1. Apple and Micron announce $8.5 billion deal for American-made memory [2 sources]
+- **Topic:** `Business` | **Score:** `29.45` | **Published:** 2026-12-17 19:51 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/apple-micron-join-hands-in-8-5-billion-deal-to-make-advanced-memory-chips-in-us-amid-trumps-manufacturing-push-11797443692070.html) • [Ars Technica](https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/)
 
-### 2. Dream11 To Begin New Innings With AI Platform For Sports Fans [2 sources]
-- **Topic:** `Startups` | **Score:** `30.87` | **Published:** 2026-12-17 15:01 UTC
-- **Coverage:** [Inc42](https://inc42.com/buzz/dream11-to-begin-new-innings-with-ai-platform-for-sports-fans/) • [YourStory](https://yourstory.com/2026/12/dream11-to-relaunch-as-ai-powered-sports-platform-in-january)
+### 2. Bengal mine blast: Toll hits 36; survival hopes for 21 'not very high [2 sources]
+- **Topic:** `Business` | **Score:** `29.27` | **Published:** 2026-12-17 18:09 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/india/west-bengal-coal-mine-blast-death-toll-rises-to-36-after-three-more-bodies-spotted/articleshow/136825110.cms) • [Business Standard](https://www.business-standard.com/india-news/chinakuri-mine-death-toll-rises-to-33-experts-flag-low-survival-chances-126121701299_1.html)
 
-### 3. SC stays HC order in Vijay Mallya case; SBI says ₹8,752 crore still due [2 sources]
-- **Topic:** `Business` | **Score:** `29.47` | **Published:** 2026-12-17 16:02 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/vijay-mallya-case-supreme-court-stays-diageo-win-in-2-700-crore-ubl-share-dispute-11797497169589.html) • [Business Standard](https://www.business-standard.com/india-news/sc-stays-hc-order-in-vijay-mallya-case-sbi-says-8-752-crore-still-due-126121701171_1.html)
+### 3. ET Leadership Dialogues: India Inc's AI test [1 source]
+- **Topic:** `Business` | **Score:** `17.69` | **Published:** 2026-12-17 18:33 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/company/corporate-trends/et-leadership-dialogues-india-incs-ai-test-look-beyond-staff-productivity/articleshow/136830997.cms)
 
-### 4. ChatGPT vies for a larger role in consumers’ lives with brand campaign [1 source]
-- **Topic:** `Marketing And Branding` | **Score:** `17.82` | **Published:** 2026-12-17 15:45 UTC
-- **Coverage:** [Marketing Dive](https://www.marketingdive.com/news/chatgpt-vies-for-a-larger-role-in-consumers-lives-with-brand-campaign/886102/)
+### 4. Aditya Birla Group, Times of India consortium completes RCB acquisition [1 source]
+- **Topic:** `Business` | **Score:** `17.63` | **Published:** 2026-12-17 18:02 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/aditya-birla-group-times-of-india-consortium-completes-rcb-acquisition-11797527928769.html)
 
-### 5. OnePlus 16 Tipped to Skip India Launch; OnePlus 17 Unlikely to Arrive in the Country Either [1 source]
-- **Topic:** `Tech` | **Score:** `16.94` | **Published:** 2026-12-17 07:17 UTC
-- **Coverage:** [Gadgets 360](https://www.gadgets360.com/mobiles/news/oneplus-16-17-launch-in-india-unlikely-leak-12476744)
+### 5. LG announces "AI sidekick" software for its 2027 monitors [1 source]
+- **Topic:** `Tech` | **Score:** `16.27` | **Published:** 2026-12-17 19:18 UTC
+- **Coverage:** [Ars Technica](https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/)
 
-### 6. India’s gaming story gets an AI twist. Can it win? [1 source]
-- **Topic:** `Business` | **Score:** `16.83` | **Published:** 2026-12-17 06:17 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/media/entertainment/indias-gaming-story-needs-a-new-player-as-techs-new-wonder-kid-changes-the-rules-of-the-game/articleshow/136810684.cms)
+### 6. US approves natural gas pipeline for Oracle-OpenAI's $165 billion AI data centre project [1 source]
+- **Topic:** `Business` | **Score:** `16.2` | **Published:** 2026-12-17 18:37 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/us-approves-natural-gas-pipeline-for-oracle-openais-165-billion-ai-data-centre-project-11797531075691.html)
 
-### 7. Inside Groww’s AI Plan: CTO Neeraj Singh On Building Within SEBI’s Lines [1 source]
-- **Topic:** `Startups` | **Score:** `16.41` | **Published:** 2026-12-17 16:39 UTC
-- **Coverage:** [Inc42](https://inc42.com/features/inside-growws-ai-plan-cto-neeraj-singh-on-building-within-sebis-lines/)
+### 7. Fed’s Beth Hammack signals more rate hikes in 2027; Goolsbee flags AI spending [1 source]
+- **Topic:** `Business` | **Score:** `16.14` | **Published:** 2026-12-17 18:06 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/feds-beth-hammack-signals-more-rate-hikes-in-2027-as-inflation-risks-persist-goolsbee-flags-ai-spending/articleshow/136830391.cms)
 
-### 8. Noida startup spends  ₹1.5 lakh on Delhi Comic Con stall, clocks  ₹2.5 lakh sales — founder’s blunt tip for Indian brands [1 source]
-- **Topic:** `Business` | **Score:** `16.4` | **Published:** 2026-12-17 16:31 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/noida-startup-spends-1-5-lakh-on-delhi-comic-con-stall-clocks-2-5-lakh-sales-founder-s-blunt-tip-for-indian-brands-11797523241434.html)
+### 8. Signal’s Meredith Whittaker warns AI could end private messaging within two years [1 source]
+- **Topic:** `Tech` | **Score:** `15.82` | **Published:** 2026-12-17 15:00 UTC
+- **Coverage:** [The Verge](https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption)
 
-### 9. Sociable: TikTok adds AI-powered promotions agent [1 source]
-- **Topic:** `Marketing And Branding` | **Score:** `16.39` | **Published:** 2026-12-17 16:28 UTC
-- **Coverage:** [Marketing Dive](https://www.marketingdive.com/news/sociable-tiktok-adds-ai-powered-promotions-agent/886179/)
+### 9. Samsung Galaxy Z TriFold 2 Tipped to Feature Larger Display, Thinner and Lighter Design; H2 2027 Launch Expected [1 source]
+- **Topic:** `Tech` | **Score:** `15.74` | **Published:** 2026-12-17 14:12 UTC
+- **Coverage:** [Gadgets 360](https://www.gadgets360.com/mobiles/news/samsung-galaxy-z-trifold-2-display-size-expected-design-report-12478473)
 
-### 10. Bill Gates' warning amid AI doomsday fears [1 source]
-- **Topic:** `Business` | **Score:** `16.38` | **Published:** 2026-12-17 16:21 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/international/world-news/ai-doomsday-fears-bill-gates-warns-therell-be-something-happening-every-week-as-ai-cyberattacks-rise-and-canada-tells-citizens-to-prepare-for-digital-collapse/articleshow/136827798.cms)
+### 10. India's Finance Panel Rejects Crypto Legalisation, Seeks Reassessment of 30 Percent Tax Policy [1 source]
+- **Topic:** `Tech` | **Score:** `15.73` | **Published:** 2026-12-17 14:11 UTC
+- **Coverage:** [Gadgets 360](https://www.gadgets360.com/cryptocurrency/news/india-finance-panel-rejects-crypto-legalisation-reassessment-tax-policy-crypto-regulations-in-india-government-rbi-central-bank-12478592)
