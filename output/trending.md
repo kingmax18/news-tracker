@@ -1,44 +1,44 @@
 # Daily Trending News Shortlist
-> **Generated on:** December 18, 2026 at 02:50 UTC | **Top Stories:** 10
+> **Generated on:** December 18, 2026 at 08:55 UTC | **Top Stories:** 10
 
 ---
 
-### 1. Meta’s massive AI data center is putting Congress’ new permitting law to the test [1 source]
-- **Topic:** `Tech` | **Score:** `16.42` | **Published:** 2026-12-18 02:01 UTC
-- **Coverage:** [The Verge](https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law)
+### 1. Sugar.fit Raises $17 Mn From Bertelsmann To Expand Diabetes, Obesity Care [2 sources]
+- **Topic:** `Startups` | **Score:** `32.21` | **Published:** 2026-12-18 04:59 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/sugar-fit-raises-17-mn-from-bertelsmann-to-expand-diabetes-obesity-care/) • [YourStory](https://yourstory.com/2026/12/funding-sugarfit-17m-bertelsmann-india-investments)
 
-### 2. India’s deep tech ambitions collide with its VCs’ risk appetite [1 source]
-- **Topic:** `Startups` | **Score:** `16.31` | **Published:** 2026-12-18 01:02 UTC
-- **Coverage:** [TechCrunch - Startups](https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/)
+### 2. Grand Theft Auto 6 Was the Biggest Game Launch in US History [2 sources]
+- **Topic:** `Business` | **Score:** `31.11` | **Published:** 2026-12-18 08:45 UTC
+- **Coverage:** [BBC News - Business](https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss) • [Gadgets 360](https://www.gadgets360.com/games/news/gta-6-biggest-game-launch-us-history-circana-12481715)
 
-### 3. FPIs may get relief from disclosure rules as Sebi shifts onus to India Inc [1 source]
-- **Topic:** `Business` | **Score:** `16.3` | **Published:** 2026-12-18 00:53 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/markets/stocks/news/sebi-may-shift-onus-of-disclosure-from-fpis-to-india-inc/articleshow/136836403.cms)
+### 3. CRED Slashes FY26 Operating Loss 46% To ₹159 Cr, Revenue Up 4% [2 sources]
+- **Topic:** `Business` | **Score:** `31.03` | **Published:** 2026-12-18 08:00 UTC
+- **Coverage:** [Business Standard](https://www.business-standard.com/companies/quarterly-results/cred-narrows-operating-loss-to-159-cr-in-fy26-revenue-up-4-to-2-846-cr-126121800385_1.html) • [Inc42](https://inc42.com/buzz/cred-slashes-fy26-operating-loss-46-to-%e2%82%b9159-cr-revenue-up-4/)
 
-### 4. HDFC AMC joins institutional rush to tap India's private credit market [1 source]
-- **Topic:** `Business` | **Score:** `16.29` | **Published:** 2026-12-18 00:50 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/hdfc-mutual-fund-amc-india-private-credit-11797508241813.html)
+### 4. Supply Chain Startup Prozo Raises ₹330 Cr In L Catterton-Led Round [2 sources]
+- **Topic:** `Business` | **Score:** `30.97` | **Published:** 2026-12-18 07:28 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/prozo-raises-rs-330-crore-l-catterton-oister-global-11797572643229.html) • [Inc42](https://inc42.com/buzz/supply-chain-startup-prozo-raises-%e2%82%b9330-cr-in-l-catterton-led-round/)
 
-### 5. India slashes windfall tax on diesel, jet fuel exports [1 source]
-- **Topic:** `Business` | **Score:** `15.23` | **Published:** 2026-12-17 14:37 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/energy/oil-gas/india-slashes-windfall-tax-on-diesel-exports-scraps-levy-on-atf/articleshow/136825452.cms)
+### 5. Not For Sale’: Cashfree Rejects Reports Of Paytm Acquisition Talks [2 sources]
+- **Topic:** `Business` | **Score:** `30.76` | **Published:** 2026-12-18 05:23 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/cashfree-holds-talks-with-paytm-investors-for-stake-sale-at-250-million-valuation-11797511343665.html) • [Inc42](https://inc42.com/buzz/not-for-sale-cashfree-rejects-reports-of-paytm-acquisition-talks/)
 
-### 6. Founder mode on: Sergey Brin steps up on AI as Hassabis steps aside, top talent exits in Google’s $205bn spending year [1 source]
-- **Topic:** `Business` | **Score:** `15.15` | **Published:** 2026-12-17 13:55 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/founder-mode-on-sergey-brin-steps-up-on-ai-as-hassabis-steps-aside-top-talent-exits-in-google-s-205bn-spending-year-11797509231345.html)
+### 6. Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed [2 sources]
+- **Topic:** `Business` | **Score:** `29.51` | **Published:** 2026-12-18 07:48 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/people/who-is-elizabeth-holmes-why-theranos-founder-wants-out-of-prison-5-years-after-fraud-conviction-all-about-the-case-11797570547299.html) • [BBC News - Business](https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss)
 
-### 7. Exclusive: Kapiva Cofounder Shantanu To Exit, Set To Launch New Venture [1 source]
-- **Topic:** `Startups` | **Score:** `15.13` | **Published:** 2026-12-17 13:38 UTC
-- **Coverage:** [Inc42](https://inc42.com/buzz/exclusive-kapiva-cofounder-shantanu-to-exit-set-to-launch-new-venture/)
+### 7. Poundland rescued in last-minute deal that will save more than 10,000 jobs [2 sources]
+- **Topic:** `Business` | **Score:** `28.75` | **Published:** 2026-12-18 00:30 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/tech/technology/gccs-cut-around-10000-jobs-in-a-year-even-as-hiring-continues/articleshow/136826657.cms) • [BBC News - Business](https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss)
 
-### 8. Beyond Solar: Where India’s Cleantech Money Will Flow In 2027 [1 source]
-- **Topic:** `Startups` | **Score:** `15.11` | **Published:** 2026-12-17 13:30 UTC
-- **Coverage:** [Inc42](https://inc42.com/features/beyond-solar-where-indias-cleantech-money-will-flow-in-2027/)
+### 8. Defender banks on brand experiences and local storytelling as sales rise in India [1 source]
+- **Topic:** `Marketing And Branding` | **Score:** `17.34` | **Published:** 2026-12-18 02:37 UTC
+- **Coverage:** [ET Brand Equity - Marketing](https://brandequity.economictimes.indiatimes.com/news/marketing/defender-banks-on-brand-experiences-and-local-storytelling-as-sales-rise-in-india/136829918)
 
-### 9. How household cleaning brand Blueland is taking on Unilever, Clorox [1 source]
-- **Topic:** `Marketing And Branding` | **Score:** `15.06` | **Published:** 2026-12-17 13:00 UTC
-- **Coverage:** [Marketing Dive](https://www.marketingdive.com/news/how-household-cleaning-brand-blueland-is-taking-on-unilever-clorox/886006/)
+### 9. India deports Jahnvi Malik, Kunal Mahajan [1 source]
+- **Topic:** `Business` | **Score:** `16.47` | **Published:** 2026-12-18 08:36 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/india/india-deports-jahnvi-malik-kunal-mahajan-from-azerbaijan-amit-shah-says-314-fugitives-brought-back-since-2019/articleshow/136844381.cms)
 
-### 10. India may import up to 3 million tonnes of sugar [1 source]
-- **Topic:** `Business` | **Score:** `15.02` | **Published:** 2026-12-17 12:36 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/economy/foreign-trade/india-may-import-up-to-3-million-tonnes-of-sugar-as-output-falls-short-of-demand-prices-may-ease-food-secretary/articleshow/136821698.cms)
+### 10. Lalit Modi eyes monthly India visits from 2027 [1 source]
+- **Topic:** `Business` | **Score:** `16.4` | **Published:** 2026-12-18 07:56 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/india/i-am-dying-to-come-back-lalit-modi-says-his-heart-belongs-to-india-hopes-to-visit-every-month-from-2027/articleshow/136843693.cms)
