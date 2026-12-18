@@ -1,44 +1,44 @@
 # Daily Trending News Shortlist
-> **Generated on:** December 18, 2026 at 15:27 UTC | **Top Stories:** 10
+> **Generated on:** December 18, 2026 at 21:20 UTC | **Top Stories:** 10
 
 ---
 
-### 1. SaaS company Savitar Enterprises raises $45 million from RMB Capitalworks [2 sources]
-- **Topic:** `Business` | **Score:** `32.52` | **Published:** 2026-12-18 14:29 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/start-ups/saas-company-savitar-enterprises-raises-45-million-from-rmb-capitalworks-11797576724206.html) • [Business Standard](https://www.business-standard.com/companies/start-ups/savitar-raises-45-million-eyes-india-workforce-expansion-to-up-to-1-000-126121801191_1.html)
+### 1. Anthropic wants to solve biology. It needs scientists’ help. [2 sources]
+- **Topic:** `Tech` | **Score:** `29.17` | **Published:** 2026-12-18 17:00 UTC
+- **Coverage:** [The Verge](https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses) • [Ars Technica](https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/)
 
-### 2. Truecaller to acquire TaskGenie, developer of AI call agent hiRobin [2 sources]
-- **Topic:** `Startups` | **Score:** `32.3` | **Published:** 2026-12-18 12:22 UTC
-- **Coverage:** [Inc42](https://inc42.com/buzz/truecaller-to-acquire-ai-calling-startup-taskgenie/) • [YourStory](https://yourstory.com/2026/12/truecaller-acquire-taskgenie-developer-ai-call-agent-hirobin)
+### 2. Lentra plans AI platform for banks, eyes expansion into overseas markets [1 source]
+- **Topic:** `Business` | **Score:** `17.68` | **Published:** 2026-12-18 18:13 UTC
+- **Coverage:** [Business Standard](https://www.business-standard.com/companies/news/lentra-plans-ai-platform-for-banks-eyes-expansion-into-overseas-markets-126121801499_1.html)
 
-### 3. India receives $250 bn FDI commitment from Canada under trade deal: Goyal [2 sources]
-- **Topic:** `Business` | **Score:** `30.67` | **Published:** 2026-12-18 11:05 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-fta-250-billion-investment-commitment-over-15-years-50-billion-trade-target-by-2030/articleshow/136846482.cms) • [Business Standard](https://www.business-standard.com/economy/news/india-receives-250-bn-fdi-commitment-from-canada-under-trade-deal-goyal-126121800717_1.html)
+### 3. Oppo Reno 17 Series India Launch Officially Teased; Could Debut in January [1 source]
+- **Topic:** `Tech` | **Score:** `16.66` | **Published:** 2026-12-18 08:30 UTC
+- **Coverage:** [Gadgets 360](https://www.gadgets360.com/mobiles/news/oppo-reno-17-17c-india-launch-teaser-features-specifications-12482129)
 
-### 4. Blume Ventures To Close Fifth Fund At ₹2,400 Cr To Back Deeptech, AI Startups [2 sources]
-- **Topic:** `Startups` | **Score:** `30.66` | **Published:** 2026-12-18 11:00 UTC
-- **Coverage:** [Inc42](https://inc42.com/buzz/blume-ventures-to-close-fifth-fund-at-%e2%82%b92400-cr-to-back-deeptech-ai-startups/) • [YourStory](https://yourstory.com/2026/12/blume-ventures-closes-fund-v-at-rs-2400-crore)
+### 4. 6 Big Brand AI Hires From 2026: E.l.f., Target, Yum! & More [1 source]
+- **Topic:** `Marketing And Branding` | **Score:** `16.49` | **Published:** 2026-12-18 06:52 UTC
+- **Coverage:** [Adweek](https://www.adweek.com/brand-marketing/6-big-brand-ai-hires-from-2026-elf-target-yum-more/)
 
-### 5. WhatsApp SIM Binding Feature Rolls Out Ahead of Jan 1: What to Know [2 sources]
-- **Topic:** `Tech` | **Score:** `30.47` | **Published:** 2026-12-18 09:08 UTC
-- **Coverage:** [Gadgets 360](https://www.gadgets360.com/apps/news/whatsapp-sim-binding-feature-rollout-india-dot-deadline-12481985) • [MediaNama](https://www.medianama.com/2026/12/223-whatsapp-rolling-out-sim-binding-india/)
+### 5. Govt to call Meta on AI 'restrictive' policy [1 source]
+- **Topic:** `Business` | **Score:** `16.32` | **Published:** 2026-12-18 19:34 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/cons-products/electronics/ashwini-vaishnaw-says-two-japan-chip-materials-companies-committed-to-investing-in-india-govt-to-call-meta-on-restrictive-policy/articleshow/136862453.cms)
 
-### 6. Amodei becomes US' richest self-made woman [2 sources]
-- **Topic:** `Business` | **Score:** `29.57` | **Published:** 2026-12-18 14:56 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/international/world-news/from-san-francisco-flute-player-to-31-8-billion-net-worth-anthropics-daniela-amodei-becomes-americas-richest-self-made-woman-amid-ai-doomsday-fears/articleshow/136850354.cms) • [Livemint - Companies & Markets](https://www.livemint.com/companies/people/meet-daniela-amodei-anthropic-co-founder-is-now-america-s-richest-self-made-woman-with-32-8-billion-net-worth-11797604250427.html)
+### 6. AI cyberattacks surge as US claims hit 141 in a week [1 source]
+- **Topic:** `Business` | **Score:** `16.23` | **Published:** 2026-12-18 18:47 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/international/world-news/ai-cyberattacks-trigger-alarm-us-insurance-claims-surge-more-than-10-fold-to-141-in-one-week-as-canada-warns-citizens-to-prepare-for-possible-internet-banking-outages/articleshow/136861638.cms)
 
-### 7. Anthropic’s Claude adds voice support in Tamil, Telugu, Marathi, Kannada and Urdu [2 sources]
-- **Topic:** `Startups` | **Score:** `29.13` | **Published:** 2026-12-18 10:41 UTC
-- **Coverage:** [YourStory](https://yourstory.com/2026/12/anthropic-claude-voice-support-tamil-telugu-marathi-kannada-urdu) • [Gadgets 360](https://www.gadgets360.com/ai/news/anthropic-indian-languages-claude-voice-mode-dictation-support-live-translation-quick-write-features-rollout-12482632)
+### 7. Micron slides over 10% as sales outlook raises concerns over AI demand [1 source]
+- **Topic:** `Business` | **Score:** `16.19` | **Published:** 2026-12-18 18:19 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/micron-shares-fall-over-10-as-sales-outlook-raises-concerns-over-ai-demand/articleshow/136861284.cms)
 
-### 8. Playbook Partners To Invest Over ₹100 Cr In Royal Challengers Bengaluru [2 sources]
-- **Topic:** `Startups` | **Score:** `28.97` | **Published:** 2026-12-18 09:13 UTC
-- **Coverage:** [Inc42](https://inc42.com/buzz/playbook-partners-to-invest-over-%e2%82%b9100-cr-in-royal-challengers-bengaluru/) • [YourStory](https://yourstory.com/2026/12/playbook-partners-to-invest-over-rs-100-cr-in-rcb-through-times-cricket-llp)
+### 8. Who is Kiran Shah? Meet the IIM Lucknow grad whose Shark Tank brand Go Zero landed a  ₹600 crore Kwality Wall’s deal [1 source]
+- **Topic:** `Business` | **Score:** `16.08` | **Published:** 2026-12-18 17:19 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/people/who-is-kiran-shah-meet-the-iim-lucknow-grad-whose-shark-tank-brand-go-zero-landed-a-600-crore-kwality-wall-s-deal-11797612944219.html)
 
-### 9. iQOO 16s India Price Range, Features Revealed Ahead of January 7 Launch [1 source]
-- **Topic:** `Tech` | **Score:** `17.57` | **Published:** 2026-12-18 11:18 UTC
-- **Coverage:** [Gadgets 360](https://www.gadgets360.com/mobiles/news/iqoo-16s-india-price-range-specifications-features-teasers-12482927)
+### 9. (Weekly funding roundup Dec 12-18) VC inflow maintains steady momentum [1 source]
+- **Topic:** `Startups` | **Score:** `15.92` | **Published:** 2026-12-18 15:44 UTC
+- **Coverage:** [YourStory](https://yourstory.com/2026/12/weekly-funding-roundup-dec-12-18-vc-inflow-maintains-momentum)
 
-### 10. Reliance’s AI data centre: Andhra Pradesh HC bars farmers’ eviction, declines to stay land acquisition [1 source]
-- **Topic:** `Tech` | **Score:** `17.4` | **Published:** 2026-12-18 09:43 UTC
-- **Coverage:** [MediaNama](https://www.medianama.com/2026/12/223-reliances-ai-data-centre-andhra-pradesh-high-court/)
+### 10. Marketing salaries reflect AI premium: What the numbers say [1 source]
+- **Topic:** `Marketing And Branding` | **Score:** `15.83` | **Published:** 2026-12-18 14:56 UTC
+- **Coverage:** [Marketing Dive](https://www.marketingdive.com/news/marketing-salaries-reflect-ai-premium-what-the-numbers-say/886288/)

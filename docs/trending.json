@@ -1,166 +1,138 @@
 {
-  "generated_at": "2026-12-18 15:27:28 UTC",
+  "generated_at": "2026-12-18 21:20:30 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "SaaS company Savitar Enterprises raises $45 million from RMB Capitalworks",
-      "score": 32.52,
+      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "score": 29.17,
       "source_count": 2,
-      "published_at": "2026-12-18 14:29 UTC",
+      "published_at": "2026-12-18 17:00 UTC",
+      "topic": "tech",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
+        }
+      ]
+    },
+    {
+      "title": "Lentra plans AI platform for banks, eyes expansion into overseas markets",
+      "score": 17.68,
+      "source_count": 1,
+      "published_at": "2026-12-18 18:13 UTC",
       "topic": "business",
       "sources": [
         {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/start-ups/saas-company-savitar-enterprises-raises-45-million-from-rmb-capitalworks-11797576724206.html"
-        },
-        {
           "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/start-ups/savitar-raises-45-million-eyes-india-workforce-expansion-to-up-to-1-000-126121801191_1.html"
+          "url": "https://www.business-standard.com/companies/news/lentra-plans-ai-platform-for-banks-eyes-expansion-into-overseas-markets-126121801499_1.html"
         }
       ]
     },
     {
-      "title": "Truecaller to acquire TaskGenie, developer of AI call agent hiRobin",
-      "score": 32.3,
-      "source_count": 2,
-      "published_at": "2026-12-18 12:22 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/truecaller-to-acquire-ai-calling-startup-taskgenie/"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/truecaller-acquire-taskgenie-developer-ai-call-agent-hirobin"
-        }
-      ]
-    },
-    {
-      "title": "India receives $250 bn FDI commitment from Canada under trade deal: Goyal",
-      "score": 30.67,
-      "source_count": 2,
-      "published_at": "2026-12-18 11:05 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-fta-250-billion-investment-commitment-over-15-years-50-billion-trade-target-by-2030/articleshow/136846482.cms"
-        },
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/economy/news/india-receives-250-bn-fdi-commitment-from-canada-under-trade-deal-goyal-126121800717_1.html"
-        }
-      ]
-    },
-    {
-      "title": "Blume Ventures To Close Fifth Fund At ₹2,400 Cr To Back Deeptech, AI Startups",
-      "score": 30.66,
-      "source_count": 2,
-      "published_at": "2026-12-18 11:00 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/blume-ventures-to-close-fifth-fund-at-%e2%82%b92400-cr-to-back-deeptech-ai-startups/"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/blume-ventures-closes-fund-v-at-rs-2400-crore"
-        }
-      ]
-    },
-    {
-      "title": "WhatsApp SIM Binding Feature Rolls Out Ahead of Jan 1: What to Know",
-      "score": 30.47,
-      "source_count": 2,
-      "published_at": "2026-12-18 09:08 UTC",
+      "title": "Oppo Reno 17 Series India Launch Officially Teased; Could Debut in January",
+      "score": 16.66,
+      "source_count": 1,
+      "published_at": "2026-12-18 08:30 UTC",
       "topic": "tech",
       "sources": [
         {
           "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/apps/news/whatsapp-sim-binding-feature-rollout-india-dot-deadline-12481985"
-        },
-        {
-          "name": "MediaNama",
-          "url": "https://www.medianama.com/2026/12/223-whatsapp-rolling-out-sim-binding-india/"
+          "url": "https://www.gadgets360.com/mobiles/news/oppo-reno-17-17c-india-launch-teaser-features-specifications-12482129"
         }
       ]
     },
     {
-      "title": "Amodei becomes US' richest self-made woman",
-      "score": 29.57,
-      "source_count": 2,
+      "title": "6 Big Brand AI Hires From 2026: E.l.f., Target, Yum! & More",
+      "score": 16.49,
+      "source_count": 1,
+      "published_at": "2026-12-18 06:52 UTC",
+      "topic": "marketing_and_branding",
+      "sources": [
+        {
+          "name": "Adweek",
+          "url": "https://www.adweek.com/brand-marketing/6-big-brand-ai-hires-from-2026-elf-target-yum-more/"
+        }
+      ]
+    },
+    {
+      "title": "Govt to call Meta on AI 'restrictive' policy",
+      "score": 16.32,
+      "source_count": 1,
+      "published_at": "2026-12-18 19:34 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/industry/cons-products/electronics/ashwini-vaishnaw-says-two-japan-chip-materials-companies-committed-to-investing-in-india-govt-to-call-meta-on-restrictive-policy/articleshow/136862453.cms"
+        }
+      ]
+    },
+    {
+      "title": "AI cyberattacks surge as US claims hit 141 in a week",
+      "score": 16.23,
+      "source_count": 1,
+      "published_at": "2026-12-18 18:47 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/ai-cyberattacks-trigger-alarm-us-insurance-claims-surge-more-than-10-fold-to-141-in-one-week-as-canada-warns-citizens-to-prepare-for-possible-internet-banking-outages/articleshow/136861638.cms"
+        }
+      ]
+    },
+    {
+      "title": "Micron slides over 10% as sales outlook raises concerns over AI demand",
+      "score": 16.19,
+      "source_count": 1,
+      "published_at": "2026-12-18 18:19 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/micron-shares-fall-over-10-as-sales-outlook-raises-concerns-over-ai-demand/articleshow/136861284.cms"
+        }
+      ]
+    },
+    {
+      "title": "Who is Kiran Shah? Meet the IIM Lucknow grad whose Shark Tank brand Go Zero landed a  ₹600 crore Kwality Wall’s deal",
+      "score": 16.08,
+      "source_count": 1,
+      "published_at": "2026-12-18 17:19 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/people/who-is-kiran-shah-meet-the-iim-lucknow-grad-whose-shark-tank-brand-go-zero-landed-a-600-crore-kwality-wall-s-deal-11797612944219.html"
+        }
+      ]
+    },
+    {
+      "title": "(Weekly funding roundup Dec 12-18) VC inflow maintains steady momentum",
+      "score": 15.92,
+      "source_count": 1,
+      "published_at": "2026-12-18 15:44 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/weekly-funding-roundup-dec-12-18-vc-inflow-maintains-momentum"
+        }
+      ]
+    },
+    {
+      "title": "Marketing salaries reflect AI premium: What the numbers say",
+      "score": 15.83,
+      "source_count": 1,
       "published_at": "2026-12-18 14:56 UTC",
-      "topic": "business",
+      "topic": "marketing_and_branding",
       "sources": [
         {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/international/world-news/from-san-francisco-flute-player-to-31-8-billion-net-worth-anthropics-daniela-amodei-becomes-americas-richest-self-made-woman-amid-ai-doomsday-fears/articleshow/136850354.cms"
-        },
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/people/meet-daniela-amodei-anthropic-co-founder-is-now-america-s-richest-self-made-woman-with-32-8-billion-net-worth-11797604250427.html"
-        }
-      ]
-    },
-    {
-      "title": "Anthropic’s Claude adds voice support in Tamil, Telugu, Marathi, Kannada and Urdu",
-      "score": 29.13,
-      "source_count": 2,
-      "published_at": "2026-12-18 10:41 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/anthropic-claude-voice-support-tamil-telugu-marathi-kannada-urdu"
-        },
-        {
-          "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/ai/news/anthropic-indian-languages-claude-voice-mode-dictation-support-live-translation-quick-write-features-rollout-12482632"
-        }
-      ]
-    },
-    {
-      "title": "Playbook Partners To Invest Over ₹100 Cr In Royal Challengers Bengaluru",
-      "score": 28.97,
-      "source_count": 2,
-      "published_at": "2026-12-18 09:13 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/playbook-partners-to-invest-over-%e2%82%b9100-cr-in-royal-challengers-bengaluru/"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/playbook-partners-to-invest-over-rs-100-cr-in-rcb-through-times-cricket-llp"
-        }
-      ]
-    },
-    {
-      "title": "iQOO 16s India Price Range, Features Revealed Ahead of January 7 Launch",
-      "score": 17.57,
-      "source_count": 1,
-      "published_at": "2026-12-18 11:18 UTC",
-      "topic": "tech",
-      "sources": [
-        {
-          "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/mobiles/news/iqoo-16s-india-price-range-specifications-features-teasers-12482927"
-        }
-      ]
-    },
-    {
-      "title": "Reliance’s AI data centre: Andhra Pradesh HC bars farmers’ eviction, declines to stay land acquisition",
-      "score": 17.4,
-      "source_count": 1,
-      "published_at": "2026-12-18 09:43 UTC",
-      "topic": "tech",
-      "sources": [
-        {
-          "name": "MediaNama",
-          "url": "https://www.medianama.com/2026/12/223-reliances-ai-data-centre-andhra-pradesh-high-court/"
+          "name": "Marketing Dive",
+          "url": "https://www.marketingdive.com/news/marketing-salaries-reflect-ai-premium-what-the-numbers-say/886288/"
         }
       ]
     }
