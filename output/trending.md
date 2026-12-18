@@ -1,44 +1,44 @@
 # Daily Trending News Shortlist
-> **Generated on:** December 17, 2026 at 21:32 UTC | **Top Stories:** 10
+> **Generated on:** December 18, 2026 at 02:50 UTC | **Top Stories:** 10
 
 ---
 
-### 1. Apple and Micron announce $8.5 billion deal for American-made memory [2 sources]
-- **Topic:** `Business` | **Score:** `29.45` | **Published:** 2026-12-17 19:51 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/apple-micron-join-hands-in-8-5-billion-deal-to-make-advanced-memory-chips-in-us-amid-trumps-manufacturing-push-11797443692070.html) • [Ars Technica](https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/)
+### 1. Meta’s massive AI data center is putting Congress’ new permitting law to the test [1 source]
+- **Topic:** `Tech` | **Score:** `16.42` | **Published:** 2026-12-18 02:01 UTC
+- **Coverage:** [The Verge](https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law)
 
-### 2. Bengal mine blast: Toll hits 36; survival hopes for 21 'not very high [2 sources]
-- **Topic:** `Business` | **Score:** `29.27` | **Published:** 2026-12-17 18:09 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/india/west-bengal-coal-mine-blast-death-toll-rises-to-36-after-three-more-bodies-spotted/articleshow/136825110.cms) • [Business Standard](https://www.business-standard.com/india-news/chinakuri-mine-death-toll-rises-to-33-experts-flag-low-survival-chances-126121701299_1.html)
+### 2. India’s deep tech ambitions collide with its VCs’ risk appetite [1 source]
+- **Topic:** `Startups` | **Score:** `16.31` | **Published:** 2026-12-18 01:02 UTC
+- **Coverage:** [TechCrunch - Startups](https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/)
 
-### 3. ET Leadership Dialogues: India Inc's AI test [1 source]
-- **Topic:** `Business` | **Score:** `17.69` | **Published:** 2026-12-17 18:33 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/company/corporate-trends/et-leadership-dialogues-india-incs-ai-test-look-beyond-staff-productivity/articleshow/136830997.cms)
+### 3. FPIs may get relief from disclosure rules as Sebi shifts onus to India Inc [1 source]
+- **Topic:** `Business` | **Score:** `16.3` | **Published:** 2026-12-18 00:53 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/markets/stocks/news/sebi-may-shift-onus-of-disclosure-from-fpis-to-india-inc/articleshow/136836403.cms)
 
-### 4. Aditya Birla Group, Times of India consortium completes RCB acquisition [1 source]
-- **Topic:** `Business` | **Score:** `17.63` | **Published:** 2026-12-17 18:02 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/aditya-birla-group-times-of-india-consortium-completes-rcb-acquisition-11797527928769.html)
+### 4. HDFC AMC joins institutional rush to tap India's private credit market [1 source]
+- **Topic:** `Business` | **Score:** `16.29` | **Published:** 2026-12-18 00:50 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/hdfc-mutual-fund-amc-india-private-credit-11797508241813.html)
 
-### 5. LG announces "AI sidekick" software for its 2027 monitors [1 source]
-- **Topic:** `Tech` | **Score:** `16.27` | **Published:** 2026-12-17 19:18 UTC
-- **Coverage:** [Ars Technica](https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/)
+### 5. India slashes windfall tax on diesel, jet fuel exports [1 source]
+- **Topic:** `Business` | **Score:** `15.23` | **Published:** 2026-12-17 14:37 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/energy/oil-gas/india-slashes-windfall-tax-on-diesel-exports-scraps-levy-on-atf/articleshow/136825452.cms)
 
-### 6. US approves natural gas pipeline for Oracle-OpenAI's $165 billion AI data centre project [1 source]
-- **Topic:** `Business` | **Score:** `16.2` | **Published:** 2026-12-17 18:37 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/us-approves-natural-gas-pipeline-for-oracle-openais-165-billion-ai-data-centre-project-11797531075691.html)
+### 6. Founder mode on: Sergey Brin steps up on AI as Hassabis steps aside, top talent exits in Google’s $205bn spending year [1 source]
+- **Topic:** `Business` | **Score:** `15.15` | **Published:** 2026-12-17 13:55 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/founder-mode-on-sergey-brin-steps-up-on-ai-as-hassabis-steps-aside-top-talent-exits-in-google-s-205bn-spending-year-11797509231345.html)
 
-### 7. Fed’s Beth Hammack signals more rate hikes in 2027; Goolsbee flags AI spending [1 source]
-- **Topic:** `Business` | **Score:** `16.14` | **Published:** 2026-12-17 18:06 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/feds-beth-hammack-signals-more-rate-hikes-in-2027-as-inflation-risks-persist-goolsbee-flags-ai-spending/articleshow/136830391.cms)
+### 7. Exclusive: Kapiva Cofounder Shantanu To Exit, Set To Launch New Venture [1 source]
+- **Topic:** `Startups` | **Score:** `15.13` | **Published:** 2026-12-17 13:38 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/exclusive-kapiva-cofounder-shantanu-to-exit-set-to-launch-new-venture/)
 
-### 8. Signal’s Meredith Whittaker warns AI could end private messaging within two years [1 source]
-- **Topic:** `Tech` | **Score:** `15.82` | **Published:** 2026-12-17 15:00 UTC
-- **Coverage:** [The Verge](https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption)
+### 8. Beyond Solar: Where India’s Cleantech Money Will Flow In 2027 [1 source]
+- **Topic:** `Startups` | **Score:** `15.11` | **Published:** 2026-12-17 13:30 UTC
+- **Coverage:** [Inc42](https://inc42.com/features/beyond-solar-where-indias-cleantech-money-will-flow-in-2027/)
 
-### 9. Samsung Galaxy Z TriFold 2 Tipped to Feature Larger Display, Thinner and Lighter Design; H2 2027 Launch Expected [1 source]
-- **Topic:** `Tech` | **Score:** `15.74` | **Published:** 2026-12-17 14:12 UTC
-- **Coverage:** [Gadgets 360](https://www.gadgets360.com/mobiles/news/samsung-galaxy-z-trifold-2-display-size-expected-design-report-12478473)
+### 9. How household cleaning brand Blueland is taking on Unilever, Clorox [1 source]
+- **Topic:** `Marketing And Branding` | **Score:** `15.06` | **Published:** 2026-12-17 13:00 UTC
+- **Coverage:** [Marketing Dive](https://www.marketingdive.com/news/how-household-cleaning-brand-blueland-is-taking-on-unilever-clorox/886006/)
 
-### 10. India's Finance Panel Rejects Crypto Legalisation, Seeks Reassessment of 30 Percent Tax Policy [1 source]
-- **Topic:** `Tech` | **Score:** `15.73` | **Published:** 2026-12-17 14:11 UTC
-- **Coverage:** [Gadgets 360](https://www.gadgets360.com/cryptocurrency/news/india-finance-panel-rejects-crypto-legalisation-reassessment-tax-policy-crypto-regulations-in-india-government-rbi-central-bank-12478592)
+### 10. India may import up to 3 million tonnes of sugar [1 source]
+- **Topic:** `Business` | **Score:** `15.02` | **Published:** 2026-12-17 12:36 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/economy/foreign-trade/india-may-import-up-to-3-million-tonnes-of-sugar-as-output-falls-short-of-demand-prices-may-ease-food-secretary/articleshow/136821698.cms)
