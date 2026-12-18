@@ -1,162 +1,166 @@
 {
-  "generated_at": "2026-12-18 08:55:28 UTC",
+  "generated_at": "2026-12-18 15:27:28 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "Sugar.fit Raises $17 Mn From Bertelsmann To Expand Diabetes, Obesity Care",
-      "score": 32.21,
+      "title": "SaaS company Savitar Enterprises raises $45 million from RMB Capitalworks",
+      "score": 32.52,
       "source_count": 2,
-      "published_at": "2026-12-18 04:59 UTC",
+      "published_at": "2026-12-18 14:29 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/start-ups/saas-company-savitar-enterprises-raises-45-million-from-rmb-capitalworks-11797576724206.html"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/companies/start-ups/savitar-raises-45-million-eyes-india-workforce-expansion-to-up-to-1-000-126121801191_1.html"
+        }
+      ]
+    },
+    {
+      "title": "Truecaller to acquire TaskGenie, developer of AI call agent hiRobin",
+      "score": 32.3,
+      "source_count": 2,
+      "published_at": "2026-12-18 12:22 UTC",
       "topic": "startups",
       "sources": [
         {
           "name": "Inc42",
-          "url": "https://inc42.com/buzz/sugar-fit-raises-17-mn-from-bertelsmann-to-expand-diabetes-obesity-care/"
+          "url": "https://inc42.com/buzz/truecaller-to-acquire-ai-calling-startup-taskgenie/"
         },
         {
           "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/funding-sugarfit-17m-bertelsmann-india-investments"
+          "url": "https://yourstory.com/2026/12/truecaller-acquire-taskgenie-developer-ai-call-agent-hirobin"
         }
       ]
     },
     {
-      "title": "Grand Theft Auto 6 Was the Biggest Game Launch in US History",
-      "score": 31.11,
+      "title": "India receives $250 bn FDI commitment from Canada under trade deal: Goyal",
+      "score": 30.67,
       "source_count": 2,
-      "published_at": "2026-12-18 08:45 UTC",
+      "published_at": "2026-12-18 11:05 UTC",
       "topic": "business",
       "sources": [
         {
-          "name": "BBC News - Business",
-          "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss"
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-fta-250-billion-investment-commitment-over-15-years-50-billion-trade-target-by-2030/articleshow/136846482.cms"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/economy/news/india-receives-250-bn-fdi-commitment-from-canada-under-trade-deal-goyal-126121800717_1.html"
+        }
+      ]
+    },
+    {
+      "title": "Blume Ventures To Close Fifth Fund At ₹2,400 Cr To Back Deeptech, AI Startups",
+      "score": 30.66,
+      "source_count": 2,
+      "published_at": "2026-12-18 11:00 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/blume-ventures-to-close-fifth-fund-at-%e2%82%b92400-cr-to-back-deeptech-ai-startups/"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/blume-ventures-closes-fund-v-at-rs-2400-crore"
+        }
+      ]
+    },
+    {
+      "title": "WhatsApp SIM Binding Feature Rolls Out Ahead of Jan 1: What to Know",
+      "score": 30.47,
+      "source_count": 2,
+      "published_at": "2026-12-18 09:08 UTC",
+      "topic": "tech",
+      "sources": [
+        {
+          "name": "Gadgets 360",
+          "url": "https://www.gadgets360.com/apps/news/whatsapp-sim-binding-feature-rollout-india-dot-deadline-12481985"
+        },
+        {
+          "name": "MediaNama",
+          "url": "https://www.medianama.com/2026/12/223-whatsapp-rolling-out-sim-binding-india/"
+        }
+      ]
+    },
+    {
+      "title": "Amodei becomes US' richest self-made woman",
+      "score": 29.57,
+      "source_count": 2,
+      "published_at": "2026-12-18 14:56 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/from-san-francisco-flute-player-to-31-8-billion-net-worth-anthropics-daniela-amodei-becomes-americas-richest-self-made-woman-amid-ai-doomsday-fears/articleshow/136850354.cms"
+        },
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/people/meet-daniela-amodei-anthropic-co-founder-is-now-america-s-richest-self-made-woman-with-32-8-billion-net-worth-11797604250427.html"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic’s Claude adds voice support in Tamil, Telugu, Marathi, Kannada and Urdu",
+      "score": 29.13,
+      "source_count": 2,
+      "published_at": "2026-12-18 10:41 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/anthropic-claude-voice-support-tamil-telugu-marathi-kannada-urdu"
         },
         {
           "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/games/news/gta-6-biggest-game-launch-us-history-circana-12481715"
+          "url": "https://www.gadgets360.com/ai/news/anthropic-indian-languages-claude-voice-mode-dictation-support-live-translation-quick-write-features-rollout-12482632"
         }
       ]
     },
     {
-      "title": "CRED Slashes FY26 Operating Loss 46% To ₹159 Cr, Revenue Up 4%",
-      "score": 31.03,
+      "title": "Playbook Partners To Invest Over ₹100 Cr In Royal Challengers Bengaluru",
+      "score": 28.97,
       "source_count": 2,
-      "published_at": "2026-12-18 08:00 UTC",
-      "topic": "business",
+      "published_at": "2026-12-18 09:13 UTC",
+      "topic": "startups",
       "sources": [
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/quarterly-results/cred-narrows-operating-loss-to-159-cr-in-fy26-revenue-up-4-to-2-846-cr-126121800385_1.html"
-        },
         {
           "name": "Inc42",
-          "url": "https://inc42.com/buzz/cred-slashes-fy26-operating-loss-46-to-%e2%82%b9159-cr-revenue-up-4/"
-        }
-      ]
-    },
-    {
-      "title": "Supply Chain Startup Prozo Raises ₹330 Cr In L Catterton-Led Round",
-      "score": 30.97,
-      "source_count": 2,
-      "published_at": "2026-12-18 07:28 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/prozo-raises-rs-330-crore-l-catterton-oister-global-11797572643229.html"
+          "url": "https://inc42.com/buzz/playbook-partners-to-invest-over-%e2%82%b9100-cr-in-royal-challengers-bengaluru/"
         },
         {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/supply-chain-startup-prozo-raises-%e2%82%b9330-cr-in-l-catterton-led-round/"
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/playbook-partners-to-invest-over-rs-100-cr-in-rcb-through-times-cricket-llp"
         }
       ]
     },
     {
-      "title": "Not For Sale’: Cashfree Rejects Reports Of Paytm Acquisition Talks",
-      "score": 30.76,
-      "source_count": 2,
-      "published_at": "2026-12-18 05:23 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/cashfree-holds-talks-with-paytm-investors-for-stake-sale-at-250-million-valuation-11797511343665.html"
-        },
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/not-for-sale-cashfree-rejects-reports-of-paytm-acquisition-talks/"
-        }
-      ]
-    },
-    {
-      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-      "score": 29.51,
-      "source_count": 2,
-      "published_at": "2026-12-18 07:48 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/people/who-is-elizabeth-holmes-why-theranos-founder-wants-out-of-prison-5-years-after-fraud-conviction-all-about-the-case-11797570547299.html"
-        },
-        {
-          "name": "BBC News - Business",
-          "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-      "score": 28.75,
-      "source_count": 2,
-      "published_at": "2026-12-18 00:30 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/tech/technology/gccs-cut-around-10000-jobs-in-a-year-even-as-hiring-continues/articleshow/136826657.cms"
-        },
-        {
-          "name": "BBC News - Business",
-          "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "Defender banks on brand experiences and local storytelling as sales rise in India",
-      "score": 17.34,
+      "title": "iQOO 16s India Price Range, Features Revealed Ahead of January 7 Launch",
+      "score": 17.57,
       "source_count": 1,
-      "published_at": "2026-12-18 02:37 UTC",
-      "topic": "marketing_and_branding",
+      "published_at": "2026-12-18 11:18 UTC",
+      "topic": "tech",
       "sources": [
         {
-          "name": "ET Brand Equity - Marketing",
-          "url": "https://brandequity.economictimes.indiatimes.com/news/marketing/defender-banks-on-brand-experiences-and-local-storytelling-as-sales-rise-in-india/136829918"
+          "name": "Gadgets 360",
+          "url": "https://www.gadgets360.com/mobiles/news/iqoo-16s-india-price-range-specifications-features-teasers-12482927"
         }
       ]
     },
     {
-      "title": "India deports Jahnvi Malik, Kunal Mahajan",
-      "score": 16.47,
+      "title": "Reliance’s AI data centre: Andhra Pradesh HC bars farmers’ eviction, declines to stay land acquisition",
+      "score": 17.4,
       "source_count": 1,
-      "published_at": "2026-12-18 08:36 UTC",
-      "topic": "business",
+      "published_at": "2026-12-18 09:43 UTC",
+      "topic": "tech",
       "sources": [
         {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/india/india-deports-jahnvi-malik-kunal-mahajan-from-azerbaijan-amit-shah-says-314-fugitives-brought-back-since-2019/articleshow/136844381.cms"
-        }
-      ]
-    },
-    {
-      "title": "Lalit Modi eyes monthly India visits from 2027",
-      "score": 16.4,
-      "source_count": 1,
-      "published_at": "2026-12-18 07:56 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/india/i-am-dying-to-come-back-lalit-modi-says-his-heart-belongs-to-india-hopes-to-visit-every-month-from-2027/articleshow/136843693.cms"
+          "name": "MediaNama",
+          "url": "https://www.medianama.com/2026/12/223-reliances-ai-data-centre-andhra-pradesh-high-court/"
         }
       ]
     }

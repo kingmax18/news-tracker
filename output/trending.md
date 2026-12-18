@@ -1,44 +1,44 @@
 # Daily Trending News Shortlist
-> **Generated on:** December 18, 2026 at 08:55 UTC | **Top Stories:** 10
+> **Generated on:** December 18, 2026 at 15:27 UTC | **Top Stories:** 10
 
 ---
 
-### 1. Sugar.fit Raises $17 Mn From Bertelsmann To Expand Diabetes, Obesity Care [2 sources]
-- **Topic:** `Startups` | **Score:** `32.21` | **Published:** 2026-12-18 04:59 UTC
-- **Coverage:** [Inc42](https://inc42.com/buzz/sugar-fit-raises-17-mn-from-bertelsmann-to-expand-diabetes-obesity-care/) • [YourStory](https://yourstory.com/2026/12/funding-sugarfit-17m-bertelsmann-india-investments)
+### 1. SaaS company Savitar Enterprises raises $45 million from RMB Capitalworks [2 sources]
+- **Topic:** `Business` | **Score:** `32.52` | **Published:** 2026-12-18 14:29 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/start-ups/saas-company-savitar-enterprises-raises-45-million-from-rmb-capitalworks-11797576724206.html) • [Business Standard](https://www.business-standard.com/companies/start-ups/savitar-raises-45-million-eyes-india-workforce-expansion-to-up-to-1-000-126121801191_1.html)
 
-### 2. Grand Theft Auto 6 Was the Biggest Game Launch in US History [2 sources]
-- **Topic:** `Business` | **Score:** `31.11` | **Published:** 2026-12-18 08:45 UTC
-- **Coverage:** [BBC News - Business](https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss) • [Gadgets 360](https://www.gadgets360.com/games/news/gta-6-biggest-game-launch-us-history-circana-12481715)
+### 2. Truecaller to acquire TaskGenie, developer of AI call agent hiRobin [2 sources]
+- **Topic:** `Startups` | **Score:** `32.3` | **Published:** 2026-12-18 12:22 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/truecaller-to-acquire-ai-calling-startup-taskgenie/) • [YourStory](https://yourstory.com/2026/12/truecaller-acquire-taskgenie-developer-ai-call-agent-hirobin)
 
-### 3. CRED Slashes FY26 Operating Loss 46% To ₹159 Cr, Revenue Up 4% [2 sources]
-- **Topic:** `Business` | **Score:** `31.03` | **Published:** 2026-12-18 08:00 UTC
-- **Coverage:** [Business Standard](https://www.business-standard.com/companies/quarterly-results/cred-narrows-operating-loss-to-159-cr-in-fy26-revenue-up-4-to-2-846-cr-126121800385_1.html) • [Inc42](https://inc42.com/buzz/cred-slashes-fy26-operating-loss-46-to-%e2%82%b9159-cr-revenue-up-4/)
+### 3. India receives $250 bn FDI commitment from Canada under trade deal: Goyal [2 sources]
+- **Topic:** `Business` | **Score:** `30.67` | **Published:** 2026-12-18 11:05 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-fta-250-billion-investment-commitment-over-15-years-50-billion-trade-target-by-2030/articleshow/136846482.cms) • [Business Standard](https://www.business-standard.com/economy/news/india-receives-250-bn-fdi-commitment-from-canada-under-trade-deal-goyal-126121800717_1.html)
 
-### 4. Supply Chain Startup Prozo Raises ₹330 Cr In L Catterton-Led Round [2 sources]
-- **Topic:** `Business` | **Score:** `30.97` | **Published:** 2026-12-18 07:28 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/prozo-raises-rs-330-crore-l-catterton-oister-global-11797572643229.html) • [Inc42](https://inc42.com/buzz/supply-chain-startup-prozo-raises-%e2%82%b9330-cr-in-l-catterton-led-round/)
+### 4. Blume Ventures To Close Fifth Fund At ₹2,400 Cr To Back Deeptech, AI Startups [2 sources]
+- **Topic:** `Startups` | **Score:** `30.66` | **Published:** 2026-12-18 11:00 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/blume-ventures-to-close-fifth-fund-at-%e2%82%b92400-cr-to-back-deeptech-ai-startups/) • [YourStory](https://yourstory.com/2026/12/blume-ventures-closes-fund-v-at-rs-2400-crore)
 
-### 5. Not For Sale’: Cashfree Rejects Reports Of Paytm Acquisition Talks [2 sources]
-- **Topic:** `Business` | **Score:** `30.76` | **Published:** 2026-12-18 05:23 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/cashfree-holds-talks-with-paytm-investors-for-stake-sale-at-250-million-valuation-11797511343665.html) • [Inc42](https://inc42.com/buzz/not-for-sale-cashfree-rejects-reports-of-paytm-acquisition-talks/)
+### 5. WhatsApp SIM Binding Feature Rolls Out Ahead of Jan 1: What to Know [2 sources]
+- **Topic:** `Tech` | **Score:** `30.47` | **Published:** 2026-12-18 09:08 UTC
+- **Coverage:** [Gadgets 360](https://www.gadgets360.com/apps/news/whatsapp-sim-binding-feature-rollout-india-dot-deadline-12481985) • [MediaNama](https://www.medianama.com/2026/12/223-whatsapp-rolling-out-sim-binding-india/)
 
-### 6. Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed [2 sources]
-- **Topic:** `Business` | **Score:** `29.51` | **Published:** 2026-12-18 07:48 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/people/who-is-elizabeth-holmes-why-theranos-founder-wants-out-of-prison-5-years-after-fraud-conviction-all-about-the-case-11797570547299.html) • [BBC News - Business](https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss)
+### 6. Amodei becomes US' richest self-made woman [2 sources]
+- **Topic:** `Business` | **Score:** `29.57` | **Published:** 2026-12-18 14:56 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/international/world-news/from-san-francisco-flute-player-to-31-8-billion-net-worth-anthropics-daniela-amodei-becomes-americas-richest-self-made-woman-amid-ai-doomsday-fears/articleshow/136850354.cms) • [Livemint - Companies & Markets](https://www.livemint.com/companies/people/meet-daniela-amodei-anthropic-co-founder-is-now-america-s-richest-self-made-woman-with-32-8-billion-net-worth-11797604250427.html)
 
-### 7. Poundland rescued in last-minute deal that will save more than 10,000 jobs [2 sources]
-- **Topic:** `Business` | **Score:** `28.75` | **Published:** 2026-12-18 00:30 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/tech/technology/gccs-cut-around-10000-jobs-in-a-year-even-as-hiring-continues/articleshow/136826657.cms) • [BBC News - Business](https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss)
+### 7. Anthropic’s Claude adds voice support in Tamil, Telugu, Marathi, Kannada and Urdu [2 sources]
+- **Topic:** `Startups` | **Score:** `29.13` | **Published:** 2026-12-18 10:41 UTC
+- **Coverage:** [YourStory](https://yourstory.com/2026/12/anthropic-claude-voice-support-tamil-telugu-marathi-kannada-urdu) • [Gadgets 360](https://www.gadgets360.com/ai/news/anthropic-indian-languages-claude-voice-mode-dictation-support-live-translation-quick-write-features-rollout-12482632)
 
-### 8. Defender banks on brand experiences and local storytelling as sales rise in India [1 source]
-- **Topic:** `Marketing And Branding` | **Score:** `17.34` | **Published:** 2026-12-18 02:37 UTC
-- **Coverage:** [ET Brand Equity - Marketing](https://brandequity.economictimes.indiatimes.com/news/marketing/defender-banks-on-brand-experiences-and-local-storytelling-as-sales-rise-in-india/136829918)
+### 8. Playbook Partners To Invest Over ₹100 Cr In Royal Challengers Bengaluru [2 sources]
+- **Topic:** `Startups` | **Score:** `28.97` | **Published:** 2026-12-18 09:13 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/playbook-partners-to-invest-over-%e2%82%b9100-cr-in-royal-challengers-bengaluru/) • [YourStory](https://yourstory.com/2026/12/playbook-partners-to-invest-over-rs-100-cr-in-rcb-through-times-cricket-llp)
 
-### 9. India deports Jahnvi Malik, Kunal Mahajan [1 source]
-- **Topic:** `Business` | **Score:** `16.47` | **Published:** 2026-12-18 08:36 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/india/india-deports-jahnvi-malik-kunal-mahajan-from-azerbaijan-amit-shah-says-314-fugitives-brought-back-since-2019/articleshow/136844381.cms)
+### 9. iQOO 16s India Price Range, Features Revealed Ahead of January 7 Launch [1 source]
+- **Topic:** `Tech` | **Score:** `17.57` | **Published:** 2026-12-18 11:18 UTC
+- **Coverage:** [Gadgets 360](https://www.gadgets360.com/mobiles/news/iqoo-16s-india-price-range-specifications-features-teasers-12482927)
 
-### 10. Lalit Modi eyes monthly India visits from 2027 [1 source]
-- **Topic:** `Business` | **Score:** `16.4` | **Published:** 2026-12-18 07:56 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/india/i-am-dying-to-come-back-lalit-modi-says-his-heart-belongs-to-india-hopes-to-visit-every-month-from-2027/articleshow/136843693.cms)
+### 10. Reliance’s AI data centre: Andhra Pradesh HC bars farmers’ eviction, declines to stay land acquisition [1 source]
+- **Topic:** `Tech` | **Score:** `17.4` | **Published:** 2026-12-18 09:43 UTC
+- **Coverage:** [MediaNama](https://www.medianama.com/2026/12/223-reliances-ai-data-centre-andhra-pradesh-high-court/)
