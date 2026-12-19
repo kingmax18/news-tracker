@@ -1,154 +1,138 @@
 {
-  "generated_at": "2026-12-19 14:45:44 UTC",
+  "generated_at": "2026-12-19 18:56:32 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "NCPCR Proposes Age-Based Restrictions On Social Media, Gaming Platforms",
-      "score": 30.88,
+      "title": "Essar Ports wins ₹8,000 crore multimodal logistics hub project in Dadri",
+      "score": 30.72,
       "source_count": 2,
-      "published_at": "2026-12-19 12:24 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/ncpcr-proposes-age-based-restrictions-on-social-media-gaming-platforms/"
-        },
-        {
-          "name": "MediaNama",
-          "url": "https://www.medianama.com/2026/12/223-ncpcr-social-media-guidelines-children/"
-        }
-      ]
-    },
-    {
-      "title": "PhysicsWallah acquires 30% stake in College Vidya",
-      "score": 29.44,
-      "source_count": 2,
-      "published_at": "2026-12-19 12:57 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/services/education/physicswallah-acquires-30-stake-in-college-vidya-for-rs-60-crore/articleshow/136876054.cms"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/physicswallah-acquires-30-stake-in-college-vidya"
-        }
-      ]
-    },
-    {
-      "title": "Nazara Technologies Founder Nitish Mittersain Exits Board After 27 Years",
-      "score": 29.38,
-      "source_count": 2,
-      "published_at": "2026-12-19 12:25 UTC",
+      "published_at": "2026-12-19 15:06 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/people/who-is-nitish-mittersain-nazara-technologies-founder-quits-board-after-27-years-11797682016355.html"
+          "url": "https://www.livemint.com/companies/news/essar-ports-wins-bid-to-develop-rs-8-000-crore-indias-largest-multi-modal-logistics-hub-in-greater-noida-11797689914872.html"
         },
         {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/nazara-technologies-founder-nitish-mittersain-exits-board-after-27-years/"
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/companies/news/essar-ports-wins-rs-8000-crore-multimodal-logistics-hub-dadri-greater-noida-126121900661_1.html"
         }
       ]
     },
     {
-      "title": "Aurobindo Pharma buys 70% stake in US supplements firm for $115.5 million",
-      "score": 29.36,
-      "source_count": 2,
-      "published_at": "2026-12-19 12:13 UTC",
+      "title": "PC Jeweller plans  ₹750 crore investment to launch lightweight gold, lab-grown diamond products and expand its stores",
+      "score": 16.36,
+      "source_count": 1,
+      "published_at": "2026-12-19 17:34 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html"
-        },
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/aurobindo-pharma-buys-70-stake-in-us-supplements-firm-for-115-5-million-126121900234_1.html"
+          "url": "https://www.livemint.com/companies/news/pc-jeweller-plans-750-crore-investment-to-launch-lightweight-gold-lab-grown-diamond-products-and-expand-its-stores-11797699985866.html"
         }
       ]
     },
     {
-      "title": "Court orders FIR against Sonia Gandhi over name in voter list prematurely",
-      "score": 29.05,
-      "source_count": 2,
-      "published_at": "2026-12-19 09:16 UTC",
+      "title": "India isn’t short of scientific minds: Murty",
+      "score": 16.33,
+      "source_count": 1,
+      "published_at": "2026-12-19 17:21 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/india/sonia-gandhi-electoral-roll-case-delhi-court-orders-fir-seeks-police-compliance-report-by-dec-22/articleshow/136872446.cms"
-        },
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/india-news/court-orders-fir-against-sonia-gandhi-over-name-in-voter-list-before-1983-126121900397_1.html"
+          "url": "https://economictimes.indiatimes.com/news/india/india-isnt-short-of-scientific-minds-we-owe-them-time-money-and-autonomy-rohan-murty/articleshow/136882202.cms"
         }
       ]
     },
     {
-      "title": "India's future growth hinges on effective mobilisation of savings, investments: NSE CEO",
-      "score": 17.47,
+      "title": "AI files FIR over alleged theft of aircraft parts",
+      "score": 16.1,
       "source_count": 1,
-      "published_at": "2026-12-19 09:42 UTC",
+      "published_at": "2026-12-19 15:08 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/indias-future-growth-hinges-on-effective-mobilisation-of-savings-investments-nse-ceo/articleshow/136873324.cms"
+          "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/air-india-files-police-complaint-over-alleged-theft-of-aircraft-parts-worth-rs-2-5-crore-fir-names-15-people-2-firms/articleshow/136879894.cms"
         }
       ]
     },
     {
-      "title": "Of course AI can’t make GTA VI",
-      "score": 16.42,
+      "title": "The year AI got better, and the backlash got worse",
+      "score": 16.09,
       "source_count": 1,
-      "published_at": "2026-12-19 14:00 UTC",
+      "published_at": "2026-12-19 15:00 UTC",
       "topic": "tech",
       "sources": [
         {
           "name": "The Verge",
-          "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games"
+          "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
         }
       ]
     },
     {
-      "title": "Anthropic billionaire's chilling AI warning",
-      "score": 16.19,
+      "title": "Car insurance costs soaring? Let AI find savings",
+      "score": 15.92,
       "source_count": 1,
-      "published_at": "2026-12-19 11:47 UTC",
+      "published_at": "2026-12-19 13:22 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/international/world-news/get-some-sleep-anthropic-billionaires-chilling-2027-warning-as-ai-threatens-to-unleash-biological-weapons-overthrow-governments-and-wipe-out-jobs/articleshow/136875480.cms"
+          "url": "https://economictimes.indiatimes.com/world/business/car-insurance-rates-are-rising-can-ai-help-you-find-cheaper-coverage-and-save-money-what-drivers-should-check-before-renewing/articleshow/136877371.cms"
         }
       ]
     },
     {
-      "title": "India’s 2026 Unicorn Story: A Tale Of Unequal Fortunes",
-      "score": 16.1,
+      "title": "Macron coming to India with defence, tech plans",
+      "score": 15.18,
       "source_count": 1,
-      "published_at": "2026-12-19 10:56 UTC",
-      "topic": "startups",
+      "published_at": "2026-12-19 06:16 UTC",
+      "topic": "business",
       "sources": [
         {
-          "name": "Inc42",
-          "url": "https://inc42.com/features/indias-2026-unicorn-story-a-tale-of-unequal-fortunes/"
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/india/french-president-emmanuel-macron-likely-to-visit-india-in-february-defence-technology-cooperation-on-agenda/articleshow/136870326.cms"
         }
       ]
     },
     {
-      "title": "Scale Fast And Leverage AI’: IFA Chief On How Indian Consumer Electronics Startups Can Compete With Giants",
-      "score": 16.06,
+      "title": "Anglo Ordered to Shut Chile Mine for 10 Days After New Spill",
+      "score": 14.97,
       "source_count": 1,
-      "published_at": "2026-12-19 10:30 UTC",
-      "topic": "startups",
+      "published_at": "2026-12-19 18:38 UTC",
+      "topic": "business",
       "sources": [
         {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/healthcare-devices-home-appliances-to-lead-ai-disruption-in-2027-ifa-chief/"
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/anglo-ordered-to-shut-chile-mine-for-10-days-after-new-spill-11797705486048.html"
+        }
+      ]
+    },
+    {
+      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+      "score": 14.9,
+      "source_count": 1,
+      "published_at": "2026-12-19 18:00 UTC",
+      "topic": "tech",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026"
+        }
+      ]
+    },
+    {
+      "title": "Tech, startups, sports: BJP eyes wider youth connect",
+      "score": 14.89,
+      "source_count": 1,
+      "published_at": "2026-12-19 17:52 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/politics-and-nation/tech-startups-sports-bjp-eyes-wider-youth-connect/articleshow/136882989.cms"
         }
       ]
     }
