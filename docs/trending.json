@@ -1,138 +1,134 @@
 {
-  "generated_at": "2026-12-19 18:56:32 UTC",
+  "generated_at": "2026-12-19 23:36:58 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "Essar Ports wins ₹8,000 crore multimodal logistics hub project in Dadri",
-      "score": 30.72,
-      "source_count": 2,
-      "published_at": "2026-12-19 15:06 UTC",
-      "topic": "business",
+      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+      "score": 14.81,
+      "source_count": 1,
+      "published_at": "2026-12-19 21:46 UTC",
+      "topic": "tech",
       "sources": [
         {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/essar-ports-wins-bid-to-develop-rs-8-000-crore-indias-largest-multi-modal-logistics-hub-in-greater-noida-11797689914872.html"
-        },
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/essar-ports-wins-rs-8000-crore-multimodal-logistics-hub-dadri-greater-noida-126121900661_1.html"
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/"
         }
       ]
     },
     {
-      "title": "PC Jeweller plans  ₹750 crore investment to launch lightweight gold, lab-grown diamond products and expand its stores",
-      "score": 16.36,
+      "title": "Dutch woman gets emotional at Bihar village farewell",
+      "score": 14.54,
+      "source_count": 1,
+      "published_at": "2026-12-19 19:11 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/new-updates/dutch-woman-gets-emotional-as-bihar-villagers-give-her-heartfelt-farewell-during-india-trip-video-goes-viral/articleshow/136884105.cms"
+        }
+      ]
+    },
+    {
+      "title": "From Skillmatics To Country Delight — Indian Startups Raised Over $253 Mn This Week",
+      "score": 14.41,
+      "source_count": 1,
+      "published_at": "2026-12-19 03:30 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/"
+        }
+      ]
+    },
+    {
+      "title": "Why deep work is becoming more important in the age of AI",
+      "score": 14.4,
+      "source_count": 1,
+      "published_at": "2026-12-19 03:30 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/deepwork-times-ai"
+        }
+      ]
+    },
+    {
+      "title": "Rahul, Kharge write to PM, seek debate on tribals",
+      "score": 14.39,
+      "source_count": 1,
+      "published_at": "2026-12-19 17:43 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/politics-and-nation/rahul-gandhi-mallikarjun-kharge-write-to-pm-seek-debate-on-tribals/articleshow/136882793.cms"
+        }
+      ]
+    },
+    {
+      "title": "LG's nomination of 5 MLAs triggers storm in J&K",
+      "score": 14.38,
+      "source_count": 1,
+      "published_at": "2026-12-19 17:40 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/politics-and-nation/lgs-nomination-of-5-mlas-triggers-storm-in-jk/articleshow/136882718.cms"
+        }
+      ]
+    },
+    {
+      "title": "Asansol tragedy: Families await DNA test results",
+      "score": 14.37,
       "source_count": 1,
       "published_at": "2026-12-19 17:34 UTC",
       "topic": "business",
       "sources": [
         {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/pc-jeweller-plans-750-crore-investment-to-launch-lightweight-gold-lab-grown-diamond-products-and-expand-its-stores-11797699985866.html"
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/india/asansol-coal-mine-tragedy-father-loses-only-son-families-await-dna-tests-as-rescue-operations-continue/articleshow/136882616.cms"
         }
       ]
     },
     {
-      "title": "India isn’t short of scientific minds: Murty",
-      "score": 16.33,
+      "title": "TDP wasting money on Amaravati: Rajendranath",
+      "score": 14.36,
       "source_count": 1,
-      "published_at": "2026-12-19 17:21 UTC",
+      "published_at": "2026-12-19 17:30 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/india/india-isnt-short-of-scientific-minds-we-owe-them-time-money-and-autonomy-rohan-murty/articleshow/136882202.cms"
+          "url": "https://economictimes.indiatimes.com/news/politics-and-nation/tdp-wasting-money-on-amaravati-rajendranath/articleshow/136882558.cms"
         }
       ]
     },
     {
-      "title": "AI files FIR over alleged theft of aircraft parts",
-      "score": 16.1,
+      "title": "Asansol mine tragedy: Death toll reaches 42, 6 held",
+      "score": 14.35,
       "source_count": 1,
-      "published_at": "2026-12-19 15:08 UTC",
+      "published_at": "2026-12-19 17:22 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/air-india-files-police-complaint-over-alleged-theft-of-aircraft-parts-worth-rs-2-5-crore-fir-names-15-people-2-firms/articleshow/136879894.cms"
+          "url": "https://economictimes.indiatimes.com/news/india/asansol-coal-mine-incident-death-toll-reaches-42-3-accused-surrender-total-arrests-rise-to-six/articleshow/136882258.cms"
         }
       ]
     },
     {
-      "title": "The year AI got better, and the backlash got worse",
-      "score": 16.09,
+      "title": "Nitpicking about going picnicking today",
+      "score": 14.34,
       "source_count": 1,
-      "published_at": "2026-12-19 15:00 UTC",
-      "topic": "tech",
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
-        }
-      ]
-    },
-    {
-      "title": "Car insurance costs soaring? Let AI find savings",
-      "score": 15.92,
-      "source_count": 1,
-      "published_at": "2026-12-19 13:22 UTC",
+      "published_at": "2026-12-19 17:14 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/world/business/car-insurance-rates-are-rising-can-ai-help-you-find-cheaper-coverage-and-save-money-what-drivers-should-check-before-renewing/articleshow/136877371.cms"
-        }
-      ]
-    },
-    {
-      "title": "Macron coming to India with defence, tech plans",
-      "score": 15.18,
-      "source_count": 1,
-      "published_at": "2026-12-19 06:16 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/india/french-president-emmanuel-macron-likely-to-visit-india-in-february-defence-technology-cooperation-on-agenda/articleshow/136870326.cms"
-        }
-      ]
-    },
-    {
-      "title": "Anglo Ordered to Shut Chile Mine for 10 Days After New Spill",
-      "score": 14.97,
-      "source_count": 1,
-      "published_at": "2026-12-19 18:38 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/anglo-ordered-to-shut-chile-mine-for-10-days-after-new-spill-11797705486048.html"
-        }
-      ]
-    },
-    {
-      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
-      "score": 14.9,
-      "source_count": 1,
-      "published_at": "2026-12-19 18:00 UTC",
-      "topic": "tech",
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026"
-        }
-      ]
-    },
-    {
-      "title": "Tech, startups, sports: BJP eyes wider youth connect",
-      "score": 14.89,
-      "source_count": 1,
-      "published_at": "2026-12-19 17:52 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/politics-and-nation/tech-startups-sports-bjp-eyes-wider-youth-connect/articleshow/136882989.cms"
+          "url": "https://economictimes.indiatimes.com/opinion/et-commentary/nitpicking-about-going-picnicking-today-us-trade-representative-section-301-investigation-rabindranath-tagore/articleshow/136881942.cms"
         }
       ]
     }

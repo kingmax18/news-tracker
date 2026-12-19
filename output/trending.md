@@ -1,44 +1,44 @@
 # Daily Trending News Shortlist
-> **Generated on:** December 19, 2026 at 18:56 UTC | **Top Stories:** 10
+> **Generated on:** December 19, 2026 at 23:36 UTC | **Top Stories:** 10
 
 ---
 
-### 1. Essar Ports wins ₹8,000 crore multimodal logistics hub project in Dadri [2 sources]
-- **Topic:** `Business` | **Score:** `30.72` | **Published:** 2026-12-19 15:06 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/essar-ports-wins-bid-to-develop-rs-8-000-crore-indias-largest-multi-modal-logistics-hub-in-greater-noida-11797689914872.html) • [Business Standard](https://www.business-standard.com/companies/news/essar-ports-wins-rs-8000-crore-multimodal-logistics-hub-dadri-greater-noida-126121900661_1.html)
+### 1. Review: With Dune Part III, we have a sci-fi trilogy for the ages [1 source]
+- **Topic:** `Tech` | **Score:** `14.81` | **Published:** 2026-12-19 21:46 UTC
+- **Coverage:** [Ars Technica](https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/)
 
-### 2. PC Jeweller plans  ₹750 crore investment to launch lightweight gold, lab-grown diamond products and expand its stores [1 source]
-- **Topic:** `Business` | **Score:** `16.36` | **Published:** 2026-12-19 17:34 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/pc-jeweller-plans-750-crore-investment-to-launch-lightweight-gold-lab-grown-diamond-products-and-expand-its-stores-11797699985866.html)
+### 2. Dutch woman gets emotional at Bihar village farewell [1 source]
+- **Topic:** `Business` | **Score:** `14.54` | **Published:** 2026-12-19 19:11 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/new-updates/dutch-woman-gets-emotional-as-bihar-villagers-give-her-heartfelt-farewell-during-india-trip-video-goes-viral/articleshow/136884105.cms)
 
-### 3. India isn’t short of scientific minds: Murty [1 source]
-- **Topic:** `Business` | **Score:** `16.33` | **Published:** 2026-12-19 17:21 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/india/india-isnt-short-of-scientific-minds-we-owe-them-time-money-and-autonomy-rohan-murty/articleshow/136882202.cms)
+### 3. From Skillmatics To Country Delight — Indian Startups Raised Over $253 Mn This Week [1 source]
+- **Topic:** `Startups` | **Score:** `14.41` | **Published:** 2026-12-19 03:30 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/from-skillmatics-to-country-delight-indian-startups-raised-over-253-mn-this-week/)
 
-### 4. AI files FIR over alleged theft of aircraft parts [1 source]
-- **Topic:** `Business` | **Score:** `16.1` | **Published:** 2026-12-19 15:08 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/air-india-files-police-complaint-over-alleged-theft-of-aircraft-parts-worth-rs-2-5-crore-fir-names-15-people-2-firms/articleshow/136879894.cms)
+### 4. Why deep work is becoming more important in the age of AI [1 source]
+- **Topic:** `Startups` | **Score:** `14.4` | **Published:** 2026-12-19 03:30 UTC
+- **Coverage:** [YourStory](https://yourstory.com/2026/12/deepwork-times-ai)
 
-### 5. The year AI got better, and the backlash got worse [1 source]
-- **Topic:** `Tech` | **Score:** `16.09` | **Published:** 2026-12-19 15:00 UTC
-- **Coverage:** [The Verge](https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review)
+### 5. Rahul, Kharge write to PM, seek debate on tribals [1 source]
+- **Topic:** `Business` | **Score:** `14.39` | **Published:** 2026-12-19 17:43 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/politics-and-nation/rahul-gandhi-mallikarjun-kharge-write-to-pm-seek-debate-on-tribals/articleshow/136882793.cms)
 
-### 6. Car insurance costs soaring? Let AI find savings [1 source]
-- **Topic:** `Business` | **Score:** `15.92` | **Published:** 2026-12-19 13:22 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/world/business/car-insurance-rates-are-rising-can-ai-help-you-find-cheaper-coverage-and-save-money-what-drivers-should-check-before-renewing/articleshow/136877371.cms)
+### 6. LG's nomination of 5 MLAs triggers storm in J&K [1 source]
+- **Topic:** `Business` | **Score:** `14.38` | **Published:** 2026-12-19 17:40 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/politics-and-nation/lgs-nomination-of-5-mlas-triggers-storm-in-jk/articleshow/136882718.cms)
 
-### 7. Macron coming to India with defence, tech plans [1 source]
-- **Topic:** `Business` | **Score:** `15.18` | **Published:** 2026-12-19 06:16 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/india/french-president-emmanuel-macron-likely-to-visit-india-in-february-defence-technology-cooperation-on-agenda/articleshow/136870326.cms)
+### 7. Asansol tragedy: Families await DNA test results [1 source]
+- **Topic:** `Business` | **Score:** `14.37` | **Published:** 2026-12-19 17:34 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/india/asansol-coal-mine-tragedy-father-loses-only-son-families-await-dna-tests-as-rescue-operations-continue/articleshow/136882616.cms)
 
-### 8. Anglo Ordered to Shut Chile Mine for 10 Days After New Spill [1 source]
-- **Topic:** `Business` | **Score:** `14.97` | **Published:** 2026-12-19 18:38 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/anglo-ordered-to-shut-chile-mine-for-10-days-after-new-spill-11797705486048.html)
+### 8. TDP wasting money on Amaravati: Rajendranath [1 source]
+- **Topic:** `Business` | **Score:** `14.36` | **Published:** 2026-12-19 17:30 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/politics-and-nation/tdp-wasting-money-on-amaravati-rajendranath/articleshow/136882558.cms)
 
-### 9. These are our favorite on-sale gifts you can still grab ahead of Christmas [1 source]
-- **Topic:** `Tech` | **Score:** `14.9` | **Published:** 2026-12-19 18:00 UTC
-- **Coverage:** [The Verge](https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026)
+### 9. Asansol mine tragedy: Death toll reaches 42, 6 held [1 source]
+- **Topic:** `Business` | **Score:** `14.35` | **Published:** 2026-12-19 17:22 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/india/asansol-coal-mine-incident-death-toll-reaches-42-3-accused-surrender-total-arrests-rise-to-six/articleshow/136882258.cms)
 
-### 10. Tech, startups, sports: BJP eyes wider youth connect [1 source]
-- **Topic:** `Business` | **Score:** `14.89` | **Published:** 2026-12-19 17:52 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/politics-and-nation/tech-startups-sports-bjp-eyes-wider-youth-connect/articleshow/136882989.cms)
+### 10. Nitpicking about going picnicking today [1 source]
+- **Topic:** `Business` | **Score:** `14.34` | **Published:** 2026-12-19 17:14 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/opinion/et-commentary/nitpicking-about-going-picnicking-today-us-trade-representative-section-301-investigation-rabindranath-tagore/articleshow/136881942.cms)
