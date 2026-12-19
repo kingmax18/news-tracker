@@ -1,44 +1,44 @@
 # Daily Trending News Shortlist
-> **Generated on:** December 19, 2026 at 08:43 UTC | **Top Stories:** 10
+> **Generated on:** December 19, 2026 at 14:45 UTC | **Top Stories:** 10
 
 ---
 
-### 1. MediaNama This Week: Top 10 Stories (12 December – 18 December 2026) [2 sources]
-- **Topic:** `Startups` | **Score:** `30.58` | **Published:** 2026-12-19 03:30 UTC
-- **Coverage:** [YourStory](https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-18-2026) • [MediaNama](https://www.medianama.com/2026/12/223-medianama-this-week-top-10-stories-12-december-18-december-2026/)
+### 1. NCPCR Proposes Age-Based Restrictions On Social Media, Gaming Platforms [2 sources]
+- **Topic:** `Startups` | **Score:** `30.88` | **Published:** 2026-12-19 12:24 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/ncpcr-proposes-age-based-restrictions-on-social-media-gaming-platforms/) • [MediaNama](https://www.medianama.com/2026/12/223-ncpcr-social-media-guidelines-children/)
 
-### 2. Tiger Global-Backed Battery Smart Files DRHP For ₹1,650 Cr IPO [2 sources]
-- **Topic:** `Startups` | **Score:** `29.34` | **Published:** 2026-12-19 05:57 UTC
-- **Coverage:** [Inc42](https://inc42.com/buzz/tiger-global-backed-battery-smart-files-drhp-for-%e2%82%b91650-cr-ipo/) • [YourStory](https://yourstory.com/2026/12/battery-smart-files-draft-papers-for-rs-1650-cr-ipo)
+### 2. PhysicsWallah acquires 30% stake in College Vidya [2 sources]
+- **Topic:** `Business` | **Score:** `29.44` | **Published:** 2026-12-19 12:57 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/services/education/physicswallah-acquires-30-stake-in-college-vidya-for-rs-60-crore/articleshow/136876054.cms) • [YourStory](https://yourstory.com/2026/12/physicswallah-acquires-30-stake-in-college-vidya)
 
-### 3. US sanctions two Indian companies, three executives over Iran oil trade [2 sources]
-- **Topic:** `Business` | **Score:** `28.95` | **Published:** 2026-12-19 02:13 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/economy/foreign-trade/us-imposes-iran-linked-sanctions-on-two-indian-companies-their-three-officials/articleshow/136866610.cms) • [Business Standard](https://www.business-standard.com/companies/news/us-sanctions-two-indian-companies-three-executives-over-iran-oil-trade-126121900060_1.html)
+### 3. Nazara Technologies Founder Nitish Mittersain Exits Board After 27 Years [2 sources]
+- **Topic:** `Business` | **Score:** `29.38` | **Published:** 2026-12-19 12:25 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/people/who-is-nitish-mittersain-nazara-technologies-founder-quits-board-after-27-years-11797682016355.html) • [Inc42](https://inc42.com/buzz/nazara-technologies-founder-nitish-mittersain-exits-board-after-27-years/)
 
-### 4. India's IT dream is losing its entry-level jobs to AI [1 source]
-- **Topic:** `Business` | **Score:** `17.87` | **Published:** 2026-12-19 07:27 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/jobs/hr-policies-trends/ai-threatens-the-entry-level-jobs-that-built-indias-it-middle-class/articleshow/136871413.cms)
+### 4. Aurobindo Pharma buys 70% stake in US supplements firm for $115.5 million [2 sources]
+- **Topic:** `Business` | **Score:** `29.36` | **Published:** 2026-12-19 12:13 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/aurobindo-pharma-us-arm-acquires-70-pc-stake-supplements-firm-lightning-intermediate-for-115-5-million-all-we-know-11797669519650.html) • [Business Standard](https://www.business-standard.com/companies/news/aurobindo-pharma-buys-70-stake-in-us-supplements-firm-for-115-5-million-126121900234_1.html)
 
-### 5. India vs Sri Lanka 3rd ODI live streaming details [1 source]
-- **Topic:** `Business` | **Score:** `16.41` | **Published:** 2026-12-19 07:53 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/new-updates/india-vs-sri-lanka-3rd-odi-live-streaming-when-where-to-watch-series-decider-live-in-india-check-match-time-tv-channel-pitch-report-weather-forecast/articleshow/136871773.cms)
+### 5. Court orders FIR against Sonia Gandhi over name in voter list prematurely [2 sources]
+- **Topic:** `Business` | **Score:** `29.05` | **Published:** 2026-12-19 09:16 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/india/sonia-gandhi-electoral-roll-case-delhi-court-orders-fir-seeks-police-compliance-report-by-dec-22/articleshow/136872446.cms) • [Business Standard](https://www.business-standard.com/india-news/court-orders-fir-against-sonia-gandhi-over-name-in-voter-list-before-1983-126121900397_1.html)
 
-### 6. India eyes a safer scroll for children [1 source]
-- **Topic:** `Business` | **Score:** `16.38` | **Published:** 2026-12-19 07:33 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/media/entertainment/india-proposes-social-media-restrictions-for-children-including-algorithm-and-ai-chatbot-curbs/articleshow/136871514.cms)
+### 6. India's future growth hinges on effective mobilisation of savings, investments: NSE CEO [1 source]
+- **Topic:** `Business` | **Score:** `17.47` | **Published:** 2026-12-19 09:42 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/markets/stocks/news/indias-future-growth-hinges-on-effective-mobilisation-of-savings-investments-nse-ceo/articleshow/136873324.cms)
 
-### 7. Indian Oil refuels Air India’s London-bound flight using sustainable aviation fuel: Here’s how it's different from ATF [1 source]
-- **Topic:** `Business` | **Score:** `16.27` | **Published:** 2026-12-19 06:30 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/indian-oil-refuels-air-india-s-london-bound-flight-using-sustainable-aviation-fuel-here-s-how-its-different-from-atf-11797661108951.html)
+### 7. Of course AI can’t make GTA VI [1 source]
+- **Topic:** `Tech` | **Score:** `16.42` | **Published:** 2026-12-19 14:00 UTC
+- **Coverage:** [The Verge](https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games)
 
-### 8. SaaS firm Savitar raises $45M for energy and utilities AI platform [1 source]
-- **Topic:** `Startups` | **Score:** `16.24` | **Published:** 2026-12-19 06:12 UTC
-- **Coverage:** [YourStory](https://yourstory.com/2026/12/saas-firm-savitar-raises-45-million-for-energy-and-utilities-ai-platform)
+### 8. Anthropic billionaire's chilling AI warning [1 source]
+- **Topic:** `Business` | **Score:** `16.19` | **Published:** 2026-12-19 11:47 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/international/world-news/get-some-sleep-anthropic-billionaires-chilling-2027-warning-as-ai-threatens-to-unleash-biological-weapons-overthrow-governments-and-wipe-out-jobs/articleshow/136875480.cms)
 
-### 9. Mia by Tanishq unveils campaign film with Mamitha Baiju as ‘Face of the South [1 source]
-- **Topic:** `Marketing And Branding` | **Score:** `16.17` | **Published:** 2026-12-19 05:33 UTC
-- **Coverage:** [ET Brand Equity - Advertising](https://brandequity.economictimes.indiatimes.com/news/research/advertising/mia-by-tanishq-unveils-campaign-film-with-mamitha-baiju-as-face-of-the-south/136869517)
+### 9. India’s 2026 Unicorn Story: A Tale Of Unequal Fortunes [1 source]
+- **Topic:** `Startups` | **Score:** `16.1` | **Published:** 2026-12-19 10:56 UTC
+- **Coverage:** [Inc42](https://inc42.com/features/indias-2026-unicorn-story-a-tale-of-unequal-fortunes/)
 
-### 10. AI encryption threat: Microsoft wants to make Windows and Office quantum-safe by 2027 [1 source]
-- **Topic:** `Business` | **Score:** `16.07` | **Published:** 2026-12-19 04:33 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/ai-encryption-threat-microsoft-wants-to-make-windows-and-office-quantum-safe-by-2027-11797653482425.html)
+### 10. Scale Fast And Leverage AI’: IFA Chief On How Indian Consumer Electronics Startups Can Compete With Giants [1 source]
+- **Topic:** `Startups` | **Score:** `16.06` | **Published:** 2026-12-19 10:30 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/healthcare-devices-home-appliances-to-lead-ai-disruption-in-2027-ifa-chief/)
