@@ -1,138 +1,134 @@
 {
-  "generated_at": "2026-12-18 21:20:30 UTC",
+  "generated_at": "2026-12-19 02:46:32 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-      "score": 29.17,
-      "source_count": 2,
-      "published_at": "2026-12-18 17:00 UTC",
-      "topic": "tech",
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
-        },
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
-        }
-      ]
-    },
-    {
-      "title": "Lentra plans AI platform for banks, eyes expansion into overseas markets",
-      "score": 17.68,
+      "title": "AI is going too fast': Google's Neel Nanda quits",
+      "score": 16.45,
       "source_count": 1,
-      "published_at": "2026-12-18 18:13 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/lentra-plans-ai-platform-for-banks-eyes-expansion-into-overseas-markets-126121801499_1.html"
-        }
-      ]
-    },
-    {
-      "title": "Oppo Reno 17 Series India Launch Officially Teased; Could Debut in January",
-      "score": 16.66,
-      "source_count": 1,
-      "published_at": "2026-12-18 08:30 UTC",
-      "topic": "tech",
-      "sources": [
-        {
-          "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/mobiles/news/oppo-reno-17-17c-india-launch-teaser-features-specifications-12482129"
-        }
-      ]
-    },
-    {
-      "title": "6 Big Brand AI Hires From 2026: E.l.f., Target, Yum! & More",
-      "score": 16.49,
-      "source_count": 1,
-      "published_at": "2026-12-18 06:52 UTC",
-      "topic": "marketing_and_branding",
-      "sources": [
-        {
-          "name": "Adweek",
-          "url": "https://www.adweek.com/brand-marketing/6-big-brand-ai-hires-from-2026-elf-target-yum-more/"
-        }
-      ]
-    },
-    {
-      "title": "Govt to call Meta on AI 'restrictive' policy",
-      "score": 16.32,
-      "source_count": 1,
-      "published_at": "2026-12-18 19:34 UTC",
+      "published_at": "2026-12-19 02:18 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/cons-products/electronics/ashwini-vaishnaw-says-two-japan-chip-materials-companies-committed-to-investing-in-india-govt-to-call-meta-on-restrictive-policy/articleshow/136862453.cms"
+          "url": "https://economictimes.indiatimes.com/news/international/business/second-google-engineer-neel-nanda-resigns-publicly-amid-ai-concerns/articleshow/136867084.cms"
         }
       ]
     },
     {
-      "title": "AI cyberattacks surge as US claims hit 141 in a week",
-      "score": 16.23,
+      "title": "Second Google engineer resigns publicly amid AI concerns",
+      "score": 16.41,
       "source_count": 1,
-      "published_at": "2026-12-18 18:47 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/international/world-news/ai-cyberattacks-trigger-alarm-us-insurance-claims-surge-more-than-10-fold-to-141-in-one-week-as-canada-warns-citizens-to-prepare-for-possible-internet-banking-outages/articleshow/136861638.cms"
-        }
-      ]
-    },
-    {
-      "title": "Micron slides over 10% as sales outlook raises concerns over AI demand",
-      "score": 16.19,
-      "source_count": 1,
-      "published_at": "2026-12-18 18:19 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/micron-shares-fall-over-10-as-sales-outlook-raises-concerns-over-ai-demand/articleshow/136861284.cms"
-        }
-      ]
-    },
-    {
-      "title": "Who is Kiran Shah? Meet the IIM Lucknow grad whose Shark Tank brand Go Zero landed a  ₹600 crore Kwality Wall’s deal",
-      "score": 16.08,
-      "source_count": 1,
-      "published_at": "2026-12-18 17:19 UTC",
+      "published_at": "2026-12-19 01:57 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/people/who-is-kiran-shah-meet-the-iim-lucknow-grad-whose-shark-tank-brand-go-zero-landed-a-600-crore-kwality-wall-s-deal-11797612944219.html"
+          "url": "https://www.livemint.com/companies/second-google-engineer-resigns-publicly-amid-ai-concerns-11797645453062.html"
         }
       ]
     },
     {
-      "title": "(Weekly funding roundup Dec 12-18) VC inflow maintains steady momentum",
-      "score": 15.92,
+      "title": "75,000 units gone in two months: Vijay Deverakonda’s skincare brand Unhype races to restock, eyes quick commerce",
+      "score": 15.23,
       "source_count": 1,
-      "published_at": "2026-12-18 15:44 UTC",
+      "published_at": "2026-12-18 14:36 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/75000-units-gone-in-two-months-vijay-deverakonda-s-skincare-brand-unhype-races-to-restock-eyes-quick-commerce-11797603726146.html"
+        }
+      ]
+    },
+    {
+      "title": "Meta Muse: Tech Giant Faces Govt Scrutiny Over WhatsApp AI Restrictions",
+      "score": 15.17,
+      "source_count": 1,
+      "published_at": "2026-12-18 13:58 UTC",
       "topic": "startups",
       "sources": [
         {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/weekly-funding-roundup-dec-12-18-vc-inflow-maintains-momentum"
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/meta-muse-meta-faces-govt-scrutiny-over-whatsapp-ai-restrictions/"
         }
       ]
     },
     {
-      "title": "Marketing salaries reflect AI premium: What the numbers say",
-      "score": 15.83,
+      "title": "Silksong’s first expansion feels like a grand pirate adventure",
+      "score": 15.17,
       "source_count": 1,
-      "published_at": "2026-12-18 14:56 UTC",
+      "published_at": "2026-12-18 14:00 UTC",
+      "topic": "tech",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review"
+        }
+      ]
+    },
+    {
+      "title": "30,000 Papa John&#8217;s Customers Sent In Pizza Pics. Here&#8217;s What the Brand Learned.",
+      "score": 15.09,
+      "source_count": 1,
+      "published_at": "2026-12-18 13:14 UTC",
       "topic": "marketing_and_branding",
       "sources": [
         {
-          "name": "Marketing Dive",
-          "url": "https://www.marketingdive.com/news/marketing-salaries-reflect-ai-premium-what-the-numbers-say/886288/"
+          "name": "Adweek",
+          "url": "https://www.adweek.com/brand-marketing/30000-papa-johns-customers-sent-in-pizza-pics-heres-what-the-brand-learned/"
+        }
+      ]
+    },
+    {
+      "title": "Kwality Wall’s CEO: Missing India is like missing the Avengers movie",
+      "score": 15.08,
+      "source_count": 1,
+      "published_at": "2026-12-18 13:10 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/kwality-walls-ice-cream-go-zero-acquisition-quick-commerce-india-11797587989460.html"
+        }
+      ]
+    },
+    {
+      "title": "Air India bets on foreign skies for its new bird",
+      "score": 15.07,
+      "source_count": 1,
+      "published_at": "2026-12-18 13:02 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/nri/latest-updates/air-india-to-deploy-a350-1000-on-delhi-london-heathrow-route-check-date-time-business-class-features/articleshow/136852947.cms"
+        }
+      ]
+    },
+    {
+      "title": "This 72andSunny Offshoot Quietly Launched This Year. Now It&#8217;s Shooting for the Moon.",
+      "score": 15.07,
+      "source_count": 1,
+      "published_at": "2026-12-18 13:00 UTC",
+      "topic": "marketing_and_branding",
+      "sources": [
+        {
+          "name": "Adweek",
+          "url": "https://www.adweek.com/agencies/this-72andsunny-offshoot-quietly-launched-this-year-now-its-shooting-for-the-moon/"
+        }
+      ]
+    },
+    {
+      "title": "India & US brace for 'unthinkable' beneath the seas",
+      "score": 15.0,
+      "source_count": 1,
+      "published_at": "2026-12-18 12:23 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/defence/india-us-sign-pact-on-submarine-rescue-support-under-defence-partnership/articleshow/136851774.cms"
         }
       ]
     }
