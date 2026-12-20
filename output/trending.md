@@ -1,44 +1,44 @@
 # Daily Trending News Shortlist
-> **Generated on:** December 20, 2026 at 18:56 UTC | **Top Stories:** 10
+> **Generated on:** December 20, 2026 at 23:58 UTC | **Top Stories:** 10
 
 ---
 
-### 1. Lockheed Martin, Embraer battle for 60-aircraft IAF deal; India could become C-130J export hub: Report [1 source]
-- **Topic:** `Business` | **Score:** `16.5` | **Published:** 2026-12-20 18:56 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/lockheed-martin-embraer-battle-for-60-aircraft-iaf-deal-india-could-become-c-130j-export-hub-report-11797787151575.html)
+### 1. ANALYSIS-Nike faces uphill battle in China to regain appeal in shifting sportswear market [1 source]
+- **Topic:** `Business` | **Score:** `14.9` | **Published:** 2026-12-20 23:01 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/analysisnike-faces-uphill-battle-in-china-to-regain-appeal-in-shifting-sportswear-market-11797807710363.html)
 
-### 2. Air India flags theft of aircraft components from Delhi stores; FIR registered against 15 people [1 source]
-- **Topic:** `Business` | **Score:** `16.5` | **Published:** 2026-12-20 18:56 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/air-india-flags-theft-of-aircraft-components-from-delhi-stores-fir-registered-against-15-people-11797743270408.html)
+### 2. Workers flag exploitation at Asansol coal mine [1 source]
+- **Topic:** `Business` | **Score:** `14.44` | **Published:** 2026-12-20 18:37 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/india/rs-500-750-daily-wages-forced-overtime-workers-flag-exploitation-at-asansol-coal-mine/articleshow/136903468.cms)
 
-### 3. PVR INOX partners with M3M India to open 11 screens in Noida’s The Cullinan, Gurugram’s 65th Avenue | What we know [1 source]
-- **Topic:** `Business` | **Score:** `16.5` | **Published:** 2026-12-20 18:56 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/pvr-inox-partners-with-m3m-india-to-open-11-screens-in-noida-s-the-cullinan-gurugram-s-65th-avenue-what-we-know-11797733064352.html)
+### 3. SpiceJet staff protest over salaries today [1 source]
+- **Topic:** `Business` | **Score:** `14.44` | **Published:** 2026-12-20 18:36 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/spicejet-staff-plan-protest-over-unpaid-salaries-pf-dues-today/articleshow/136903491.cms)
 
-### 4. India U19 women retain Asia Cup, snub Naqvi [1 source]
-- **Topic:** `Business` | **Score:** `16.07` | **Published:** 2026-12-20 14:49 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/sports/cricket/india-u19-women-defend-asia-cup-title-refuse-trophy-from-acc-chief-mohsin-naqvi/articleshow/136898626.cms)
+### 4. Chinakuri's Paradox: A slogan, several warnings [1 source]
+- **Topic:** `Business` | **Score:** `14.41` | **Published:** 2026-12-20 18:20 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/india/chinakuris-safety-paradox-a-slogan-several-warnings-and-a-deadly-blast-in-the-bengal-coal-mine/articleshow/136903159.cms)
 
-### 5. FTAs could boost India’s exports by $162B, support 90M jobs: CII [1 source]
-- **Topic:** `Startups` | **Score:** `15.53` | **Published:** 2026-12-20 09:35 UTC
-- **Coverage:** [YourStory](https://yourstory.com/2026/12/ftas-could-boost-indias-exports-by-162b-support-90m-jobs-cii)
+### 5. Banks seek RBI relief as liquidity crunch bites [1 source]
+- **Topic:** `Business` | **Score:** `14.41` | **Published:** 2026-12-20 18:16 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/banking/finance/banking/amid-liquidity-crunch-banks-want-rbi-to-free-up-funds-under-ferr/articleshow/136902961.cms)
 
-### 6. India summons Pak diplomat over border infiltration [1 source]
-- **Topic:** `Business` | **Score:** `15.49` | **Published:** 2026-12-20 09:13 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/india/ensure-respect-for-sanctity-of-international-border-mea-summons-pak-hc-diplomat-lodges-demarche-over-infiltration-attempt/articleshow/136892848.cms)
+### 6. British FI invests $100 m in Piramal Finance [1 source]
+- **Topic:** `Business` | **Score:** `14.41` | **Published:** 2026-12-20 18:21 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/banking/finance/british-fi-invests-100-m-in-piramal-finance/articleshow/136902710.cms)
 
-### 7. India's deepwater oil hunt faces yet another delay [1 source]
-- **Topic:** `Business` | **Score:** `15.27` | **Published:** 2026-12-20 07:07 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/energy/oil-gas/govt-extends-deepwater-oil-block-bidding-deadline-for-ninth-time/articleshow/136891412.cms)
+### 7. The Verge’s 2026 holiday gift guide for kids [1 source]
+- **Topic:** `Tech` | **Score:** `14.38` | **Published:** 2026-12-20 18:00 UTC
+- **Coverage:** [The Verge](https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026)
 
-### 8. Delhivery opens new facility in Maharashtra to expand operations in central India [1 source]
-- **Topic:** `Startups` | **Score:** `15.08` | **Published:** 2026-12-20 05:20 UTC
-- **Coverage:** [YourStory](https://yourstory.com/2026/12/delhivery-opens-new-facility-in-maharashtra-to-expand-operations-in-central-india)
+### 8. Pune ACB seizes Rs 6.69 crore in bribe case [1 source]
+- **Topic:** `Business` | **Score:** `14.19` | **Published:** 2026-12-20 16:12 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/new-updates/rs-40000-bribe-trap-leads-to-rs-6-69-crore-haul-in-pune-acb-recovers-rs-2-58-crore-cash-2-7-kg-gold/articleshow/136899743.cms)
 
-### 9. GM enters Tomahawk missile supply chain as Raytheon awards new manufacturing deal to defence arm [1 source]
-- **Topic:** `Business` | **Score:** `15.0` | **Published:** 2026-12-20 18:56 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/gm-enters-tomahawk-missile-supply-chain-as-raytheon-awards-new-manufacturing-deal-to-defence-arm-11797780411377.html)
+### 9. Nolan Wells' petition crosses 1M signatures [1 source]
+- **Topic:** `Business` | **Score:** `14.16` | **Published:** 2026-12-20 15:54 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/international/world-news/nolan-wells-death-mystery-a-change-org-petition-demanding-congressional-investigation-crossed-1-2-million-signatures-how-to-sign/articleshow/136899235.cms)
 
-### 10. Ownly to pass delivery costs to customers while keeping restaurant commissions at zero: Rapido co-founder [1 source]
-- **Topic:** `Business` | **Score:** `15.0` | **Published:** 2026-12-20 18:56 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/ownly-to-pass-delivery-costs-to-customers-while-keeping-restaurant-commissions-at-zero-rapido-cofounder-11797780828621.html)
+### 10. JK Tyre's big  ₹6,000 crore bet: Production capacity to rise 25% as EV and export plans take shape [1 source]
+- **Topic:** `Business` | **Score:** `14.15` | **Published:** 2026-12-20 15:46 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/jk-tyres-big-rs-6-000-crore-bet-production-capacity-to-rise-25-per-cent-as-ev-and-export-plans-take-shape-11797780456562.html)
