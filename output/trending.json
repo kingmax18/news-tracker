@@ -1,138 +1,142 @@
 {
-  "generated_at": "2026-12-20 08:47:10 UTC",
+  "generated_at": "2026-12-20 14:55:04 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "Cybercriminals siphon off Rs 92 Cr from Bank of Maharashtra",
-      "score": 29.31,
+      "title": "Ownership concerns remains major hurdle for faster EV adoption: Honda",
+      "score": 30.58,
       "source_count": 2,
-      "published_at": "2026-12-20 05:44 UTC",
+      "published_at": "2026-12-20 09:43 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "Business Standard",
-          "url": "https://www.business-standard.com/industry/banking/bcci-state-scheme-accounts-hit-in-92-cr-bank-of-maharashtra-cyber-fraud-126121900978_1.html"
+          "url": "https://www.business-standard.com/companies/news/ownership-concerns-remains-major-hurdle-for-faster-ev-adoption-honda-126122000330_1.html"
         },
         {
           "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/rs-92-cr-siphoned-off-from-bank-of-maharashtra-by-cybercriminals"
+          "url": "https://yourstory.com/2026/12/ownership-concerns-major-hurdle-for-faster-ev-adoption-honda-cars-india"
         }
       ]
     },
     {
-      "title": "Rockets, Drones, And AI: Inside India’s 2026 Unicorn Class",
-      "score": 17.45,
+      "title": "BCCI says no financial loss after Bank of Maharashtra cyber fraud",
+      "score": 29.0,
+      "source_count": 2,
+      "published_at": "2026-12-20 08:53 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/rs-92-crore-cyber-fraud-at-bank-of-maharashtra-bcci-and-maharashtra-government-accounts-targeted/articleshow/136888086.cms"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/cricket/news/bcci-says-no-financial-loss-after-bank-of-maharashtra-cyber-fraud-126122000317_1.html"
+        }
+      ]
+    },
+    {
+      "title": "Lenskart, Zoho, OYO founders join India's National Startup Advisory Council",
+      "score": 17.4,
       "source_count": 1,
-      "published_at": "2026-12-20 03:30 UTC",
+      "published_at": "2026-12-20 09:11 UTC",
       "topic": "startups",
       "sources": [
         {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/rockets-drones-and-ai-inside-indias-2026-unicorn-class/"
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/national-startup-advisory-council-members-2026"
         }
       ]
     },
     {
-      "title": "AI Will Bring Another Golden Age Of Entrepreneurship For India: Kanwal Rekhi",
-      "score": 17.45,
+      "title": "Foreigner visits Rajasthan village, learns about India",
+      "score": 16.43,
       "source_count": 1,
-      "published_at": "2026-12-20 03:30 UTC",
-      "topic": "startups",
+      "published_at": "2026-12-20 14:15 UTC",
+      "topic": "business",
       "sources": [
         {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/with-ai-i-see-a-golden-age-of-entrepreneurship-for-india-kanwal-rekhi/"
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/new-updates/foreign-national-visits-rajasthan-village-after-9-years-in-india-says-travelling-across-20-states-wasnt-enough-to-understand-the-country/articleshow/136897883.cms"
         }
       ]
     },
     {
-      "title": "WhatsApp's Biggest Features of 2026: Scheduled Messages, Guest Calls, AI Tools and More",
-      "score": 16.37,
+      "title": "AI could wipe out millions of jobs: Why Microsoft AI chief Mustafa Suleyman wants to tax the rich",
+      "score": 16.38,
       "source_count": 1,
-      "published_at": "2026-12-20 07:30 UTC",
-      "topic": "tech",
-      "sources": [
-        {
-          "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/apps/features/biggest-whatsapp-features-introduced-in-2026-12474327"
-        }
-      ]
-    },
-    {
-      "title": "108 job rejections,  ₹2 crore debt: How Delhi entrepreneur Gaurav Kawatra built a startup with his daughter's support",
-      "score": 16.33,
-      "source_count": 1,
-      "published_at": "2026-12-20 07:10 UTC",
+      "published_at": "2026-12-20 13:45 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/people/108-job-rejections-2-crore-debt-how-delhi-entrepreneur-gaurav-kawatra-built-a-startup-with-his-daughters-support-11797749516181.html"
+          "url": "https://www.livemint.com/companies/people/ai-could-wipe-out-millions-of-jobs-why-microsoft-ai-chief-mustafa-suleyman-wants-to-tax-the-rich-11797771760478.html"
         }
       ]
     },
     {
-      "title": "Former Infosys CEO Vishal Sikka warns AI could hurt IT, BPO sectors, reduce demand for software developers: Here's why",
+      "title": "Priyanka Gandhi questions FIR against Sonia Gandhi",
+      "score": 16.3,
+      "source_count": 1,
+      "published_at": "2026-12-20 12:57 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/politics-and-nation/no-notice-issued-to-sonia-gandhi-in-voter-list-fraud-case-after-fir-delhi-police/articleshow/136896570.cms"
+        }
+      ]
+    },
+    {
+      "title": "10 Big developments in India's deep-tech and defence sectors",
       "score": 16.27,
       "source_count": 1,
-      "published_at": "2026-12-20 06:31 UTC",
-      "topic": "business",
+      "published_at": "2026-12-20 12:40 UTC",
+      "topic": "startups",
       "sources": [
         {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/former-infosys-ceo-vishal-sikka-warns-ai-could-hurt-it-bpo-sectors-reduce-demand-for-software-developers-heres-why-11797747893300.html"
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/10-big-developments-in-indias-deep-tech-and-defence-sectors"
         }
       ]
     },
     {
-      "title": "Egypt Defence Min to visit India on Dec 21-22",
-      "score": 16.26,
+      "title": "India hands over BRICS chairship to China",
+      "score": 16.24,
       "source_count": 1,
-      "published_at": "2026-12-20 06:31 UTC",
+      "published_at": "2026-12-20 12:25 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/defence/egypts-defence-minister-ashraf-salem-zaher-to-visit-india-on-dec-21-22-to-hold-talks-with-rajnath-singh-on-expanding-military-ties/articleshow/136890827.cms"
+          "url": "https://economictimes.indiatimes.com/news/india/india-hands-over-brics-chairship-to-china-for-2027-after-jaipur-conclave/articleshow/136895968.cms"
         }
       ]
     },
     {
-      "title": "MSEDCL targets March 2027 launch of ₹10,000 crore IPO to cut debt",
-      "score": 16.26,
-      "source_count": 1,
-      "published_at": "2026-12-20 06:30 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/markets/ipo/msedcl-targets-march-2027-launch-of-10-000-crore-ipo-to-cut-debt-126122000184_1.html"
-        }
-      ]
-    },
-    {
-      "title": "William Grant & Sons sees India among fastest-growing markets globally",
-      "score": 16.21,
-      "source_count": 1,
-      "published_at": "2026-12-20 05:59 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/william-grant-sons-bets-on-india-s-growth-sees-ftas-boosting-premium-spirits-demand-126122000149_1.html"
-        }
-      ]
-    },
-    {
-      "title": "Trade deals could add $162 bn to India’s export kitty",
+      "title": "India, Pakistan summon each other's diplomats over BSF killing of intruder",
       "score": 16.19,
       "source_count": 1,
-      "published_at": "2026-12-20 05:47 UTC",
+      "published_at": "2026-12-20 11:55 UTC",
       "topic": "business",
       "sources": [
         {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/exports-to-fta-partner-countries-could-grow-by-162-billion-add-90-million-jobs-cii/articleshow/136890280.cms"
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/external-affairs-defence-security/news/india-pakistan-summon-each-other-s-diplomats-over-bsf-killing-of-intruder-126122000491_1.html"
+        }
+      ]
+    },
+    {
+      "title": "Andhra Pradesh to build India's largest electronics components plant",
+      "score": 16.0,
+      "source_count": 1,
+      "published_at": "2026-12-20 10:09 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/andhra-pradesh-to-build-indias-largest-electronics-components-plant"
         }
       ]
     }

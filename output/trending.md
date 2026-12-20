@@ -1,44 +1,44 @@
 # Daily Trending News Shortlist
-> **Generated on:** December 20, 2026 at 08:47 UTC | **Top Stories:** 10
+> **Generated on:** December 20, 2026 at 14:55 UTC | **Top Stories:** 10
 
 ---
 
-### 1. Cybercriminals siphon off Rs 92 Cr from Bank of Maharashtra [2 sources]
-- **Topic:** `Business` | **Score:** `29.31` | **Published:** 2026-12-20 05:44 UTC
-- **Coverage:** [Business Standard](https://www.business-standard.com/industry/banking/bcci-state-scheme-accounts-hit-in-92-cr-bank-of-maharashtra-cyber-fraud-126121900978_1.html) • [YourStory](https://yourstory.com/2026/12/rs-92-cr-siphoned-off-from-bank-of-maharashtra-by-cybercriminals)
+### 1. Ownership concerns remains major hurdle for faster EV adoption: Honda [2 sources]
+- **Topic:** `Business` | **Score:** `30.58` | **Published:** 2026-12-20 09:43 UTC
+- **Coverage:** [Business Standard](https://www.business-standard.com/companies/news/ownership-concerns-remains-major-hurdle-for-faster-ev-adoption-honda-126122000330_1.html) • [YourStory](https://yourstory.com/2026/12/ownership-concerns-major-hurdle-for-faster-ev-adoption-honda-cars-india)
 
-### 2. Rockets, Drones, And AI: Inside India’s 2026 Unicorn Class [1 source]
-- **Topic:** `Startups` | **Score:** `17.45` | **Published:** 2026-12-20 03:30 UTC
-- **Coverage:** [Inc42](https://inc42.com/buzz/rockets-drones-and-ai-inside-indias-2026-unicorn-class/)
+### 2. BCCI says no financial loss after Bank of Maharashtra cyber fraud [2 sources]
+- **Topic:** `Business` | **Score:** `29.0` | **Published:** 2026-12-20 08:53 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/banking/finance/banking/rs-92-crore-cyber-fraud-at-bank-of-maharashtra-bcci-and-maharashtra-government-accounts-targeted/articleshow/136888086.cms) • [Business Standard](https://www.business-standard.com/cricket/news/bcci-says-no-financial-loss-after-bank-of-maharashtra-cyber-fraud-126122000317_1.html)
 
-### 3. AI Will Bring Another Golden Age Of Entrepreneurship For India: Kanwal Rekhi [1 source]
-- **Topic:** `Startups` | **Score:** `17.45` | **Published:** 2026-12-20 03:30 UTC
-- **Coverage:** [Inc42](https://inc42.com/buzz/with-ai-i-see-a-golden-age-of-entrepreneurship-for-india-kanwal-rekhi/)
+### 3. Lenskart, Zoho, OYO founders join India's National Startup Advisory Council [1 source]
+- **Topic:** `Startups` | **Score:** `17.4` | **Published:** 2026-12-20 09:11 UTC
+- **Coverage:** [YourStory](https://yourstory.com/2026/12/national-startup-advisory-council-members-2026)
 
-### 4. WhatsApp's Biggest Features of 2026: Scheduled Messages, Guest Calls, AI Tools and More [1 source]
-- **Topic:** `Tech` | **Score:** `16.37` | **Published:** 2026-12-20 07:30 UTC
-- **Coverage:** [Gadgets 360](https://www.gadgets360.com/apps/features/biggest-whatsapp-features-introduced-in-2026-12474327)
+### 4. Foreigner visits Rajasthan village, learns about India [1 source]
+- **Topic:** `Business` | **Score:** `16.43` | **Published:** 2026-12-20 14:15 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/new-updates/foreign-national-visits-rajasthan-village-after-9-years-in-india-says-travelling-across-20-states-wasnt-enough-to-understand-the-country/articleshow/136897883.cms)
 
-### 5. 108 job rejections,  ₹2 crore debt: How Delhi entrepreneur Gaurav Kawatra built a startup with his daughter's support [1 source]
-- **Topic:** `Business` | **Score:** `16.33` | **Published:** 2026-12-20 07:10 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/people/108-job-rejections-2-crore-debt-how-delhi-entrepreneur-gaurav-kawatra-built-a-startup-with-his-daughters-support-11797749516181.html)
+### 5. AI could wipe out millions of jobs: Why Microsoft AI chief Mustafa Suleyman wants to tax the rich [1 source]
+- **Topic:** `Business` | **Score:** `16.38` | **Published:** 2026-12-20 13:45 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/people/ai-could-wipe-out-millions-of-jobs-why-microsoft-ai-chief-mustafa-suleyman-wants-to-tax-the-rich-11797771760478.html)
 
-### 6. Former Infosys CEO Vishal Sikka warns AI could hurt IT, BPO sectors, reduce demand for software developers: Here's why [1 source]
-- **Topic:** `Business` | **Score:** `16.27` | **Published:** 2026-12-20 06:31 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/former-infosys-ceo-vishal-sikka-warns-ai-could-hurt-it-bpo-sectors-reduce-demand-for-software-developers-heres-why-11797747893300.html)
+### 6. Priyanka Gandhi questions FIR against Sonia Gandhi [1 source]
+- **Topic:** `Business` | **Score:** `16.3` | **Published:** 2026-12-20 12:57 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/politics-and-nation/no-notice-issued-to-sonia-gandhi-in-voter-list-fraud-case-after-fir-delhi-police/articleshow/136896570.cms)
 
-### 7. Egypt Defence Min to visit India on Dec 21-22 [1 source]
-- **Topic:** `Business` | **Score:** `16.26` | **Published:** 2026-12-20 06:31 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/defence/egypts-defence-minister-ashraf-salem-zaher-to-visit-india-on-dec-21-22-to-hold-talks-with-rajnath-singh-on-expanding-military-ties/articleshow/136890827.cms)
+### 7. 10 Big developments in India's deep-tech and defence sectors [1 source]
+- **Topic:** `Startups` | **Score:** `16.27` | **Published:** 2026-12-20 12:40 UTC
+- **Coverage:** [YourStory](https://yourstory.com/2026/12/10-big-developments-in-indias-deep-tech-and-defence-sectors)
 
-### 8. MSEDCL targets March 2027 launch of ₹10,000 crore IPO to cut debt [1 source]
-- **Topic:** `Business` | **Score:** `16.26` | **Published:** 2026-12-20 06:30 UTC
-- **Coverage:** [Business Standard](https://www.business-standard.com/markets/ipo/msedcl-targets-march-2027-launch-of-10-000-crore-ipo-to-cut-debt-126122000184_1.html)
+### 8. India hands over BRICS chairship to China [1 source]
+- **Topic:** `Business` | **Score:** `16.24` | **Published:** 2026-12-20 12:25 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/india/india-hands-over-brics-chairship-to-china-for-2027-after-jaipur-conclave/articleshow/136895968.cms)
 
-### 9. William Grant & Sons sees India among fastest-growing markets globally [1 source]
-- **Topic:** `Business` | **Score:** `16.21` | **Published:** 2026-12-20 05:59 UTC
-- **Coverage:** [Business Standard](https://www.business-standard.com/companies/news/william-grant-sons-bets-on-india-s-growth-sees-ftas-boosting-premium-spirits-demand-126122000149_1.html)
+### 9. India, Pakistan summon each other's diplomats over BSF killing of intruder [1 source]
+- **Topic:** `Business` | **Score:** `16.19` | **Published:** 2026-12-20 11:55 UTC
+- **Coverage:** [Business Standard](https://www.business-standard.com/external-affairs-defence-security/news/india-pakistan-summon-each-other-s-diplomats-over-bsf-killing-of-intruder-126122000491_1.html)
 
-### 10. Trade deals could add $162 bn to India’s export kitty [1 source]
-- **Topic:** `Business` | **Score:** `16.19` | **Published:** 2026-12-20 05:47 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/economy/foreign-trade/exports-to-fta-partner-countries-could-grow-by-162-billion-add-90-million-jobs-cii/articleshow/136890280.cms)
+### 10. Andhra Pradesh to build India's largest electronics components plant [1 source]
+- **Topic:** `Startups` | **Score:** `16.0` | **Published:** 2026-12-20 10:09 UTC
+- **Coverage:** [YourStory](https://yourstory.com/2026/12/andhra-pradesh-to-build-indias-largest-electronics-components-plant)
