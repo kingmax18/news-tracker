@@ -1,44 +1,44 @@
 # Daily Trending News Shortlist
-> **Generated on:** December 20, 2026 at 02:28 UTC | **Top Stories:** 10
+> **Generated on:** December 20, 2026 at 08:47 UTC | **Top Stories:** 10
 
 ---
 
-### 1. Why some of India's biggest cos stay off D-St [1 source]
-- **Topic:** `Business` | **Score:** `16.43` | **Published:** 2026-12-20 01:48 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/company/corporate-trends/the-big-wolves-off-dalal-street-why-some-of-indias-biggest-companies-are-in-no-hurry-to-list/articleshow/136888111.cms)
+### 1. Cybercriminals siphon off Rs 92 Cr from Bank of Maharashtra [2 sources]
+- **Topic:** `Business` | **Score:** `29.31` | **Published:** 2026-12-20 05:44 UTC
+- **Coverage:** [Business Standard](https://www.business-standard.com/industry/banking/bcci-state-scheme-accounts-hit-in-92-cr-bank-of-maharashtra-cyber-fraud-126121900978_1.html) • [YourStory](https://yourstory.com/2026/12/rs-92-cr-siphoned-off-from-bank-of-maharashtra-by-cybercriminals)
 
-### 2. Cow Group: All you need to know about the US-based firm eyeing $3 billion acquisition of troubled SpiceJet [1 source]
-- **Topic:** `Business` | **Score:** `16.41` | **Published:** 2026-12-20 01:35 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/cow-group-all-you-need-to-know-about-the-us-based-firm-eyeing-3-billion-acquisition-of-troubled-spicejet-11797728809351.html)
+### 2. Rockets, Drones, And AI: Inside India’s 2026 Unicorn Class [1 source]
+- **Topic:** `Startups` | **Score:** `17.45` | **Published:** 2026-12-20 03:30 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/rockets-drones-and-ai-inside-indias-2026-unicorn-class/)
 
-### 3. US steps up immigration curbs, Somali fraud probes [1 source]
-- **Topic:** `Business` | **Score:** `14.93` | **Published:** 2026-12-20 01:50 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/international/world-news/trump-administration-escalates-immigration-crackdown-and-fraud-probes-targeting-somali-community-in-minnesota/articleshow/136888174.cms)
+### 3. AI Will Bring Another Golden Age Of Entrepreneurship For India: Kanwal Rekhi [1 source]
+- **Topic:** `Startups` | **Score:** `17.45` | **Published:** 2026-12-20 03:30 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/with-ai-i-see-a-golden-age-of-entrepreneurship-for-india-kanwal-rekhi/)
 
-### 4. Ashok Leyland sets up Indonesia subsidiary to expand commercial vehicle business in Southeast Asia [1 source]
-- **Topic:** `Business` | **Score:** `14.93` | **Published:** 2026-12-20 01:45 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/ashok-leyland-sets-up-indonesia-subsidiary-to-expand-commercial-vehicle-business-in-southeast-asia-11797729361419.html)
+### 4. WhatsApp's Biggest Features of 2026: Scheduled Messages, Guest Calls, AI Tools and More [1 source]
+- **Topic:** `Tech` | **Score:** `16.37` | **Published:** 2026-12-20 07:30 UTC
+- **Coverage:** [Gadgets 360](https://www.gadgets360.com/apps/features/biggest-whatsapp-features-introduced-in-2026-12474327)
 
-### 5. OYO-parent PRISM plans to revive large-scale shareholders' gathering with first meeting on May 21, 2027 | Details [1 source]
-- **Topic:** `Business` | **Score:** `14.91` | **Published:** 2026-12-20 01:35 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/oyoparent-prism-plans-to-revive-large-scale-shareholders-gathering-with-first-meeting-on-may-21-2027-details-11797729987094.html)
+### 5. 108 job rejections,  ₹2 crore debt: How Delhi entrepreneur Gaurav Kawatra built a startup with his daughter's support [1 source]
+- **Topic:** `Business` | **Score:** `16.33` | **Published:** 2026-12-20 07:10 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/people/108-job-rejections-2-crore-debt-how-delhi-entrepreneur-gaurav-kawatra-built-a-startup-with-his-daughters-support-11797749516181.html)
 
-### 6. US biosimilars law could boost Indian drugmakers, but access remains a challenge [1 source]
-- **Topic:** `Business` | **Score:** `14.91` | **Published:** 2026-12-20 01:35 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/us-biosimilars-law-indian-pharma-market-access-challenge-11797588766486.html)
+### 6. Former Infosys CEO Vishal Sikka warns AI could hurt IT, BPO sectors, reduce demand for software developers: Here's why [1 source]
+- **Topic:** `Business` | **Score:** `16.27` | **Published:** 2026-12-20 06:31 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/former-infosys-ceo-vishal-sikka-warns-ai-could-hurt-it-bpo-sectors-reduce-demand-for-software-developers-heres-why-11797747893300.html)
 
-### 7. Only built the cherry on top': Former employee questions Nadella's 11-member Copilot Cowork team [1 source]
-- **Topic:** `Business` | **Score:** `14.91` | **Published:** 2026-12-20 01:34 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/only-built-the-cherry-on-top-former-employee-questions-nadellas-11-member-copilot-cowork-team-11797729770128.html)
+### 7. Egypt Defence Min to visit India on Dec 21-22 [1 source]
+- **Topic:** `Business` | **Score:** `16.26` | **Published:** 2026-12-20 06:31 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/defence/egypts-defence-minister-ashraf-salem-zaher-to-visit-india-on-dec-21-22-to-hold-talks-with-rajnath-singh-on-expanding-military-ties/articleshow/136890827.cms)
 
-### 8. After Siddhartha Bhaiya, who? His wife shapes Aequitas’s future [1 source]
-- **Topic:** `Business` | **Score:** `14.9` | **Published:** 2026-12-20 01:30 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/aequitas-siddhartha-bhaiya-succession-bhavna-jhunjhunwala-11797583440954.html)
+### 8. MSEDCL targets March 2027 launch of ₹10,000 crore IPO to cut debt [1 source]
+- **Topic:** `Business` | **Score:** `16.26` | **Published:** 2026-12-20 06:30 UTC
+- **Coverage:** [Business Standard](https://www.business-standard.com/markets/ipo/msedcl-targets-march-2027-launch-of-10-000-crore-ipo-to-cut-debt-126122000184_1.html)
 
-### 9. France protests: 70,000 hit streets, hundreds held [1 source]
-- **Topic:** `Business` | **Score:** `14.89` | **Published:** 2026-12-20 01:24 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/international/world-news/france-protests-73000-demonstrate-over-rising-costs-as-police-fire-tear-gas-and-arrest-hundreds/articleshow/136888043.cms)
+### 9. William Grant & Sons sees India among fastest-growing markets globally [1 source]
+- **Topic:** `Business` | **Score:** `16.21` | **Published:** 2026-12-20 05:59 UTC
+- **Coverage:** [Business Standard](https://www.business-standard.com/companies/news/william-grant-sons-bets-on-india-s-growth-sees-ftas-boosting-premium-spirits-demand-126122000149_1.html)
 
-### 10. Rescuers battle to recover bodies as Chinakuri mine turns into watery grave [1 source]
-- **Topic:** `Business` | **Score:** `14.04` | **Published:** 2026-12-19 17:15 UTC
-- **Coverage:** [Business Standard](https://www.business-standard.com/india-news/rescuers-battle-to-recover-bodies-as-chinakuri-mine-turns-into-watery-grave-126121900968_1.html)
+### 10. Trade deals could add $162 bn to India’s export kitty [1 source]
+- **Topic:** `Business` | **Score:** `16.19` | **Published:** 2026-12-20 05:47 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/economy/foreign-trade/exports-to-fta-partner-countries-could-grow-by-162-billion-add-90-million-jobs-cii/articleshow/136890280.cms)

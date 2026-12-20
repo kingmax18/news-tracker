@@ -1,134 +1,138 @@
 {
-  "generated_at": "2026-12-20 02:28:42 UTC",
+  "generated_at": "2026-12-20 08:47:10 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "Why some of India's biggest cos stay off D-St",
-      "score": 16.43,
-      "source_count": 1,
-      "published_at": "2026-12-20 01:48 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/the-big-wolves-off-dalal-street-why-some-of-indias-biggest-companies-are-in-no-hurry-to-list/articleshow/136888111.cms"
-        }
-      ]
-    },
-    {
-      "title": "Cow Group: All you need to know about the US-based firm eyeing $3 billion acquisition of troubled SpiceJet",
-      "score": 16.41,
-      "source_count": 1,
-      "published_at": "2026-12-20 01:35 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/cow-group-all-you-need-to-know-about-the-us-based-firm-eyeing-3-billion-acquisition-of-troubled-spicejet-11797728809351.html"
-        }
-      ]
-    },
-    {
-      "title": "US steps up immigration curbs, Somali fraud probes",
-      "score": 14.93,
-      "source_count": 1,
-      "published_at": "2026-12-20 01:50 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/international/world-news/trump-administration-escalates-immigration-crackdown-and-fraud-probes-targeting-somali-community-in-minnesota/articleshow/136888174.cms"
-        }
-      ]
-    },
-    {
-      "title": "Ashok Leyland sets up Indonesia subsidiary to expand commercial vehicle business in Southeast Asia",
-      "score": 14.93,
-      "source_count": 1,
-      "published_at": "2026-12-20 01:45 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/ashok-leyland-sets-up-indonesia-subsidiary-to-expand-commercial-vehicle-business-in-southeast-asia-11797729361419.html"
-        }
-      ]
-    },
-    {
-      "title": "OYO-parent PRISM plans to revive large-scale shareholders' gathering with first meeting on May 21, 2027 | Details",
-      "score": 14.91,
-      "source_count": 1,
-      "published_at": "2026-12-20 01:35 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/oyoparent-prism-plans-to-revive-large-scale-shareholders-gathering-with-first-meeting-on-may-21-2027-details-11797729987094.html"
-        }
-      ]
-    },
-    {
-      "title": "US biosimilars law could boost Indian drugmakers, but access remains a challenge",
-      "score": 14.91,
-      "source_count": 1,
-      "published_at": "2026-12-20 01:35 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/us-biosimilars-law-indian-pharma-market-access-challenge-11797588766486.html"
-        }
-      ]
-    },
-    {
-      "title": "Only built the cherry on top': Former employee questions Nadella's 11-member Copilot Cowork team",
-      "score": 14.91,
-      "source_count": 1,
-      "published_at": "2026-12-20 01:34 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/only-built-the-cherry-on-top-former-employee-questions-nadellas-11-member-copilot-cowork-team-11797729770128.html"
-        }
-      ]
-    },
-    {
-      "title": "After Siddhartha Bhaiya, who? His wife shapes Aequitas’s future",
-      "score": 14.9,
-      "source_count": 1,
-      "published_at": "2026-12-20 01:30 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/aequitas-siddhartha-bhaiya-succession-bhavna-jhunjhunwala-11797583440954.html"
-        }
-      ]
-    },
-    {
-      "title": "France protests: 70,000 hit streets, hundreds held",
-      "score": 14.89,
-      "source_count": 1,
-      "published_at": "2026-12-20 01:24 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/international/world-news/france-protests-73000-demonstrate-over-rising-costs-as-police-fire-tear-gas-and-arrest-hundreds/articleshow/136888043.cms"
-        }
-      ]
-    },
-    {
-      "title": "Rescuers battle to recover bodies as Chinakuri mine turns into watery grave",
-      "score": 14.04,
-      "source_count": 1,
-      "published_at": "2026-12-19 17:15 UTC",
+      "title": "Cybercriminals siphon off Rs 92 Cr from Bank of Maharashtra",
+      "score": 29.31,
+      "source_count": 2,
+      "published_at": "2026-12-20 05:44 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "Business Standard",
-          "url": "https://www.business-standard.com/india-news/rescuers-battle-to-recover-bodies-as-chinakuri-mine-turns-into-watery-grave-126121900968_1.html"
+          "url": "https://www.business-standard.com/industry/banking/bcci-state-scheme-accounts-hit-in-92-cr-bank-of-maharashtra-cyber-fraud-126121900978_1.html"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/rs-92-cr-siphoned-off-from-bank-of-maharashtra-by-cybercriminals"
+        }
+      ]
+    },
+    {
+      "title": "Rockets, Drones, And AI: Inside India’s 2026 Unicorn Class",
+      "score": 17.45,
+      "source_count": 1,
+      "published_at": "2026-12-20 03:30 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/rockets-drones-and-ai-inside-indias-2026-unicorn-class/"
+        }
+      ]
+    },
+    {
+      "title": "AI Will Bring Another Golden Age Of Entrepreneurship For India: Kanwal Rekhi",
+      "score": 17.45,
+      "source_count": 1,
+      "published_at": "2026-12-20 03:30 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/with-ai-i-see-a-golden-age-of-entrepreneurship-for-india-kanwal-rekhi/"
+        }
+      ]
+    },
+    {
+      "title": "WhatsApp's Biggest Features of 2026: Scheduled Messages, Guest Calls, AI Tools and More",
+      "score": 16.37,
+      "source_count": 1,
+      "published_at": "2026-12-20 07:30 UTC",
+      "topic": "tech",
+      "sources": [
+        {
+          "name": "Gadgets 360",
+          "url": "https://www.gadgets360.com/apps/features/biggest-whatsapp-features-introduced-in-2026-12474327"
+        }
+      ]
+    },
+    {
+      "title": "108 job rejections,  ₹2 crore debt: How Delhi entrepreneur Gaurav Kawatra built a startup with his daughter's support",
+      "score": 16.33,
+      "source_count": 1,
+      "published_at": "2026-12-20 07:10 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/people/108-job-rejections-2-crore-debt-how-delhi-entrepreneur-gaurav-kawatra-built-a-startup-with-his-daughters-support-11797749516181.html"
+        }
+      ]
+    },
+    {
+      "title": "Former Infosys CEO Vishal Sikka warns AI could hurt IT, BPO sectors, reduce demand for software developers: Here's why",
+      "score": 16.27,
+      "source_count": 1,
+      "published_at": "2026-12-20 06:31 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/former-infosys-ceo-vishal-sikka-warns-ai-could-hurt-it-bpo-sectors-reduce-demand-for-software-developers-heres-why-11797747893300.html"
+        }
+      ]
+    },
+    {
+      "title": "Egypt Defence Min to visit India on Dec 21-22",
+      "score": 16.26,
+      "source_count": 1,
+      "published_at": "2026-12-20 06:31 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/defence/egypts-defence-minister-ashraf-salem-zaher-to-visit-india-on-dec-21-22-to-hold-talks-with-rajnath-singh-on-expanding-military-ties/articleshow/136890827.cms"
+        }
+      ]
+    },
+    {
+      "title": "MSEDCL targets March 2027 launch of ₹10,000 crore IPO to cut debt",
+      "score": 16.26,
+      "source_count": 1,
+      "published_at": "2026-12-20 06:30 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/markets/ipo/msedcl-targets-march-2027-launch-of-10-000-crore-ipo-to-cut-debt-126122000184_1.html"
+        }
+      ]
+    },
+    {
+      "title": "William Grant & Sons sees India among fastest-growing markets globally",
+      "score": 16.21,
+      "source_count": 1,
+      "published_at": "2026-12-20 05:59 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/companies/news/william-grant-sons-bets-on-india-s-growth-sees-ftas-boosting-premium-spirits-demand-126122000149_1.html"
+        }
+      ]
+    },
+    {
+      "title": "Trade deals could add $162 bn to India’s export kitty",
+      "score": 16.19,
+      "source_count": 1,
+      "published_at": "2026-12-20 05:47 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/exports-to-fta-partner-countries-could-grow-by-162-billion-add-90-million-jobs-cii/articleshow/136890280.cms"
         }
       ]
     }
