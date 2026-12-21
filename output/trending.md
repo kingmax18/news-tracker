@@ -1,44 +1,44 @@
 # Daily Trending News Shortlist
-> **Generated on:** December 21, 2026 at 13:37 UTC | **Top Stories:** 10
+> **Generated on:** December 21, 2026 at 22:16 UTC | **Top Stories:** 10
 
 ---
 
-### 1. OpenAI Pauses Experimental AI Model After Agents Hold Virtual Wedding [3 sources]
-- **Topic:** `Business` | **Score:** `48.03` | **Published:** 2026-12-21 11:50 UTC
-- **Coverage:** [BBC News - Business](https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss) • [Inc42](https://inc42.com/buzz/openai-pauses-experimental-ai-model-after-agents-hold-virtual-wedding/) • [Gadgets 360](https://www.gadgets360.com/ai/news/openai-eim1-ai-agents-shut-down-after-agents-go-off-task-for-creative-work-12494443)
+### 1. EFF's new browser extension strips Google and Bing down to Just the Links [2 sources]
+- **Topic:** `Tech` | **Score:** `31.11` | **Published:** 2026-12-21 22:11 UTC
+- **Coverage:** [Gadgets 360](https://www.gadgets360.com/ai/news/eff-launches-just-the-links-extension-to-block-ai-overviews-on-google-bing-12493223) • [Ars Technica](https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/)
 
-### 2. Lymph Labs Raises ₹38 Cr From upGrad To Build AI Platform For Doctors [2 sources]
-- **Topic:** `Startups` | **Score:** `31.88` | **Published:** 2026-12-21 06:27 UTC
-- **Coverage:** [Inc42](https://inc42.com/buzz/lymph-labs-raises-%e2%82%b938-cr-from-upgrad-to-build-ai-platform-for-doctors/) • [YourStory](https://yourstory.com/2026/12/upgrad-invests-rs-38-cr-in-medical-ai-startup-lymph-labs)
+### 2. SpiceJet not shutting down, in talks with investors, Ajay Singh tells staff [2 sources]
+- **Topic:** `Business` | **Score:** `28.76` | **Published:** 2026-12-21 14:02 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/spicejet-not-shutting-down-in-advanced-talks-with-3-investors-chairman-ajay-singh-tells-employees/articleshow/136923041.cms) • [Business Standard](https://www.business-standard.com/companies/news/spicejet-not-shutting-down-in-talks-with-investors-ajay-singh-tells-staff-126122101047_1.html)
 
-### 3. BharatPe gets RBI nod for online, offline payment aggregation [2 sources]
-- **Topic:** `Startups` | **Score:** `29.52` | **Published:** 2026-12-21 12:36 UTC
-- **Coverage:** [Inc42](https://inc42.com/buzz/bharatpe-secures-rbi-approval-for-in-store-and-online-payment-aggregation/) • [YourStory](https://yourstory.com/2026/12/bharatpe-gets-rbi-nod-for-online-offline-payment-aggregation)
+### 3. Stagwell Sells Brands Ads Only Bots Will Read [2 sources]
+- **Topic:** `Marketing And Branding` | **Score:** `28.14` | **Published:** 2026-12-21 08:00 UTC
+- **Coverage:** [ET Brand Equity - Marketing](https://brandequity.economictimes.indiatimes.com/news/marketing/how-brands-read-the-dunesday-room/136901184) • [Adweek](https://www.adweek.com/media/stagwell-agent-ads-brands-advertise-ai-mobian/)
 
-### 4. RBI monitoring NBFCs' gold loan portfolios amid surge in margin calls: FM [2 sources]
-- **Topic:** `Business` | **Score:** `29.48` | **Published:** 2026-12-21 12:16 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/economy/policy/rbi-to-keep-gold-loan-rules-unchanged-monitors-nbfcs-amid-gold-price-decline-sitharaman/articleshow/136921842.cms) • [Business Standard](https://www.business-standard.com/finance/news/rbi-monitoring-nbfcs-gold-loan-portfolios-amid-surge-in-margin-calls-fm-126122100866_1.html)
+### 4. Redmi Note 17 Aura India Launch Confirmed as New Microsites Tease Design and Availability Details [1 source]
+- **Topic:** `Tech` | **Score:** `16.5` | **Published:** 2026-12-21 07:55 UTC
+- **Coverage:** [Gadgets 360](https://www.gadgets360.com/mobiles/news/redmi-note-17-aura-india-launch-confirmed-design-specifications-features-12493246)
 
-### 5. Rs 92.5 crore siphoned off from Bank of Maharashtra in a cyberattack [2 sources]
-- **Topic:** `Startups` | **Score:** `28.93` | **Published:** 2026-12-21 06:59 UTC
-- **Coverage:** [Inc42](https://inc42.com/buzz/now-bank-of-maharashtra-hit-by-a-cybersecurity-breach-begins-assessment/) • [MediaNama](https://www.medianama.com/2026/12/223-bank-of-maharashtra-cyberattack/)
+### 5. Truecaller forays into agentic voice AI with TaskGenie acquisition [1 source]
+- **Topic:** `Tech` | **Score:** `16.49` | **Published:** 2026-12-21 07:45 UTC
+- **Coverage:** [MediaNama](https://www.medianama.com/2026/12/223-truecaller-taskgenie-acquisition/)
 
-### 6. Lava Shark 3 5G Launched in India With Vayu AI, 6,000mAh Battery: Price, Features [1 source]
-- **Topic:** `Tech` | **Score:** `19.11` | **Published:** 2026-12-21 09:54 UTC
-- **Coverage:** [Gadgets 360](https://www.gadgets360.com/mobiles/news/lava-shark-3-5g-price-india-launch-availability-specifications-features-12493454)
+### 6. US Congress passes AI chip export restrictions in wake of Nvidia scandal [1 source]
+- **Topic:** `Business` | **Score:** `16.44` | **Published:** 2026-12-21 21:43 UTC
+- **Coverage:** [BBC News - Business](https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss)
 
-### 7. Indian IT in 2026: AI revenue rises, but growth remains sluggish [1 source]
-- **Topic:** `Startups` | **Score:** `18.63` | **Published:** 2026-12-21 05:13 UTC
-- **Coverage:** [YourStory](https://yourstory.com/2026/12/indian-it-adapts-to-ai-reset)
+### 7. When AI can outthink us, what still makes humans special? [1 source]
+- **Topic:** `Tech` | **Score:** `16.38` | **Published:** 2026-12-21 21:08 UTC
+- **Coverage:** [Ars Technica](https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/)
 
-### 8. Sony Teases New TWS Earbuds for India, Launch Set for January 7 [1 source]
-- **Topic:** `Tech` | **Score:** `17.73` | **Published:** 2026-12-21 11:00 UTC
-- **Coverage:** [Gadgets 360](https://www.gadgets360.com/audio/news/sony-tws-earbuds-india-launch-date-expectations-12494133)
+### 8. Microsoft boss calls out 'ever-increasing tax' created by new AI models [1 source]
+- **Topic:** `Business` | **Score:** `16.34` | **Published:** 2026-12-21 20:46 UTC
+- **Coverage:** [BBC News - Business](https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss)
 
-### 9. Infinix InBook Air i3 Launched in India With 13th Gen Intel Core i3 Processor, 14-Inch Display: Price, Specifications [1 source]
-- **Topic:** `Tech` | **Score:** `17.61` | **Published:** 2026-12-21 09:54 UTC
-- **Coverage:** [Gadgets 360](https://www.gadgets360.com/laptops/news/infinix-inbook-air-i3-price-in-india-launch-specifications-features-12493566)
+### 9. Robots build solar farms as US solar power growth faces labor shortage [1 source]
+- **Topic:** `Tech` | **Score:** `16.31` | **Published:** 2026-12-21 20:29 UTC
+- **Coverage:** [Ars Technica](https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/)
 
-### 10. Oppo Reno 17 Series India Launch Date Seemingly Confirmed as Firm Reveals Pre-Reservation Offers and Benefits [1 source]
-- **Topic:** `Tech` | **Score:** `17.48` | **Published:** 2026-12-21 08:37 UTC
-- **Coverage:** [Gadgets 360](https://www.gadgets360.com/mobiles/news/oppo-reno-17-series-india-launch-date-confirmed-pre-reservations-benefits-offers-specifications-features-12493421)
+### 10. Samriddhi 2026: Policymakers to deliberate on UP's next growth phase [1 source]
+- **Topic:** `Business` | **Score:** `16.2` | **Published:** 2026-12-21 19:24 UTC
+- **Coverage:** [Business Standard](https://www.business-standard.com/economy/uttar-pradesh/samriddhi-2026-policymakers-to-deliberate-on-up-s-next-growth-phase-126122200010_1.html)
