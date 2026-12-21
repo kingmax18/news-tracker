@@ -1,44 +1,44 @@
 # Daily Trending News Shortlist
-> **Generated on:** December 21, 2026 at 03:45 UTC | **Top Stories:** 10
+> **Generated on:** December 21, 2026 at 13:37 UTC | **Top Stories:** 10
 
 ---
 
-### 1. Anil Agarwal bets big on Bihar, from minerals to IPL [2 sources]
-- **Topic:** `Business` | **Score:** `28.35` | **Published:** 2026-12-20 15:31 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/vedantas-anil-agarwal-plans-rs-1-lakh-crore-bihar-investment-eyes-ipl-team-for-the-state-and-critical-mineral-mining/articleshow/136895477.cms) • [Livemint - Companies & Markets](https://www.livemint.com/companies/news/vedanta-plans-rs-1-lakh-crore-investment-in-bihar-eyes-manufacturing-facility-and-critical-mineral-reserves-11797778553636.html)
+### 1. OpenAI Pauses Experimental AI Model After Agents Hold Virtual Wedding [3 sources]
+- **Topic:** `Business` | **Score:** `48.03` | **Published:** 2026-12-21 11:50 UTC
+- **Coverage:** [BBC News - Business](https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss) • [Inc42](https://inc42.com/buzz/openai-pauses-experimental-ai-model-after-agents-hold-virtual-wedding/) • [Gadgets 360](https://www.gadgets360.com/ai/news/openai-eim1-ai-agents-shut-down-after-agents-go-off-task-for-creative-work-12494443)
 
-### 2. Investors chase India’s AI startups as funding and valuations soar [1 source]
-- **Topic:** `Business` | **Score:** `19.47` | **Published:** 2026-12-21 03:30 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/start-ups/investors-chase-india-s-ai-startups-as-funding-and-valuations-soar-11797319539581.html)
+### 2. Lymph Labs Raises ₹38 Cr From upGrad To Build AI Platform For Doctors [2 sources]
+- **Topic:** `Startups` | **Score:** `31.88` | **Published:** 2026-12-21 06:27 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/lymph-labs-raises-%e2%82%b938-cr-from-upgrad-to-build-ai-platform-for-doctors/) • [YourStory](https://yourstory.com/2026/12/upgrad-invests-rs-38-cr-in-medical-ai-startup-lymph-labs)
 
-### 3. Ferrero deepens India play as it looks to expand its global brand portfolio [1 source]
-- **Topic:** `Marketing And Branding` | **Score:** `17.92` | **Published:** 2026-12-21 02:57 UTC
-- **Coverage:** [ET Brand Equity - Marketing](https://brandequity.economictimes.indiatimes.com/news/marketing/ferrero-deepens-india-play-as-it-looks-to-expand-its-global-brand-portfolio/136901976)
+### 3. BharatPe gets RBI nod for online, offline payment aggregation [2 sources]
+- **Topic:** `Startups` | **Score:** `29.52` | **Published:** 2026-12-21 12:36 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/bharatpe-secures-rbi-approval-for-in-store-and-online-payment-aggregation/) • [YourStory](https://yourstory.com/2026/12/bharatpe-gets-rbi-nod-for-online-offline-payment-aggregation)
 
-### 4. AI push threatens $2.2 billion in IT revenue [1 source]
-- **Topic:** `Business` | **Score:** `17.66` | **Published:** 2026-12-21 00:30 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-push-by-banks-threatens-up-to-2-2-billion-in-indian-it-services-revenue/articleshow/136898415.cms)
+### 4. RBI monitoring NBFCs' gold loan portfolios amid surge in margin calls: FM [2 sources]
+- **Topic:** `Business` | **Score:** `29.48` | **Published:** 2026-12-21 12:16 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/economy/policy/rbi-to-keep-gold-loan-rules-unchanged-monitors-nbfcs-amid-gold-price-decline-sitharaman/articleshow/136921842.cms) • [Business Standard](https://www.business-standard.com/finance/news/rbi-monitoring-nbfcs-gold-loan-portfolios-amid-surge-in-margin-calls-fm-126122100866_1.html)
 
-### 5. Google Pixel 11a to Launch With a New Tensor Chipset and Brighter Display, Leaked Promotional Poster Reveals [1 source]
-- **Topic:** `Tech` | **Score:** `16.44` | **Published:** 2026-12-21 03:12 UTC
-- **Coverage:** [Gadgets 360](https://www.gadgets360.com/mobiles/news/google-pixel-11a-chipset-display-design-colourway-leaked-specifications-features-12492207)
+### 5. Rs 92.5 crore siphoned off from Bank of Maharashtra in a cyberattack [2 sources]
+- **Topic:** `Startups` | **Score:** `28.93` | **Published:** 2026-12-21 06:59 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/now-bank-of-maharashtra-hit-by-a-cybersecurity-breach-begins-assessment/) • [MediaNama](https://www.medianama.com/2026/12/223-bank-of-maharashtra-cyberattack/)
 
-### 6. India’s Gen Z hustle for a second paycheck [1 source]
-- **Topic:** `Business` | **Score:** `16.43` | **Published:** 2026-12-21 03:06 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/india/indias-gen-z-hustle-for-a-second-paycheck-in-booming-economy/articleshow/136908613.cms)
+### 6. Lava Shark 3 5G Launched in India With Vayu AI, 6,000mAh Battery: Price, Features [1 source]
+- **Topic:** `Tech` | **Score:** `19.11` | **Published:** 2026-12-21 09:54 UTC
+- **Coverage:** [Gadgets 360](https://www.gadgets360.com/mobiles/news/lava-shark-3-5g-price-india-launch-availability-specifications-features-12493454)
 
-### 7. India's $68 billion M&A surge sets stage for stronger dealmaking in 2027 [1 source]
-- **Topic:** `Business` | **Score:** `16.42` | **Published:** 2026-12-21 03:01 UTC
-- **Coverage:** [Business Standard](https://www.business-standard.com/economy/news/india-s-68-billion-m-a-surge-sets-stage-for-stronger-dealmaking-in-2027-126122100075_1.html)
+### 7. Indian IT in 2026: AI revenue rises, but growth remains sluggish [1 source]
+- **Topic:** `Startups` | **Score:** `18.63` | **Published:** 2026-12-21 05:13 UTC
+- **Coverage:** [YourStory](https://yourstory.com/2026/12/indian-it-adapts-to-ai-reset)
 
-### 8. SpaceX's Starship launch aborted after fuel leak [1 source]
-- **Topic:** `Business` | **Score:** `16.36` | **Published:** 2026-12-21 02:24 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/international/world-news/spacexs-starship-launch-aborted-after-fuel-leak-fresh-attempt-on-monday/articleshow/136908373.cms)
+### 8. Sony Teases New TWS Earbuds for India, Launch Set for January 7 [1 source]
+- **Topic:** `Tech` | **Score:** `17.73` | **Published:** 2026-12-21 11:00 UTC
+- **Coverage:** [Gadgets 360](https://www.gadgets360.com/audio/news/sony-tws-earbuds-india-launch-date-expectations-12494133)
 
-### 9. AMNS India targets up to 30% share in automotive steel market by 2030 [1 source]
-- **Topic:** `Business` | **Score:** `16.33` | **Published:** 2026-12-21 02:04 UTC
-- **Coverage:** [Business Standard](https://www.business-standard.com/companies/news/amns-india-targets-up-to-30-share-in-automotive-steel-market-by-2030-126122100046_1.html)
+### 9. Infinix InBook Air i3 Launched in India With 13th Gen Intel Core i3 Processor, 14-Inch Display: Price, Specifications [1 source]
+- **Topic:** `Tech` | **Score:** `17.61` | **Published:** 2026-12-21 09:54 UTC
+- **Coverage:** [Gadgets 360](https://www.gadgets360.com/laptops/news/infinix-inbook-air-i3-price-in-india-launch-specifications-features-12493566)
 
-### 10. OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry [1 source]
-- **Topic:** `Tech` | **Score:** `16.32` | **Published:** 2026-12-21 02:03 UTC
-- **Coverage:** [The Verge](https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift)
+### 10. Oppo Reno 17 Series India Launch Date Seemingly Confirmed as Firm Reveals Pre-Reservation Offers and Benefits [1 source]
+- **Topic:** `Tech` | **Score:** `17.48` | **Published:** 2026-12-21 08:37 UTC
+- **Coverage:** [Gadgets 360](https://www.gadgets360.com/mobiles/news/oppo-reno-17-series-india-launch-date-confirmed-pre-reservations-benefits-offers-specifications-features-12493421)
