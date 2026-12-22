@@ -1,174 +1,162 @@
 {
-  "generated_at": "2026-12-22 13:00:31 UTC",
+  "generated_at": "2026-12-22 20:36:30 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "Traya raises  ₹500 crore from Verlinvest at  ₹3,200 crore valuation",
-      "score": 47.58,
+      "title": "MeitY summons Meta officials over content takedowns on Facebook, Instagram",
+      "score": 45.89,
       "source_count": 3,
-      "published_at": "2026-12-22 06:55 UTC",
+      "published_at": "2026-12-22 12:41 UTC",
       "topic": "business",
       "sources": [
         {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/traya-raises-rs-500-crore-verlinvest-at-rs-3200-crore-valuation-11797910940298.html"
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/meta-summoned-by-indian-government-over-facebook-and-instagram-post-takedowns/articleshow/136949417.cms"
         },
         {
           "name": "Inc42",
-          "url": "https://inc42.com/buzz/update-exclusive-traya-raises-%e2%82%b9500-cr-from-verlinvest/"
+          "url": "https://inc42.com/buzz/centre-summons-meta-officials-over-content-takedown/"
         },
         {
           "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/hair-health-startup-traya-raises-rs-500-cr-from-verlinvest"
+          "url": "https://yourstory.com/2026/12/meity-summons-meta-over-facebook-instagram-post-takedowns"
         }
       ]
     },
     {
-      "title": "Acko files draft papers for IPO with Rs 1,250 Cr fresh issue",
-      "score": 46.68,
-      "source_count": 3,
-      "published_at": "2026-12-22 12:42 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/acko-files-papers-for-2-700-3-000-cr-ipo-amazon-lightspeed-to-exit-part-126122200578_1.html"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/acko-files-draft-papers-for-ipo-with-rs-1250-crore-fresh-issue"
-        },
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/amazon-backed-acko-files-drhp-for-%e2%82%b91250-cr-fresh-issue/"
-        }
-      ]
-    },
-    {
-      "title": "Triton raises ₹275 crore for second fund backing B2B technology startups",
-      "score": 46.44,
-      "source_count": 3,
-      "published_at": "2026-12-22 10:23 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/triton-investment-advisors-fund-ii-final-close-rs-275-crore-b2b-technology-startups-126122200728_1.html"
-        },
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/triton-investment-advisors-closes-second-fund-at-%e2%82%b9275-cr/"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/triton-investment-advisors-closes-fund-ii-at-rs-275-crore"
-        }
-      ]
-    },
-    {
-      "title": "Metafin Nets ₹150 Cr From Lightrock To Expand Rural Solar Financing",
-      "score": 30.96,
-      "source_count": 2,
-      "published_at": "2026-12-22 11:27 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/metafin-nets-%e2%82%b9150-cr-from-lightrock-to-expand-rural-solar-financing/"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/solar-financing-platform-metafin-raises-rs-150-cr-funding-round-led-lightrock"
-        }
-      ]
-    },
-    {
-      "title": "Scaler plans ₹3,000 crore investment to build AI education ecosystem",
-      "score": 30.85,
-      "source_count": 2,
-      "published_at": "2026-12-22 10:24 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/scaler-rs-3000-crore-investment-ai-education-ecosystem-bengaluru-campus-126122200731_1.html"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/scaler-to-invest-rs-3000-cr-over-30-years-ai-education-research"
-        }
-      ]
-    },
-    {
-      "title": "Bergner India raises Rs 250 Cr from A91 Partners",
+      "title": "Wow! Momo takes on McD’s, KFC with Drip Burger",
       "score": 30.7,
       "source_count": 2,
-      "published_at": "2026-12-22 08:58 UTC",
-      "topic": "startups",
+      "published_at": "2026-12-22 16:31 UTC",
+      "topic": "business",
       "sources": [
         {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/a91-partners-invests-%e2%82%b9250-cr-in-bergner-india/"
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/industry/cons-products/food/wow-momo-foods-enters-burger-market-with-a-new-chain-drip-burger-to-compete-with-mcdonalds-kfc/articleshow/136948271.cms"
         },
         {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/bergner-india-raises-rs-250-crore-from-a91-partners"
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/wow-momo-enters-indias-burger-market-with-drip-burger-mulls-50-crore-investment-to-take-on-mcdonalds-burger-king-11797955530058.html"
         }
       ]
     },
     {
-      "title": "UPI Frauds Cross FY26 Tally In Eight Months Of FY27",
-      "score": 29.56,
+      "title": "Xbox service is ‘back to normal’ after this morning’s outage",
+      "score": 29.51,
       "source_count": 2,
-      "published_at": "2026-12-22 12:22 UTC",
-      "topic": "startups",
+      "published_at": "2026-12-22 19:33 UTC",
+      "topic": "business",
       "sources": [
         {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/upi-frauds-cross-fy26-tally-in-eight-months-of-fy27/"
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/world/us/xbox-outage-today-is-xbox-live-down-players-report-account-access-problems-sign-in-failures-and-games-not-launching-latest-xbox-server-status-and-updates/articleshow/136951187.cms"
         },
         {
-          "name": "MediaNama",
-          "url": "https://www.medianama.com/2026/12/223-upi-frauds-rs-1701-crore-2026/"
+          "name": "The Verge",
+          "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues"
         }
       ]
     },
     {
-      "title": "​McDonald’s India rolls out new Christmas campaign",
-      "score": 17.89,
+      "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
+      "score": 29.51,
+      "source_count": 2,
+      "published_at": "2026-12-22 19:30 UTC",
+      "topic": "tech",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/"
+        }
+      ]
+    },
+    {
+      "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+      "score": 29.2,
+      "source_count": 2,
+      "published_at": "2026-12-22 16:33 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/world/money/trump-accounts-for-children-born-before-2025-can-older-kids-still-get-1000-two-spacex-shares-and-michael-dells-250-donation/articleshow/136952381.cms"
+        },
+        {
+          "name": "BBC News - Business",
+          "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "FTC sues Roblox for allegedly misleading parents about child safety",
+      "score": 29.07,
+      "source_count": 2,
+      "published_at": "2026-12-22 15:19 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "BBC News - Business",
+          "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit"
+        }
+      ]
+    },
+    {
+      "title": "Can India’s Deeptech Startups Turn Innovation Into Revenue In 2027?",
+      "score": 17.4,
       "source_count": 1,
-      "published_at": "2026-12-22 11:55 UTC",
+      "published_at": "2026-12-22 14:50 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/features/can-indias-deeptech-startups-turn-innovation-into-revenue-in-2027/"
+        }
+      ]
+    },
+    {
+      "title": "How P&G’s new brand operating system scales marketing with agentic AI",
+      "score": 17.21,
+      "source_count": 1,
+      "published_at": "2026-12-22 13:00 UTC",
       "topic": "marketing_and_branding",
       "sources": [
         {
-          "name": "ET Brand Equity - Advertising",
-          "url": "https://brandequity.economictimes.indiatimes.com/news/research/advertising/mcdonalds-india-rolls-out-new-christmas-campaign/136949377"
+          "name": "Marketing Dive",
+          "url": "https://www.marketingdive.com/news/how-pgs-new-brand-operating-system-scales-marketing-with-agentic-ai/877255/"
         }
       ]
     },
     {
-      "title": "Dyson V8 Cyclone Cordless Vacuum Cleaner Launched in India With Swappable Battery: Price, Features",
-      "score": 17.68,
+      "title": "Airtel Virtual IPTV Service Launched in India With Live TV, OTT Access on Android Smart TVs: Plans",
+      "score": 16.74,
       "source_count": 1,
-      "published_at": "2026-12-22 09:56 UTC",
+      "published_at": "2026-12-22 08:31 UTC",
       "topic": "tech",
       "sources": [
         {
           "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/smart-home/news/dyson-v8-cyclone-cordless-vacuum-cleaner-price-india-launch-availability-features-12498578"
+          "url": "https://www.gadgets360.com/internet/news/airtel-virtual-iptv-service-india-live-tv-ott-benefits-price-plans-12498255"
         }
       ]
     },
     {
-      "title": "Redmi Note 17 Aura Edition India Launch Date Announced; Design Revealed",
-      "score": 17.54,
+      "title": "The Physical AI Frontier: How Hubballi-based Physics Motors Is Building the Core Hardware for India’s Robotics Revolution",
+      "score": 16.64,
       "source_count": 1,
-      "published_at": "2026-12-22 08:37 UTC",
-      "topic": "tech",
+      "published_at": "2026-12-22 07:32 UTC",
+      "topic": "startups",
       "sources": [
         {
-          "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/mobiles/news/redmi-note-17-aura-edition-india-launch-date-design-amazon-12498340"
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/ai-frontier-hubballi-physics-motors-robotics-revolution"
         }
       ]
     }

@@ -1,44 +1,44 @@
 # Daily Trending News Shortlist
-> **Generated on:** December 22, 2026 at 13:00 UTC | **Top Stories:** 10
+> **Generated on:** December 22, 2026 at 20:36 UTC | **Top Stories:** 10
 
 ---
 
-### 1. Traya raises  ₹500 crore from Verlinvest at  ₹3,200 crore valuation [3 sources]
-- **Topic:** `Business` | **Score:** `47.58` | **Published:** 2026-12-22 06:55 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/traya-raises-rs-500-crore-verlinvest-at-rs-3200-crore-valuation-11797910940298.html) • [Inc42](https://inc42.com/buzz/update-exclusive-traya-raises-%e2%82%b9500-cr-from-verlinvest/) • [YourStory](https://yourstory.com/2026/12/hair-health-startup-traya-raises-rs-500-cr-from-verlinvest)
+### 1. MeitY summons Meta officials over content takedowns on Facebook, Instagram [3 sources]
+- **Topic:** `Business` | **Score:** `45.89` | **Published:** 2026-12-22 12:41 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/company/corporate-trends/meta-summoned-by-indian-government-over-facebook-and-instagram-post-takedowns/articleshow/136949417.cms) • [Inc42](https://inc42.com/buzz/centre-summons-meta-officials-over-content-takedown/) • [YourStory](https://yourstory.com/2026/12/meity-summons-meta-over-facebook-instagram-post-takedowns)
 
-### 2. Acko files draft papers for IPO with Rs 1,250 Cr fresh issue [3 sources]
-- **Topic:** `Business` | **Score:** `46.68` | **Published:** 2026-12-22 12:42 UTC
-- **Coverage:** [Business Standard](https://www.business-standard.com/companies/news/acko-files-papers-for-2-700-3-000-cr-ipo-amazon-lightspeed-to-exit-part-126122200578_1.html) • [YourStory](https://yourstory.com/2026/12/acko-files-draft-papers-for-ipo-with-rs-1250-crore-fresh-issue) • [Inc42](https://inc42.com/buzz/amazon-backed-acko-files-drhp-for-%e2%82%b91250-cr-fresh-issue/)
+### 2. Wow! Momo takes on McD’s, KFC with Drip Burger [2 sources]
+- **Topic:** `Business` | **Score:** `30.7` | **Published:** 2026-12-22 16:31 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/cons-products/food/wow-momo-foods-enters-burger-market-with-a-new-chain-drip-burger-to-compete-with-mcdonalds-kfc/articleshow/136948271.cms) • [Livemint - Companies & Markets](https://www.livemint.com/companies/wow-momo-enters-indias-burger-market-with-drip-burger-mulls-50-crore-investment-to-take-on-mcdonalds-burger-king-11797955530058.html)
 
-### 3. Triton raises ₹275 crore for second fund backing B2B technology startups [3 sources]
-- **Topic:** `Business` | **Score:** `46.44` | **Published:** 2026-12-22 10:23 UTC
-- **Coverage:** [Business Standard](https://www.business-standard.com/companies/news/triton-investment-advisors-fund-ii-final-close-rs-275-crore-b2b-technology-startups-126122200728_1.html) • [Inc42](https://inc42.com/buzz/triton-investment-advisors-closes-second-fund-at-%e2%82%b9275-cr/) • [YourStory](https://yourstory.com/2026/12/triton-investment-advisors-closes-fund-ii-at-rs-275-crore)
+### 3. Xbox service is ‘back to normal’ after this morning’s outage [2 sources]
+- **Topic:** `Business` | **Score:** `29.51` | **Published:** 2026-12-22 19:33 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/world/us/xbox-outage-today-is-xbox-live-down-players-report-account-access-problems-sign-in-failures-and-games-not-launching-latest-xbox-server-status-and-updates/articleshow/136951187.cms) • [The Verge](https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues)
 
-### 4. Metafin Nets ₹150 Cr From Lightrock To Expand Rural Solar Financing [2 sources]
-- **Topic:** `Startups` | **Score:** `30.96` | **Published:** 2026-12-22 11:27 UTC
-- **Coverage:** [Inc42](https://inc42.com/buzz/metafin-nets-%e2%82%b9150-cr-from-lightrock-to-expand-rural-solar-financing/) • [YourStory](https://yourstory.com/2026/12/solar-financing-platform-metafin-raises-rs-150-cr-funding-round-led-lightrock)
+### 4. Hyrule comes to life in the first Legend of Zelda movie trailer [2 sources]
+- **Topic:** `Tech` | **Score:** `29.51` | **Published:** 2026-12-22 19:30 UTC
+- **Coverage:** [The Verge](https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer) • [Ars Technica](https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/)
 
-### 5. Scaler plans ₹3,000 crore investment to build AI education ecosystem [2 sources]
-- **Topic:** `Business` | **Score:** `30.85` | **Published:** 2026-12-22 10:24 UTC
-- **Coverage:** [Business Standard](https://www.business-standard.com/companies/news/scaler-rs-3000-crore-investment-ai-education-ecosystem-bengaluru-campus-126122200731_1.html) • [YourStory](https://yourstory.com/2026/12/scaler-to-invest-rs-3000-cr-over-30-years-ai-education-research)
+### 5. Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids [2 sources]
+- **Topic:** `Business` | **Score:** `29.2` | **Published:** 2026-12-22 16:33 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/world/money/trump-accounts-for-children-born-before-2025-can-older-kids-still-get-1000-two-spacex-shares-and-michael-dells-250-donation/articleshow/136952381.cms) • [BBC News - Business](https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss)
 
-### 6. Bergner India raises Rs 250 Cr from A91 Partners [2 sources]
-- **Topic:** `Startups` | **Score:** `30.7` | **Published:** 2026-12-22 08:58 UTC
-- **Coverage:** [Inc42](https://inc42.com/buzz/a91-partners-invests-%e2%82%b9250-cr-in-bergner-india/) • [YourStory](https://yourstory.com/2026/12/bergner-india-raises-rs-250-crore-from-a91-partners)
+### 6. FTC sues Roblox for allegedly misleading parents about child safety [2 sources]
+- **Topic:** `Business` | **Score:** `29.07` | **Published:** 2026-12-22 15:19 UTC
+- **Coverage:** [BBC News - Business](https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss) • [The Verge](https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit)
 
-### 7. UPI Frauds Cross FY26 Tally In Eight Months Of FY27 [2 sources]
-- **Topic:** `Startups` | **Score:** `29.56` | **Published:** 2026-12-22 12:22 UTC
-- **Coverage:** [Inc42](https://inc42.com/buzz/upi-frauds-cross-fy26-tally-in-eight-months-of-fy27/) • [MediaNama](https://www.medianama.com/2026/12/223-upi-frauds-rs-1701-crore-2026/)
+### 7. Can India’s Deeptech Startups Turn Innovation Into Revenue In 2027? [1 source]
+- **Topic:** `Startups` | **Score:** `17.4` | **Published:** 2026-12-22 14:50 UTC
+- **Coverage:** [Inc42](https://inc42.com/features/can-indias-deeptech-startups-turn-innovation-into-revenue-in-2027/)
 
-### 8. ​McDonald’s India rolls out new Christmas campaign [1 source]
-- **Topic:** `Marketing And Branding` | **Score:** `17.89` | **Published:** 2026-12-22 11:55 UTC
-- **Coverage:** [ET Brand Equity - Advertising](https://brandequity.economictimes.indiatimes.com/news/research/advertising/mcdonalds-india-rolls-out-new-christmas-campaign/136949377)
+### 8. How P&G’s new brand operating system scales marketing with agentic AI [1 source]
+- **Topic:** `Marketing And Branding` | **Score:** `17.21` | **Published:** 2026-12-22 13:00 UTC
+- **Coverage:** [Marketing Dive](https://www.marketingdive.com/news/how-pgs-new-brand-operating-system-scales-marketing-with-agentic-ai/877255/)
 
-### 9. Dyson V8 Cyclone Cordless Vacuum Cleaner Launched in India With Swappable Battery: Price, Features [1 source]
-- **Topic:** `Tech` | **Score:** `17.68` | **Published:** 2026-12-22 09:56 UTC
-- **Coverage:** [Gadgets 360](https://www.gadgets360.com/smart-home/news/dyson-v8-cyclone-cordless-vacuum-cleaner-price-india-launch-availability-features-12498578)
+### 9. Airtel Virtual IPTV Service Launched in India With Live TV, OTT Access on Android Smart TVs: Plans [1 source]
+- **Topic:** `Tech` | **Score:** `16.74` | **Published:** 2026-12-22 08:31 UTC
+- **Coverage:** [Gadgets 360](https://www.gadgets360.com/internet/news/airtel-virtual-iptv-service-india-live-tv-ott-benefits-price-plans-12498255)
 
-### 10. Redmi Note 17 Aura Edition India Launch Date Announced; Design Revealed [1 source]
-- **Topic:** `Tech` | **Score:** `17.54` | **Published:** 2026-12-22 08:37 UTC
-- **Coverage:** [Gadgets 360](https://www.gadgets360.com/mobiles/news/redmi-note-17-aura-edition-india-launch-date-design-amazon-12498340)
+### 10. The Physical AI Frontier: How Hubballi-based Physics Motors Is Building the Core Hardware for India’s Robotics Revolution [1 source]
+- **Topic:** `Startups` | **Score:** `16.64` | **Published:** 2026-12-22 07:32 UTC
+- **Coverage:** [YourStory](https://yourstory.com/2026/12/ai-frontier-hubballi-physics-motors-robotics-revolution)
