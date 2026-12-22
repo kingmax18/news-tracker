@@ -1,44 +1,44 @@
 # Daily Trending News Shortlist
-> **Generated on:** December 21, 2026 at 22:16 UTC | **Top Stories:** 10
+> **Generated on:** December 22, 2026 at 04:27 UTC | **Top Stories:** 10
 
 ---
 
-### 1. EFF's new browser extension strips Google and Bing down to Just the Links [2 sources]
-- **Topic:** `Tech` | **Score:** `31.11` | **Published:** 2026-12-21 22:11 UTC
-- **Coverage:** [Gadgets 360](https://www.gadgets360.com/ai/news/eff-launches-just-the-links-extension-to-block-ai-overviews-on-google-bing-12493223) • [Ars Technica](https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/)
+### 1. Battery Smart files draft papers with SEBI for Rs 1,650 cr IPO [2 sources]
+- **Topic:** `Business` | **Score:** `29.57` | **Published:** 2026-12-22 03:54 UTC
+- **Coverage:** [Business Standard](https://www.business-standard.com/companies/news/acko-files-draft-papers-for-1-250-crore-ipo-plans-fresh-share-issue-126122200076_1.html) • [MediaNama](https://www.medianama.com/2026/12/223-battery-smart-sebi-1650-cr-ipo/)
 
-### 2. SpiceJet not shutting down, in talks with investors, Ajay Singh tells staff [2 sources]
-- **Topic:** `Business` | **Score:** `28.76` | **Published:** 2026-12-21 14:02 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/spicejet-not-shutting-down-in-advanced-talks-with-3-investors-chairman-ajay-singh-tells-employees/articleshow/136923041.cms) • [Business Standard](https://www.business-standard.com/companies/news/spicejet-not-shutting-down-in-talks-with-investors-ajay-singh-tells-staff-126122101047_1.html)
+### 2. India builds Western trade bloc to counter China [1 source]
+- **Topic:** `Business` | **Score:** `16.41` | **Published:** 2026-12-22 03:33 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/economy/foreign-trade/india-trade-deals-g7-five-eyes-western-countries-us-eu-canada-china-economic-dominance-modi-trade-strategy/articleshow/136937660.cms)
 
-### 3. Stagwell Sells Brands Ads Only Bots Will Read [2 sources]
-- **Topic:** `Marketing And Branding` | **Score:** `28.14` | **Published:** 2026-12-21 08:00 UTC
-- **Coverage:** [ET Brand Equity - Marketing](https://brandequity.economictimes.indiatimes.com/news/marketing/how-brands-read-the-dunesday-room/136901184) • [Adweek](https://www.adweek.com/media/stagwell-agent-ads-brands-advertise-ai-mobian/)
+### 3. IndiGo Ventures makes undisclosed investment in NuPlay AI, to develop AI-led solutions for customer service [1 source]
+- **Topic:** `Business` | **Score:** `16.39` | **Published:** 2026-12-22 03:26 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/indigo-ventures-makes-undisclosed-investment-in-nuplay-ai-to-develop-ai-led-solutions-for-customer-service-11797909385650.html)
 
-### 4. Redmi Note 17 Aura India Launch Confirmed as New Microsites Tease Design and Availability Details [1 source]
-- **Topic:** `Tech` | **Score:** `16.5` | **Published:** 2026-12-21 07:55 UTC
-- **Coverage:** [Gadgets 360](https://www.gadgets360.com/mobiles/news/redmi-note-17-aura-india-launch-confirmed-design-specifications-features-12493246)
+### 4. Runways, evolving tastes and new drinking occasions: How Pernod Ricard is shaping its brand playbook [1 source]
+- **Topic:** `Marketing And Branding` | **Score:** `16.37` | **Published:** 2026-12-22 03:11 UTC
+- **Coverage:** [ET Brand Equity - Marketing](https://brandequity.economictimes.indiatimes.com/news/marketing/runways-evolving-tastes-and-new-drinking-occasions-how-pernod-ricard-is-shaping-its-brand-playbook/136937395)
 
-### 5. Truecaller forays into agentic voice AI with TaskGenie acquisition [1 source]
-- **Topic:** `Tech` | **Score:** `16.49` | **Published:** 2026-12-21 07:45 UTC
-- **Coverage:** [MediaNama](https://www.medianama.com/2026/12/223-truecaller-taskgenie-acquisition/)
+### 5. Oppo A7 Ultra to Launch This Week With a Massive 12,000mAh Battery, ‘Ultra’ Drop-Resistant Glass [1 source]
+- **Topic:** `Tech` | **Score:** `16.37` | **Published:** 2026-12-22 03:14 UTC
+- **Coverage:** [Gadgets 360](https://www.gadgets360.com/mobiles/news/oppo-a7-ultra-launch-date-announced-battery-durability-colour-options-specifications-features-12497068)
 
-### 6. US Congress passes AI chip export restrictions in wake of Nvidia scandal [1 source]
-- **Topic:** `Business` | **Score:** `16.44` | **Published:** 2026-12-21 21:43 UTC
-- **Coverage:** [BBC News - Business](https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss)
+### 6. India’s cross-border deal activity set to gain momentum in 2027 [1 source]
+- **Topic:** `Business` | **Score:** `16.3` | **Published:** 2026-12-22 02:30 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/indias-cross-border-deal-activity-set-to-gain-momentum-in-2027-11797308389620.html)
 
-### 7. When AI can outthink us, what still makes humans special? [1 source]
-- **Topic:** `Tech` | **Score:** `16.38` | **Published:** 2026-12-21 21:08 UTC
-- **Coverage:** [Ars Technica](https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/)
+### 7. AI’s 2027 Frontier: Security, Robotics, And The Race To Lower Cost [1 source]
+- **Topic:** `Startups` | **Score:** `16.3` | **Published:** 2026-12-22 02:31 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/indian-ais-2027-frontier-flash-ai-to-shut-down-more/)
 
-### 8. Microsoft boss calls out 'ever-increasing tax' created by new AI models [1 source]
-- **Topic:** `Business` | **Score:** `16.34` | **Published:** 2026-12-21 20:46 UTC
-- **Coverage:** [BBC News - Business](https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss)
+### 8. Why corporate India's CSR is the missing piece in India's deep tech story [1 source]
+- **Topic:** `Startups` | **Score:** `16.24` | **Published:** 2026-12-22 02:00 UTC
+- **Coverage:** [YourStory](https://yourstory.com/2026/10/india-deep-tech-startups-funding-gap-scaling-yourstory-report)
 
-### 9. Robots build solar farms as US solar power growth faces labor shortage [1 source]
-- **Topic:** `Tech` | **Score:** `16.31` | **Published:** 2026-12-21 20:29 UTC
-- **Coverage:** [Ars Technica](https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/)
+### 9. AI squeeze, frozen tech budgets dim IT’s Q3 hopes [1 source]
+- **Topic:** `Business` | **Score:** `16.09` | **Published:** 2026-12-22 00:30 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/tech/information-tech/ai-squeeze-and-frozen-client-tech-budgets-dim-indian-its-q3-hopes/articleshow/136931822.cms)
 
-### 10. Samriddhi 2026: Policymakers to deliberate on UP's next growth phase [1 source]
-- **Topic:** `Business` | **Score:** `16.2` | **Published:** 2026-12-21 19:24 UTC
-- **Coverage:** [Business Standard](https://www.business-standard.com/economy/uttar-pradesh/samriddhi-2026-policymakers-to-deliberate-on-up-s-next-growth-phase-126122200010_1.html)
+### 10. IT deal closures taking longer due to AI: experts [1 source]
+- **Topic:** `Business` | **Score:** `16.09` | **Published:** 2026-12-22 00:30 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/tech/information-tech/it-deal-closures-taking-longer-due-to-ai-macro-uncertainties-experts/articleshow/136926580.cms)
