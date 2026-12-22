@@ -1,44 +1,44 @@
 # Daily Trending News Shortlist
-> **Generated on:** December 22, 2026 at 04:27 UTC | **Top Stories:** 10
+> **Generated on:** December 22, 2026 at 13:00 UTC | **Top Stories:** 10
 
 ---
 
-### 1. Battery Smart files draft papers with SEBI for Rs 1,650 cr IPO [2 sources]
-- **Topic:** `Business` | **Score:** `29.57` | **Published:** 2026-12-22 03:54 UTC
-- **Coverage:** [Business Standard](https://www.business-standard.com/companies/news/acko-files-draft-papers-for-1-250-crore-ipo-plans-fresh-share-issue-126122200076_1.html) • [MediaNama](https://www.medianama.com/2026/12/223-battery-smart-sebi-1650-cr-ipo/)
+### 1. Traya raises  ₹500 crore from Verlinvest at  ₹3,200 crore valuation [3 sources]
+- **Topic:** `Business` | **Score:** `47.58` | **Published:** 2026-12-22 06:55 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/traya-raises-rs-500-crore-verlinvest-at-rs-3200-crore-valuation-11797910940298.html) • [Inc42](https://inc42.com/buzz/update-exclusive-traya-raises-%e2%82%b9500-cr-from-verlinvest/) • [YourStory](https://yourstory.com/2026/12/hair-health-startup-traya-raises-rs-500-cr-from-verlinvest)
 
-### 2. India builds Western trade bloc to counter China [1 source]
-- **Topic:** `Business` | **Score:** `16.41` | **Published:** 2026-12-22 03:33 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/economy/foreign-trade/india-trade-deals-g7-five-eyes-western-countries-us-eu-canada-china-economic-dominance-modi-trade-strategy/articleshow/136937660.cms)
+### 2. Acko files draft papers for IPO with Rs 1,250 Cr fresh issue [3 sources]
+- **Topic:** `Business` | **Score:** `46.68` | **Published:** 2026-12-22 12:42 UTC
+- **Coverage:** [Business Standard](https://www.business-standard.com/companies/news/acko-files-papers-for-2-700-3-000-cr-ipo-amazon-lightspeed-to-exit-part-126122200578_1.html) • [YourStory](https://yourstory.com/2026/12/acko-files-draft-papers-for-ipo-with-rs-1250-crore-fresh-issue) • [Inc42](https://inc42.com/buzz/amazon-backed-acko-files-drhp-for-%e2%82%b91250-cr-fresh-issue/)
 
-### 3. IndiGo Ventures makes undisclosed investment in NuPlay AI, to develop AI-led solutions for customer service [1 source]
-- **Topic:** `Business` | **Score:** `16.39` | **Published:** 2026-12-22 03:26 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/indigo-ventures-makes-undisclosed-investment-in-nuplay-ai-to-develop-ai-led-solutions-for-customer-service-11797909385650.html)
+### 3. Triton raises ₹275 crore for second fund backing B2B technology startups [3 sources]
+- **Topic:** `Business` | **Score:** `46.44` | **Published:** 2026-12-22 10:23 UTC
+- **Coverage:** [Business Standard](https://www.business-standard.com/companies/news/triton-investment-advisors-fund-ii-final-close-rs-275-crore-b2b-technology-startups-126122200728_1.html) • [Inc42](https://inc42.com/buzz/triton-investment-advisors-closes-second-fund-at-%e2%82%b9275-cr/) • [YourStory](https://yourstory.com/2026/12/triton-investment-advisors-closes-fund-ii-at-rs-275-crore)
 
-### 4. Runways, evolving tastes and new drinking occasions: How Pernod Ricard is shaping its brand playbook [1 source]
-- **Topic:** `Marketing And Branding` | **Score:** `16.37` | **Published:** 2026-12-22 03:11 UTC
-- **Coverage:** [ET Brand Equity - Marketing](https://brandequity.economictimes.indiatimes.com/news/marketing/runways-evolving-tastes-and-new-drinking-occasions-how-pernod-ricard-is-shaping-its-brand-playbook/136937395)
+### 4. Metafin Nets ₹150 Cr From Lightrock To Expand Rural Solar Financing [2 sources]
+- **Topic:** `Startups` | **Score:** `30.96` | **Published:** 2026-12-22 11:27 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/metafin-nets-%e2%82%b9150-cr-from-lightrock-to-expand-rural-solar-financing/) • [YourStory](https://yourstory.com/2026/12/solar-financing-platform-metafin-raises-rs-150-cr-funding-round-led-lightrock)
 
-### 5. Oppo A7 Ultra to Launch This Week With a Massive 12,000mAh Battery, ‘Ultra’ Drop-Resistant Glass [1 source]
-- **Topic:** `Tech` | **Score:** `16.37` | **Published:** 2026-12-22 03:14 UTC
-- **Coverage:** [Gadgets 360](https://www.gadgets360.com/mobiles/news/oppo-a7-ultra-launch-date-announced-battery-durability-colour-options-specifications-features-12497068)
+### 5. Scaler plans ₹3,000 crore investment to build AI education ecosystem [2 sources]
+- **Topic:** `Business` | **Score:** `30.85` | **Published:** 2026-12-22 10:24 UTC
+- **Coverage:** [Business Standard](https://www.business-standard.com/companies/news/scaler-rs-3000-crore-investment-ai-education-ecosystem-bengaluru-campus-126122200731_1.html) • [YourStory](https://yourstory.com/2026/12/scaler-to-invest-rs-3000-cr-over-30-years-ai-education-research)
 
-### 6. India’s cross-border deal activity set to gain momentum in 2027 [1 source]
-- **Topic:** `Business` | **Score:** `16.3` | **Published:** 2026-12-22 02:30 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/indias-cross-border-deal-activity-set-to-gain-momentum-in-2027-11797308389620.html)
+### 6. Bergner India raises Rs 250 Cr from A91 Partners [2 sources]
+- **Topic:** `Startups` | **Score:** `30.7` | **Published:** 2026-12-22 08:58 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/a91-partners-invests-%e2%82%b9250-cr-in-bergner-india/) • [YourStory](https://yourstory.com/2026/12/bergner-india-raises-rs-250-crore-from-a91-partners)
 
-### 7. AI’s 2027 Frontier: Security, Robotics, And The Race To Lower Cost [1 source]
-- **Topic:** `Startups` | **Score:** `16.3` | **Published:** 2026-12-22 02:31 UTC
-- **Coverage:** [Inc42](https://inc42.com/buzz/indian-ais-2027-frontier-flash-ai-to-shut-down-more/)
+### 7. UPI Frauds Cross FY26 Tally In Eight Months Of FY27 [2 sources]
+- **Topic:** `Startups` | **Score:** `29.56` | **Published:** 2026-12-22 12:22 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/upi-frauds-cross-fy26-tally-in-eight-months-of-fy27/) • [MediaNama](https://www.medianama.com/2026/12/223-upi-frauds-rs-1701-crore-2026/)
 
-### 8. Why corporate India's CSR is the missing piece in India's deep tech story [1 source]
-- **Topic:** `Startups` | **Score:** `16.24` | **Published:** 2026-12-22 02:00 UTC
-- **Coverage:** [YourStory](https://yourstory.com/2026/10/india-deep-tech-startups-funding-gap-scaling-yourstory-report)
+### 8. ​McDonald’s India rolls out new Christmas campaign [1 source]
+- **Topic:** `Marketing And Branding` | **Score:** `17.89` | **Published:** 2026-12-22 11:55 UTC
+- **Coverage:** [ET Brand Equity - Advertising](https://brandequity.economictimes.indiatimes.com/news/research/advertising/mcdonalds-india-rolls-out-new-christmas-campaign/136949377)
 
-### 9. AI squeeze, frozen tech budgets dim IT’s Q3 hopes [1 source]
-- **Topic:** `Business` | **Score:** `16.09` | **Published:** 2026-12-22 00:30 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/tech/information-tech/ai-squeeze-and-frozen-client-tech-budgets-dim-indian-its-q3-hopes/articleshow/136931822.cms)
+### 9. Dyson V8 Cyclone Cordless Vacuum Cleaner Launched in India With Swappable Battery: Price, Features [1 source]
+- **Topic:** `Tech` | **Score:** `17.68` | **Published:** 2026-12-22 09:56 UTC
+- **Coverage:** [Gadgets 360](https://www.gadgets360.com/smart-home/news/dyson-v8-cyclone-cordless-vacuum-cleaner-price-india-launch-availability-features-12498578)
 
-### 10. IT deal closures taking longer due to AI: experts [1 source]
-- **Topic:** `Business` | **Score:** `16.09` | **Published:** 2026-12-22 00:30 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/tech/information-tech/it-deal-closures-taking-longer-due-to-ai-macro-uncertainties-experts/articleshow/136926580.cms)
+### 10. Redmi Note 17 Aura Edition India Launch Date Announced; Design Revealed [1 source]
+- **Topic:** `Tech` | **Score:** `17.54` | **Published:** 2026-12-22 08:37 UTC
+- **Coverage:** [Gadgets 360](https://www.gadgets360.com/mobiles/news/redmi-note-17-aura-edition-india-launch-date-design-amazon-12498340)

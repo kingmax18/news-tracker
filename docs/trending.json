@@ -1,138 +1,174 @@
 {
-  "generated_at": "2026-12-22 04:27:26 UTC",
+  "generated_at": "2026-12-22 13:00:31 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "Battery Smart files draft papers with SEBI for Rs 1,650 cr IPO",
-      "score": 29.57,
-      "source_count": 2,
-      "published_at": "2026-12-22 03:54 UTC",
+      "title": "Traya raises  ₹500 crore from Verlinvest at  ₹3,200 crore valuation",
+      "score": 47.58,
+      "source_count": 3,
+      "published_at": "2026-12-22 06:55 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/traya-raises-rs-500-crore-verlinvest-at-rs-3200-crore-valuation-11797910940298.html"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/update-exclusive-traya-raises-%e2%82%b9500-cr-from-verlinvest/"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/hair-health-startup-traya-raises-rs-500-cr-from-verlinvest"
+        }
+      ]
+    },
+    {
+      "title": "Acko files draft papers for IPO with Rs 1,250 Cr fresh issue",
+      "score": 46.68,
+      "source_count": 3,
+      "published_at": "2026-12-22 12:42 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/acko-files-draft-papers-for-1-250-crore-ipo-plans-fresh-share-issue-126122200076_1.html"
+          "url": "https://www.business-standard.com/companies/news/acko-files-papers-for-2-700-3-000-cr-ipo-amazon-lightspeed-to-exit-part-126122200578_1.html"
         },
         {
-          "name": "MediaNama",
-          "url": "https://www.medianama.com/2026/12/223-battery-smart-sebi-1650-cr-ipo/"
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/acko-files-draft-papers-for-ipo-with-rs-1250-crore-fresh-issue"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/amazon-backed-acko-files-drhp-for-%e2%82%b91250-cr-fresh-issue/"
         }
       ]
     },
     {
-      "title": "India builds Western trade bloc to counter China",
-      "score": 16.41,
-      "source_count": 1,
-      "published_at": "2026-12-22 03:33 UTC",
+      "title": "Triton raises ₹275 crore for second fund backing B2B technology startups",
+      "score": 46.44,
+      "source_count": 3,
+      "published_at": "2026-12-22 10:23 UTC",
       "topic": "business",
       "sources": [
         {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-trade-deals-g7-five-eyes-western-countries-us-eu-canada-china-economic-dominance-modi-trade-strategy/articleshow/136937660.cms"
-        }
-      ]
-    },
-    {
-      "title": "IndiGo Ventures makes undisclosed investment in NuPlay AI, to develop AI-led solutions for customer service",
-      "score": 16.39,
-      "source_count": 1,
-      "published_at": "2026-12-22 03:26 UTC",
-      "topic": "business",
-      "sources": [
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/companies/news/triton-investment-advisors-fund-ii-final-close-rs-275-crore-b2b-technology-startups-126122200728_1.html"
+        },
         {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/indigo-ventures-makes-undisclosed-investment-in-nuplay-ai-to-develop-ai-led-solutions-for-customer-service-11797909385650.html"
-        }
-      ]
-    },
-    {
-      "title": "Runways, evolving tastes and new drinking occasions: How Pernod Ricard is shaping its brand playbook",
-      "score": 16.37,
-      "source_count": 1,
-      "published_at": "2026-12-22 03:11 UTC",
-      "topic": "marketing_and_branding",
-      "sources": [
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/triton-investment-advisors-closes-second-fund-at-%e2%82%b9275-cr/"
+        },
         {
-          "name": "ET Brand Equity - Marketing",
-          "url": "https://brandequity.economictimes.indiatimes.com/news/marketing/runways-evolving-tastes-and-new-drinking-occasions-how-pernod-ricard-is-shaping-its-brand-playbook/136937395"
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/triton-investment-advisors-closes-fund-ii-at-rs-275-crore"
         }
       ]
     },
     {
-      "title": "Oppo A7 Ultra to Launch This Week With a Massive 12,000mAh Battery, ‘Ultra’ Drop-Resistant Glass",
-      "score": 16.37,
-      "source_count": 1,
-      "published_at": "2026-12-22 03:14 UTC",
-      "topic": "tech",
-      "sources": [
-        {
-          "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/mobiles/news/oppo-a7-ultra-launch-date-announced-battery-durability-colour-options-specifications-features-12497068"
-        }
-      ]
-    },
-    {
-      "title": "India’s cross-border deal activity set to gain momentum in 2027",
-      "score": 16.3,
-      "source_count": 1,
-      "published_at": "2026-12-22 02:30 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/indias-cross-border-deal-activity-set-to-gain-momentum-in-2027-11797308389620.html"
-        }
-      ]
-    },
-    {
-      "title": "AI’s 2027 Frontier: Security, Robotics, And The Race To Lower Cost",
-      "score": 16.3,
-      "source_count": 1,
-      "published_at": "2026-12-22 02:31 UTC",
+      "title": "Metafin Nets ₹150 Cr From Lightrock To Expand Rural Solar Financing",
+      "score": 30.96,
+      "source_count": 2,
+      "published_at": "2026-12-22 11:27 UTC",
       "topic": "startups",
       "sources": [
         {
           "name": "Inc42",
-          "url": "https://inc42.com/buzz/indian-ais-2027-frontier-flash-ai-to-shut-down-more/"
+          "url": "https://inc42.com/buzz/metafin-nets-%e2%82%b9150-cr-from-lightrock-to-expand-rural-solar-financing/"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/solar-financing-platform-metafin-raises-rs-150-cr-funding-round-led-lightrock"
         }
       ]
     },
     {
-      "title": "Why corporate India's CSR is the missing piece in India's deep tech story",
-      "score": 16.24,
-      "source_count": 1,
-      "published_at": "2026-12-22 02:00 UTC",
+      "title": "Scaler plans ₹3,000 crore investment to build AI education ecosystem",
+      "score": 30.85,
+      "source_count": 2,
+      "published_at": "2026-12-22 10:24 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/companies/news/scaler-rs-3000-crore-investment-ai-education-ecosystem-bengaluru-campus-126122200731_1.html"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/scaler-to-invest-rs-3000-cr-over-30-years-ai-education-research"
+        }
+      ]
+    },
+    {
+      "title": "Bergner India raises Rs 250 Cr from A91 Partners",
+      "score": 30.7,
+      "source_count": 2,
+      "published_at": "2026-12-22 08:58 UTC",
       "topic": "startups",
       "sources": [
         {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/a91-partners-invests-%e2%82%b9250-cr-in-bergner-india/"
+        },
+        {
           "name": "YourStory",
-          "url": "https://yourstory.com/2026/10/india-deep-tech-startups-funding-gap-scaling-yourstory-report"
+          "url": "https://yourstory.com/2026/12/bergner-india-raises-rs-250-crore-from-a91-partners"
         }
       ]
     },
     {
-      "title": "AI squeeze, frozen tech budgets dim IT’s Q3 hopes",
-      "score": 16.09,
-      "source_count": 1,
-      "published_at": "2026-12-22 00:30 UTC",
-      "topic": "business",
+      "title": "UPI Frauds Cross FY26 Tally In Eight Months Of FY27",
+      "score": 29.56,
+      "source_count": 2,
+      "published_at": "2026-12-22 12:22 UTC",
+      "topic": "startups",
       "sources": [
         {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/tech/information-tech/ai-squeeze-and-frozen-client-tech-budgets-dim-indian-its-q3-hopes/articleshow/136931822.cms"
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/upi-frauds-cross-fy26-tally-in-eight-months-of-fy27/"
+        },
+        {
+          "name": "MediaNama",
+          "url": "https://www.medianama.com/2026/12/223-upi-frauds-rs-1701-crore-2026/"
         }
       ]
     },
     {
-      "title": "IT deal closures taking longer due to AI: experts",
-      "score": 16.09,
+      "title": "​McDonald’s India rolls out new Christmas campaign",
+      "score": 17.89,
       "source_count": 1,
-      "published_at": "2026-12-22 00:30 UTC",
-      "topic": "business",
+      "published_at": "2026-12-22 11:55 UTC",
+      "topic": "marketing_and_branding",
       "sources": [
         {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/tech/information-tech/it-deal-closures-taking-longer-due-to-ai-macro-uncertainties-experts/articleshow/136926580.cms"
+          "name": "ET Brand Equity - Advertising",
+          "url": "https://brandequity.economictimes.indiatimes.com/news/research/advertising/mcdonalds-india-rolls-out-new-christmas-campaign/136949377"
+        }
+      ]
+    },
+    {
+      "title": "Dyson V8 Cyclone Cordless Vacuum Cleaner Launched in India With Swappable Battery: Price, Features",
+      "score": 17.68,
+      "source_count": 1,
+      "published_at": "2026-12-22 09:56 UTC",
+      "topic": "tech",
+      "sources": [
+        {
+          "name": "Gadgets 360",
+          "url": "https://www.gadgets360.com/smart-home/news/dyson-v8-cyclone-cordless-vacuum-cleaner-price-india-launch-availability-features-12498578"
+        }
+      ]
+    },
+    {
+      "title": "Redmi Note 17 Aura Edition India Launch Date Announced; Design Revealed",
+      "score": 17.54,
+      "source_count": 1,
+      "published_at": "2026-12-22 08:37 UTC",
+      "topic": "tech",
+      "sources": [
+        {
+          "name": "Gadgets 360",
+          "url": "https://www.gadgets360.com/mobiles/news/redmi-note-17-aura-edition-india-launch-date-design-amazon-12498340"
         }
       ]
     }
