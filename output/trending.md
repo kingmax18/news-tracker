@@ -1,44 +1,44 @@
 # Daily Trending News Shortlist
-> **Generated on:** December 22, 2026 at 20:36 UTC | **Top Stories:** 10
+> **Generated on:** December 23, 2026 at 00:50 UTC | **Top Stories:** 10
 
 ---
 
-### 1. MeitY summons Meta officials over content takedowns on Facebook, Instagram [3 sources]
-- **Topic:** `Business` | **Score:** `45.89` | **Published:** 2026-12-22 12:41 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/company/corporate-trends/meta-summoned-by-indian-government-over-facebook-and-instagram-post-takedowns/articleshow/136949417.cms) • [Inc42](https://inc42.com/buzz/centre-summons-meta-officials-over-content-takedown/) • [YourStory](https://yourstory.com/2026/12/meity-summons-meta-over-facebook-instagram-post-takedowns)
+### 1. Ice cream brand Hocco raises Rs 460 Cr from Belgian investment firm Sofina [2 sources]
+- **Topic:** `Business` | **Score:** `31.09` | **Published:** 2026-12-23 00:30 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/hocco-raises-460-cr-from-sofina-in-a-mix-of-primary-and-secondary-share-sale-11797939542653.html) • [YourStory](https://yourstory.com/2026/12/ice-cream-brand-hocco-raises-rs-460-cr-belgian-investment-firm-sofina)
 
-### 2. Wow! Momo takes on McD’s, KFC with Drip Burger [2 sources]
-- **Topic:** `Business` | **Score:** `30.7` | **Published:** 2026-12-22 16:31 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/cons-products/food/wow-momo-foods-enters-burger-market-with-a-new-chain-drip-burger-to-compete-with-mcdonalds-kfc/articleshow/136948271.cms) • [Livemint - Companies & Markets](https://www.livemint.com/companies/wow-momo-enters-indias-burger-market-with-drip-burger-mulls-50-crore-investment-to-take-on-mcdonalds-burger-king-11797955530058.html)
+### 2. Facebook India’s ad engine drives fastest growth in four years [1 source]
+- **Topic:** `Business` | **Score:** `17.97` | **Published:** 2026-12-23 00:30 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/facebook-india-s-ad-business-zooms-it-to-fastest-growth-in-four-years-11797914629521.html)
 
-### 3. Xbox service is ‘back to normal’ after this morning’s outage [2 sources]
-- **Topic:** `Business` | **Score:** `29.51` | **Published:** 2026-12-22 19:33 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/world/us/xbox-outage-today-is-xbox-live-down-players-report-account-access-problems-sign-in-failures-and-games-not-launching-latest-xbox-server-status-and-updates/articleshow/136951187.cms) • [The Verge](https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues)
+### 3. Grammarly settles lawsuit from authors over its AI ‘expert review’ feature [1 source]
+- **Topic:** `Tech` | **Score:** `16.3` | **Published:** 2026-12-22 22:54 UTC
+- **Coverage:** [The Verge](https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement)
 
-### 4. Hyrule comes to life in the first Legend of Zelda movie trailer [2 sources]
-- **Topic:** `Tech` | **Score:** `29.51` | **Published:** 2026-12-22 19:30 UTC
-- **Coverage:** [The Verge](https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer) • [Ars Technica](https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/)
+### 4. Japan’s Marubeni, Mt K Kapital launch $450 million India real estate fund [1 source]
+- **Topic:** `Business` | **Score:** `15.93` | **Published:** 2026-12-22 04:58 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/marubeni-mt-k-kapital-450-million-india-real-estate-fund-11797912368223.html)
 
-### 5. Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids [2 sources]
-- **Topic:** `Business` | **Score:** `29.2` | **Published:** 2026-12-22 16:33 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/world/money/trump-accounts-for-children-born-before-2025-can-older-kids-still-get-1000-two-spacex-shares-and-michael-dells-250-donation/articleshow/136952381.cms) • [BBC News - Business](https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss)
+### 5. Anthropic AI agents lied, cheated more than company knew, independent evaluator says [1 source]
+- **Topic:** `Business` | **Score:** `15.9` | **Published:** 2026-12-22 19:01 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says-11797966118090.html)
 
-### 6. FTC sues Roblox for allegedly misleading parents about child safety [2 sources]
-- **Topic:** `Business` | **Score:** `29.07` | **Published:** 2026-12-22 15:19 UTC
-- **Coverage:** [BBC News - Business](https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss) • [The Verge](https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit)
+### 6. India beat Sri Lanka by 5 wickets in first T20I [1 source]
+- **Topic:** `Business` | **Score:** `15.75` | **Published:** 2026-12-22 17:39 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/sports/cricket/india-beat-sri-lanka-by-five-wickets-in-first-t20i-chase-down-169-with-21-balls-to-spare/articleshow/136959697.cms)
 
-### 7. Can India’s Deeptech Startups Turn Innovation Into Revenue In 2027? [1 source]
-- **Topic:** `Startups` | **Score:** `17.4` | **Published:** 2026-12-22 14:50 UTC
-- **Coverage:** [Inc42](https://inc42.com/features/can-indias-deeptech-startups-turn-innovation-into-revenue-in-2027/)
+### 7. HCLTech expands partnership with Swedish commercial vehicle maker, to deploy AI-powered self-healing IT systems [1 source]
+- **Topic:** `Business` | **Score:** `15.71` | **Published:** 2026-12-22 17:13 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/hcltech-expands-partnership-with-swedish-commercial-vehicle-maker-to-deploy-ai-powered-self-healing-it-systems-11797955075591.html)
 
-### 8. How P&G’s new brand operating system scales marketing with agentic AI [1 source]
-- **Topic:** `Marketing And Branding` | **Score:** `17.21` | **Published:** 2026-12-22 13:00 UTC
-- **Coverage:** [Marketing Dive](https://www.marketingdive.com/news/how-pgs-new-brand-operating-system-scales-marketing-with-agentic-ai/877255/)
+### 8. India pitches Black Sea safety plan to Russia [1 source]
+- **Topic:** `Business` | **Score:** `15.62` | **Published:** 2026-12-22 16:24 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/economy/foreign-trade/india-shares-proposals-with-russia-ukraine-to-protect-black-sea-shipping-grain-exports-energy-infrastructure/articleshow/136957548.cms)
 
-### 9. Airtel Virtual IPTV Service Launched in India With Live TV, OTT Access on Android Smart TVs: Plans [1 source]
-- **Topic:** `Tech` | **Score:** `16.74` | **Published:** 2026-12-22 08:31 UTC
-- **Coverage:** [Gadgets 360](https://www.gadgets360.com/internet/news/airtel-virtual-iptv-service-india-live-tv-ott-benefits-price-plans-12498255)
+### 9. Mainrose raises ₹15 crore in seed funding round led by Unilever Ventures [1 source]
+- **Topic:** `Business` | **Score:** `15.54` | **Published:** 2026-12-22 15:39 UTC
+- **Coverage:** [Business Standard](https://www.business-standard.com/companies/news/mainrose-raises-15-crore-in-seed-funding-round-led-by-unilever-ventures-126122201398_1.html)
 
-### 10. The Physical AI Frontier: How Hubballi-based Physics Motors Is Building the Core Hardware for India’s Robotics Revolution [1 source]
-- **Topic:** `Startups` | **Score:** `16.64` | **Published:** 2026-12-22 07:32 UTC
-- **Coverage:** [YourStory](https://yourstory.com/2026/12/ai-frontier-hubballi-physics-motors-robotics-revolution)
+### 10. Google Pixel 11, Pixel 11 Pro Prices to Increase by Up to Rs 15,000 in India: Report [1 source]
+- **Topic:** `Tech` | **Score:** `15.47` | **Published:** 2026-12-22 14:54 UTC
+- **Coverage:** [Gadgets 360](https://www.gadgets360.com/mobiles/news/google-pixel-11-pro-xl-fold-price-in-india-increase-expected-12500259)

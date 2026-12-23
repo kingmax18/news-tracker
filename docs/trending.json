@@ -1,162 +1,138 @@
 {
-  "generated_at": "2026-12-22 20:36:30 UTC",
+  "generated_at": "2026-12-23 00:50:19 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "MeitY summons Meta officials over content takedowns on Facebook, Instagram",
-      "score": 45.89,
-      "source_count": 3,
-      "published_at": "2026-12-22 12:41 UTC",
+      "title": "Ice cream brand Hocco raises Rs 460 Cr from Belgian investment firm Sofina",
+      "score": 31.09,
+      "source_count": 2,
+      "published_at": "2026-12-23 00:30 UTC",
       "topic": "business",
       "sources": [
         {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/meta-summoned-by-indian-government-over-facebook-and-instagram-post-takedowns/articleshow/136949417.cms"
-        },
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/centre-summons-meta-officials-over-content-takedown/"
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/hocco-raises-460-cr-from-sofina-in-a-mix-of-primary-and-secondary-share-sale-11797939542653.html"
         },
         {
           "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/meity-summons-meta-over-facebook-instagram-post-takedowns"
+          "url": "https://yourstory.com/2026/12/ice-cream-brand-hocco-raises-rs-460-cr-belgian-investment-firm-sofina"
         }
       ]
     },
     {
-      "title": "Wow! Momo takes on McD’s, KFC with Drip Burger",
-      "score": 30.7,
-      "source_count": 2,
-      "published_at": "2026-12-22 16:31 UTC",
+      "title": "Facebook India’s ad engine drives fastest growth in four years",
+      "score": 17.97,
+      "source_count": 1,
+      "published_at": "2026-12-23 00:30 UTC",
       "topic": "business",
       "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/cons-products/food/wow-momo-foods-enters-burger-market-with-a-new-chain-drip-burger-to-compete-with-mcdonalds-kfc/articleshow/136948271.cms"
-        },
         {
           "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/wow-momo-enters-indias-burger-market-with-drip-burger-mulls-50-crore-investment-to-take-on-mcdonalds-burger-king-11797955530058.html"
+          "url": "https://www.livemint.com/companies/news/facebook-india-s-ad-business-zooms-it-to-fastest-growth-in-four-years-11797914629521.html"
         }
       ]
     },
     {
-      "title": "Xbox service is ‘back to normal’ after this morning’s outage",
-      "score": 29.51,
-      "source_count": 2,
-      "published_at": "2026-12-22 19:33 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/world/us/xbox-outage-today-is-xbox-live-down-players-report-account-access-problems-sign-in-failures-and-games-not-launching-latest-xbox-server-status-and-updates/articleshow/136951187.cms"
-        },
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues"
-        }
-      ]
-    },
-    {
-      "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
-      "score": 29.51,
-      "source_count": 2,
-      "published_at": "2026-12-22 19:30 UTC",
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "score": 16.3,
+      "source_count": 1,
+      "published_at": "2026-12-22 22:54 UTC",
       "topic": "tech",
       "sources": [
         {
           "name": "The Verge",
-          "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer"
-        },
-        {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/"
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
         }
       ]
     },
     {
-      "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
-      "score": 29.2,
-      "source_count": 2,
-      "published_at": "2026-12-22 16:33 UTC",
+      "title": "Japan’s Marubeni, Mt K Kapital launch $450 million India real estate fund",
+      "score": 15.93,
+      "source_count": 1,
+      "published_at": "2026-12-22 04:58 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/marubeni-mt-k-kapital-450-million-india-real-estate-fund-11797912368223.html"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
+      "score": 15.9,
+      "source_count": 1,
+      "published_at": "2026-12-22 19:01 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says-11797966118090.html"
+        }
+      ]
+    },
+    {
+      "title": "India beat Sri Lanka by 5 wickets in first T20I",
+      "score": 15.75,
+      "source_count": 1,
+      "published_at": "2026-12-22 17:39 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/world/money/trump-accounts-for-children-born-before-2025-can-older-kids-still-get-1000-two-spacex-shares-and-michael-dells-250-donation/articleshow/136952381.cms"
-        },
-        {
-          "name": "BBC News - Business",
-          "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss"
+          "url": "https://economictimes.indiatimes.com/news/sports/cricket/india-beat-sri-lanka-by-five-wickets-in-first-t20i-chase-down-169-with-21-balls-to-spare/articleshow/136959697.cms"
         }
       ]
     },
     {
-      "title": "FTC sues Roblox for allegedly misleading parents about child safety",
-      "score": 29.07,
-      "source_count": 2,
-      "published_at": "2026-12-22 15:19 UTC",
+      "title": "HCLTech expands partnership with Swedish commercial vehicle maker, to deploy AI-powered self-healing IT systems",
+      "score": 15.71,
+      "source_count": 1,
+      "published_at": "2026-12-22 17:13 UTC",
       "topic": "business",
       "sources": [
         {
-          "name": "BBC News - Business",
-          "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit"
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/hcltech-expands-partnership-with-swedish-commercial-vehicle-maker-to-deploy-ai-powered-self-healing-it-systems-11797955075591.html"
         }
       ]
     },
     {
-      "title": "Can India’s Deeptech Startups Turn Innovation Into Revenue In 2027?",
-      "score": 17.4,
+      "title": "India pitches Black Sea safety plan to Russia",
+      "score": 15.62,
       "source_count": 1,
-      "published_at": "2026-12-22 14:50 UTC",
-      "topic": "startups",
+      "published_at": "2026-12-22 16:24 UTC",
+      "topic": "business",
       "sources": [
         {
-          "name": "Inc42",
-          "url": "https://inc42.com/features/can-indias-deeptech-startups-turn-innovation-into-revenue-in-2027/"
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-shares-proposals-with-russia-ukraine-to-protect-black-sea-shipping-grain-exports-energy-infrastructure/articleshow/136957548.cms"
         }
       ]
     },
     {
-      "title": "How P&G’s new brand operating system scales marketing with agentic AI",
-      "score": 17.21,
+      "title": "Mainrose raises ₹15 crore in seed funding round led by Unilever Ventures",
+      "score": 15.54,
       "source_count": 1,
-      "published_at": "2026-12-22 13:00 UTC",
-      "topic": "marketing_and_branding",
+      "published_at": "2026-12-22 15:39 UTC",
+      "topic": "business",
       "sources": [
         {
-          "name": "Marketing Dive",
-          "url": "https://www.marketingdive.com/news/how-pgs-new-brand-operating-system-scales-marketing-with-agentic-ai/877255/"
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/companies/news/mainrose-raises-15-crore-in-seed-funding-round-led-by-unilever-ventures-126122201398_1.html"
         }
       ]
     },
     {
-      "title": "Airtel Virtual IPTV Service Launched in India With Live TV, OTT Access on Android Smart TVs: Plans",
-      "score": 16.74,
+      "title": "Google Pixel 11, Pixel 11 Pro Prices to Increase by Up to Rs 15,000 in India: Report",
+      "score": 15.47,
       "source_count": 1,
-      "published_at": "2026-12-22 08:31 UTC",
+      "published_at": "2026-12-22 14:54 UTC",
       "topic": "tech",
       "sources": [
         {
           "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/internet/news/airtel-virtual-iptv-service-india-live-tv-ott-benefits-price-plans-12498255"
-        }
-      ]
-    },
-    {
-      "title": "The Physical AI Frontier: How Hubballi-based Physics Motors Is Building the Core Hardware for India’s Robotics Revolution",
-      "score": 16.64,
-      "source_count": 1,
-      "published_at": "2026-12-22 07:32 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/ai-frontier-hubballi-physics-motors-robotics-revolution"
+          "url": "https://www.gadgets360.com/mobiles/news/google-pixel-11-pro-xl-fold-price-in-india-increase-expected-12500259"
         }
       ]
     }
