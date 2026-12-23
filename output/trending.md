@@ -1,44 +1,44 @@
 # Daily Trending News Shortlist
-> **Generated on:** December 23, 2026 at 00:50 UTC | **Top Stories:** 10
+> **Generated on:** December 23, 2026 at 09:15 UTC | **Top Stories:** 10
 
 ---
 
-### 1. Ice cream brand Hocco raises Rs 460 Cr from Belgian investment firm Sofina [2 sources]
-- **Topic:** `Business` | **Score:** `31.09` | **Published:** 2026-12-23 00:30 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/hocco-raises-460-cr-from-sofina-in-a-mix-of-primary-and-secondary-share-sale-11797939542653.html) • [YourStory](https://yourstory.com/2026/12/ice-cream-brand-hocco-raises-rs-460-cr-belgian-investment-firm-sofina)
+### 1. OYO-parent PRISM initiates Rs 2,500 Cr debt prepayment post stock market listing [2 sources]
+- **Topic:** `Business` | **Score:** `29.48` | **Published:** 2026-12-23 07:54 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/services/hotels-/-restaurants/oyo-parent-prism-initiates-rs-2500-crore-debt-prepayment-after-five-days-of-stock-market-listing/articleshow/136972648.cms) • [YourStory](https://yourstory.com/2026/12/oyo-parent-prism-initiates-rs-2500-cr-debt-prepayment-post-stock-market-listing)
 
-### 2. Facebook India’s ad engine drives fastest growth in four years [1 source]
-- **Topic:** `Business` | **Score:** `17.97` | **Published:** 2026-12-23 00:30 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/facebook-india-s-ad-business-zooms-it-to-fastest-growth-in-four-years-11797914629521.html)
+### 2. Nayara Energy cuts petrol, diesel prices nationwide [2 sources]
+- **Topic:** `Business` | **Score:** `29.16` | **Published:** 2026-12-23 04:47 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/energy/oil-gas/nayara-energy-cuts-petrol-price-by-rs-5-diesel-by-rs-3/articleshow/136967642.cms) • [Livemint - Companies & Markets](https://www.livemint.com/companies/news/nayara-energy-slashes-petrol-prices-by-rs-5-a-litre-diesel-by-rs-3-across-7-000-outlets-as-crude-oil-rates-ease-11798000881016.html)
 
-### 3. Grammarly settles lawsuit from authors over its AI ‘expert review’ feature [1 source]
-- **Topic:** `Tech` | **Score:** `16.3` | **Published:** 2026-12-22 22:54 UTC
-- **Coverage:** [The Verge](https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement)
+### 3. Organic India launches new campaign on Kisan Diwas [1 source]
+- **Topic:** `Marketing And Branding` | **Score:** `17.69` | **Published:** 2026-12-23 06:18 UTC
+- **Coverage:** [ET Brand Equity - Advertising](https://brandequity.economictimes.indiatimes.com/news/research/advertising/organic-india-launches-new-campaign-on-kisan-diwas/136971903)
 
-### 4. Japan’s Marubeni, Mt K Kapital launch $450 million India real estate fund [1 source]
-- **Topic:** `Business` | **Score:** `15.93` | **Published:** 2026-12-22 04:58 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/marubeni-mt-k-kapital-450-million-india-real-estate-fund-11797912368223.html)
+### 4. Can India’s AI Instinct Find Its Muse? [1 source]
+- **Topic:** `Startups` | **Score:** `17.61` | **Published:** 2026-12-23 05:30 UTC
+- **Coverage:** [Inc42](https://inc42.com/features/can-indias-ai-instinct-find-its-muse/)
 
-### 5. Anthropic AI agents lied, cheated more than company knew, independent evaluator says [1 source]
-- **Topic:** `Business` | **Score:** `15.9` | **Published:** 2026-12-22 19:01 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says-11797966118090.html)
+### 5. Nothing Tipped to Launch a New Affordable Phone in India This Month as Firm Teases Four New Products for 2027 [1 source]
+- **Topic:** `Tech` | **Score:** `17.53` | **Published:** 2026-12-23 04:45 UTC
+- **Coverage:** [Gadgets 360](https://www.gadgets360.com/mobiles/news/nothing-phone-india-launch-tipped-affordable-timeline-specifications-features-12502282)
 
-### 6. India beat Sri Lanka by 5 wickets in first T20I [1 source]
-- **Topic:** `Business` | **Score:** `15.75` | **Published:** 2026-12-22 17:39 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/sports/cricket/india-beat-sri-lanka-by-five-wickets-in-first-t20i-chase-down-169-with-21-balls-to-spare/articleshow/136959697.cms)
+### 6. Redmi Note 18 Series Specifications Leaked Ahead of December 22 Launch; Chipset, Battery Details Surface [1 source]
+- **Topic:** `Tech` | **Score:** `17.42` | **Published:** 2026-12-23 03:40 UTC
+- **Coverage:** [Gadgets 360](https://www.gadgets360.com/mobiles/news/redmi-note-18-pro-max-price-launch-sale-date-specifications-features-12502037)
 
-### 7. HCLTech expands partnership with Swedish commercial vehicle maker, to deploy AI-powered self-healing IT systems [1 source]
-- **Topic:** `Business` | **Score:** `15.71` | **Published:** 2026-12-22 17:13 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/hcltech-expands-partnership-with-swedish-commercial-vehicle-maker-to-deploy-ai-powered-self-healing-it-systems-11797955075591.html)
+### 7. A nuclear startup wave is taking shape in India. But investors are still wary [1 source]
+- **Topic:** `Business` | **Score:** `17.23` | **Published:** 2026-12-23 01:51 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/start-ups/a-nuclear-startup-wave-is-taking-shape-in-india-but-investors-are-still-wary-11797927943304.html)
 
-### 8. India pitches Black Sea safety plan to Russia [1 source]
-- **Topic:** `Business` | **Score:** `15.62` | **Published:** 2026-12-22 16:24 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/economy/foreign-trade/india-shares-proposals-with-russia-ukraine-to-protect-black-sea-shipping-grain-exports-energy-infrastructure/articleshow/136957548.cms)
+### 8. Who is Tarun Chhabra? Former Nokia India head appointed BSNL chairman and managing director for three years [1 source]
+- **Topic:** `Business` | **Score:** `16.36` | **Published:** 2026-12-23 07:54 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/who-is-tarun-chhabra-former-nokia-india-head-appointed-bsnl-chairman-and-managing-director-for-three-years-11798010890784.html)
 
-### 9. Mainrose raises ₹15 crore in seed funding round led by Unilever Ventures [1 source]
-- **Topic:** `Business` | **Score:** `15.54` | **Published:** 2026-12-22 15:39 UTC
-- **Coverage:** [Business Standard](https://www.business-standard.com/companies/news/mainrose-raises-15-crore-in-seed-funding-round-led-by-unilever-ventures-126122201398_1.html)
+### 9. Akasa Air IPO news: Jhunjhunwala family-backed airline eyes fleet expansion before Dalal Street listing; check timeline [1 source]
+- **Topic:** `Business` | **Score:** `16.34` | **Published:** 2026-12-23 07:44 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/akasa-air-ipo-news-jhunjhunwala-family-backed-airline-eyes-fleet-expansion-before-dalal-street-listing-check-timeline-11798011114945.html)
 
-### 10. Google Pixel 11, Pixel 11 Pro Prices to Increase by Up to Rs 15,000 in India: Report [1 source]
-- **Topic:** `Tech` | **Score:** `15.47` | **Published:** 2026-12-22 14:54 UTC
-- **Coverage:** [Gadgets 360](https://www.gadgets360.com/mobiles/news/google-pixel-11-pro-xl-fold-price-in-india-increase-expected-12500259)
+### 10. Bank of India, Canara Bank: January 2027 changes [1 source]
+- **Topic:** `Business` | **Score:** `16.3` | **Published:** 2026-12-23 07:17 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/wealth/invest/bank-of-india-canara-bank-customers-check-new-changes-and-banking-rules-from-january-2027/articleshow/136973496.cms)

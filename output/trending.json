@@ -1,138 +1,142 @@
 {
-  "generated_at": "2026-12-23 00:50:19 UTC",
+  "generated_at": "2026-12-23 09:15:19 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "Ice cream brand Hocco raises Rs 460 Cr from Belgian investment firm Sofina",
-      "score": 31.09,
+      "title": "OYO-parent PRISM initiates Rs 2,500 Cr debt prepayment post stock market listing",
+      "score": 29.48,
       "source_count": 2,
-      "published_at": "2026-12-23 00:30 UTC",
+      "published_at": "2026-12-23 07:54 UTC",
       "topic": "business",
       "sources": [
         {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/hocco-raises-460-cr-from-sofina-in-a-mix-of-primary-and-secondary-share-sale-11797939542653.html"
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/industry/services/hotels-/-restaurants/oyo-parent-prism-initiates-rs-2500-crore-debt-prepayment-after-five-days-of-stock-market-listing/articleshow/136972648.cms"
         },
         {
           "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/ice-cream-brand-hocco-raises-rs-460-cr-belgian-investment-firm-sofina"
+          "url": "https://yourstory.com/2026/12/oyo-parent-prism-initiates-rs-2500-cr-debt-prepayment-post-stock-market-listing"
         }
       ]
     },
     {
-      "title": "Facebook India’s ad engine drives fastest growth in four years",
-      "score": 17.97,
-      "source_count": 1,
-      "published_at": "2026-12-23 00:30 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/facebook-india-s-ad-business-zooms-it-to-fastest-growth-in-four-years-11797914629521.html"
-        }
-      ]
-    },
-    {
-      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "score": 16.3,
-      "source_count": 1,
-      "published_at": "2026-12-22 22:54 UTC",
-      "topic": "tech",
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
-        }
-      ]
-    },
-    {
-      "title": "Japan’s Marubeni, Mt K Kapital launch $450 million India real estate fund",
-      "score": 15.93,
-      "source_count": 1,
-      "published_at": "2026-12-22 04:58 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/marubeni-mt-k-kapital-450-million-india-real-estate-fund-11797912368223.html"
-        }
-      ]
-    },
-    {
-      "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
-      "score": 15.9,
-      "source_count": 1,
-      "published_at": "2026-12-22 19:01 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says-11797966118090.html"
-        }
-      ]
-    },
-    {
-      "title": "India beat Sri Lanka by 5 wickets in first T20I",
-      "score": 15.75,
-      "source_count": 1,
-      "published_at": "2026-12-22 17:39 UTC",
+      "title": "Nayara Energy cuts petrol, diesel prices nationwide",
+      "score": 29.16,
+      "source_count": 2,
+      "published_at": "2026-12-23 04:47 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/sports/cricket/india-beat-sri-lanka-by-five-wickets-in-first-t20i-chase-down-169-with-21-balls-to-spare/articleshow/136959697.cms"
-        }
-      ]
-    },
-    {
-      "title": "HCLTech expands partnership with Swedish commercial vehicle maker, to deploy AI-powered self-healing IT systems",
-      "score": 15.71,
-      "source_count": 1,
-      "published_at": "2026-12-22 17:13 UTC",
-      "topic": "business",
-      "sources": [
+          "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/nayara-energy-cuts-petrol-price-by-rs-5-diesel-by-rs-3/articleshow/136967642.cms"
+        },
         {
           "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/hcltech-expands-partnership-with-swedish-commercial-vehicle-maker-to-deploy-ai-powered-self-healing-it-systems-11797955075591.html"
+          "url": "https://www.livemint.com/companies/news/nayara-energy-slashes-petrol-prices-by-rs-5-a-litre-diesel-by-rs-3-across-7-000-outlets-as-crude-oil-rates-ease-11798000881016.html"
         }
       ]
     },
     {
-      "title": "India pitches Black Sea safety plan to Russia",
-      "score": 15.62,
+      "title": "Organic India launches new campaign on Kisan Diwas",
+      "score": 17.69,
       "source_count": 1,
-      "published_at": "2026-12-22 16:24 UTC",
-      "topic": "business",
+      "published_at": "2026-12-23 06:18 UTC",
+      "topic": "marketing_and_branding",
       "sources": [
         {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-shares-proposals-with-russia-ukraine-to-protect-black-sea-shipping-grain-exports-energy-infrastructure/articleshow/136957548.cms"
+          "name": "ET Brand Equity - Advertising",
+          "url": "https://brandequity.economictimes.indiatimes.com/news/research/advertising/organic-india-launches-new-campaign-on-kisan-diwas/136971903"
         }
       ]
     },
     {
-      "title": "Mainrose raises ₹15 crore in seed funding round led by Unilever Ventures",
-      "score": 15.54,
+      "title": "Can India’s AI Instinct Find Its Muse?",
+      "score": 17.61,
       "source_count": 1,
-      "published_at": "2026-12-22 15:39 UTC",
-      "topic": "business",
+      "published_at": "2026-12-23 05:30 UTC",
+      "topic": "startups",
       "sources": [
         {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/mainrose-raises-15-crore-in-seed-funding-round-led-by-unilever-ventures-126122201398_1.html"
+          "name": "Inc42",
+          "url": "https://inc42.com/features/can-indias-ai-instinct-find-its-muse/"
         }
       ]
     },
     {
-      "title": "Google Pixel 11, Pixel 11 Pro Prices to Increase by Up to Rs 15,000 in India: Report",
-      "score": 15.47,
+      "title": "Nothing Tipped to Launch a New Affordable Phone in India This Month as Firm Teases Four New Products for 2027",
+      "score": 17.53,
       "source_count": 1,
-      "published_at": "2026-12-22 14:54 UTC",
+      "published_at": "2026-12-23 04:45 UTC",
       "topic": "tech",
       "sources": [
         {
           "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/mobiles/news/google-pixel-11-pro-xl-fold-price-in-india-increase-expected-12500259"
+          "url": "https://www.gadgets360.com/mobiles/news/nothing-phone-india-launch-tipped-affordable-timeline-specifications-features-12502282"
+        }
+      ]
+    },
+    {
+      "title": "Redmi Note 18 Series Specifications Leaked Ahead of December 22 Launch; Chipset, Battery Details Surface",
+      "score": 17.42,
+      "source_count": 1,
+      "published_at": "2026-12-23 03:40 UTC",
+      "topic": "tech",
+      "sources": [
+        {
+          "name": "Gadgets 360",
+          "url": "https://www.gadgets360.com/mobiles/news/redmi-note-18-pro-max-price-launch-sale-date-specifications-features-12502037"
+        }
+      ]
+    },
+    {
+      "title": "A nuclear startup wave is taking shape in India. But investors are still wary",
+      "score": 17.23,
+      "source_count": 1,
+      "published_at": "2026-12-23 01:51 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/start-ups/a-nuclear-startup-wave-is-taking-shape-in-india-but-investors-are-still-wary-11797927943304.html"
+        }
+      ]
+    },
+    {
+      "title": "Who is Tarun Chhabra? Former Nokia India head appointed BSNL chairman and managing director for three years",
+      "score": 16.36,
+      "source_count": 1,
+      "published_at": "2026-12-23 07:54 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/who-is-tarun-chhabra-former-nokia-india-head-appointed-bsnl-chairman-and-managing-director-for-three-years-11798010890784.html"
+        }
+      ]
+    },
+    {
+      "title": "Akasa Air IPO news: Jhunjhunwala family-backed airline eyes fleet expansion before Dalal Street listing; check timeline",
+      "score": 16.34,
+      "source_count": 1,
+      "published_at": "2026-12-23 07:44 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/akasa-air-ipo-news-jhunjhunwala-family-backed-airline-eyes-fleet-expansion-before-dalal-street-listing-check-timeline-11798011114945.html"
+        }
+      ]
+    },
+    {
+      "title": "Bank of India, Canara Bank: January 2027 changes",
+      "score": 16.3,
+      "source_count": 1,
+      "published_at": "2026-12-23 07:17 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/wealth/invest/bank-of-india-canara-bank-customers-check-new-changes-and-banking-rules-from-january-2027/articleshow/136973496.cms"
         }
       ]
     }
