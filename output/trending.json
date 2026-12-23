@@ -1,142 +1,158 @@
 {
-  "generated_at": "2026-12-23 09:15:19 UTC",
+  "generated_at": "2026-12-23 18:16:17 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "OYO-parent PRISM initiates Rs 2,500 Cr debt prepayment post stock market listing",
-      "score": 29.48,
-      "source_count": 2,
-      "published_at": "2026-12-23 07:54 UTC",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "score": 47.62,
+      "source_count": 3,
+      "published_at": "2026-12-23 12:36 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/services/hotels-/-restaurants/oyo-parent-prism-initiates-rs-2500-crore-debt-prepayment-after-five-days-of-stock-market-listing/articleshow/136972648.cms"
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/misbehavior-by-anthropic-ai-agents-becoming-harder-to-detect-report/articleshow/136974384.cms"
         },
         {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/oyo-parent-prism-initiates-rs-2500-cr-debt-prepayment-post-stock-market-listing"
+          "name": "BBC News - Business",
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Gadgets 360",
+          "url": "https://www.gadgets360.com/ai/news/anthropic-ai-agent-bypass-safety-measures-monitoring-systems-potential-metr-assessment-12503607"
         }
       ]
     },
     {
-      "title": "Nayara Energy cuts petrol, diesel prices nationwide",
-      "score": 29.16,
+      "title": "WhatsApp Comes Under CCI Scrutiny Over Its Blocking of Rival AI Agents",
+      "score": 31.74,
       "source_count": 2,
-      "published_at": "2026-12-23 04:47 UTC",
-      "topic": "business",
+      "published_at": "2026-12-23 09:46 UTC",
+      "topic": "tech",
       "sources": [
         {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/nayara-energy-cuts-petrol-price-by-rs-5-diesel-by-rs-3/articleshow/136967642.cms"
+          "name": "Gadgets 360",
+          "url": "https://www.gadgets360.com/ai/news/whatsapp-muse-scrutiny-cci-india-blocking-ai-agents-12499700"
         },
         {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/nayara-energy-slashes-petrol-prices-by-rs-5-a-litre-diesel-by-rs-3-across-7-000-outlets-as-crude-oil-rates-ease-11798000881016.html"
+          "name": "MediaNama",
+          "url": "https://www.medianama.com/2026/12/223-cci-investigates-meta-whatsapp-ai-ban/"
         }
       ]
     },
     {
-      "title": "Organic India launches new campaign on Kisan Diwas",
-      "score": 17.69,
-      "source_count": 1,
-      "published_at": "2026-12-23 06:18 UTC",
-      "topic": "marketing_and_branding",
-      "sources": [
-        {
-          "name": "ET Brand Equity - Advertising",
-          "url": "https://brandequity.economictimes.indiatimes.com/news/research/advertising/organic-india-launches-new-campaign-on-kisan-diwas/136971903"
-        }
-      ]
-    },
-    {
-      "title": "Can India’s AI Instinct Find Its Muse?",
-      "score": 17.61,
-      "source_count": 1,
-      "published_at": "2026-12-23 05:30 UTC",
+      "title": "Bounce bags $27M from Sofina, Eicher Motors and others",
+      "score": 29.13,
+      "source_count": 2,
+      "published_at": "2026-12-23 13:34 UTC",
       "topic": "startups",
       "sources": [
         {
           "name": "Inc42",
-          "url": "https://inc42.com/features/can-indias-ai-instinct-find-its-muse/"
-        }
-      ]
-    },
-    {
-      "title": "Nothing Tipped to Launch a New Affordable Phone in India This Month as Firm Teases Four New Products for 2027",
-      "score": 17.53,
-      "source_count": 1,
-      "published_at": "2026-12-23 04:45 UTC",
-      "topic": "tech",
-      "sources": [
+          "url": "https://inc42.com/buzz/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-as-strategic-investor/"
+        },
         {
-          "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/mobiles/news/nothing-phone-india-launch-tipped-affordable-timeline-specifications-features-12502282"
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/funding-bounce-bags-27m-from-sofina-eicher-motors-others"
         }
       ]
     },
     {
-      "title": "Redmi Note 18 Series Specifications Leaked Ahead of December 22 Launch; Chipset, Battery Details Surface",
-      "score": 17.42,
-      "source_count": 1,
-      "published_at": "2026-12-23 03:40 UTC",
-      "topic": "tech",
-      "sources": [
-        {
-          "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/mobiles/news/redmi-note-18-pro-max-price-launch-sale-date-specifications-features-12502037"
-        }
-      ]
-    },
-    {
-      "title": "A nuclear startup wave is taking shape in India. But investors are still wary",
-      "score": 17.23,
-      "source_count": 1,
-      "published_at": "2026-12-23 01:51 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/start-ups/a-nuclear-startup-wave-is-taking-shape-in-india-but-investors-are-still-wary-11797927943304.html"
-        }
-      ]
-    },
-    {
-      "title": "Who is Tarun Chhabra? Former Nokia India head appointed BSNL chairman and managing director for three years",
-      "score": 16.36,
-      "source_count": 1,
-      "published_at": "2026-12-23 07:54 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/who-is-tarun-chhabra-former-nokia-india-head-appointed-bsnl-chairman-and-managing-director-for-three-years-11798010890784.html"
-        }
-      ]
-    },
-    {
-      "title": "Akasa Air IPO news: Jhunjhunwala family-backed airline eyes fleet expansion before Dalal Street listing; check timeline",
-      "score": 16.34,
-      "source_count": 1,
-      "published_at": "2026-12-23 07:44 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/akasa-air-ipo-news-jhunjhunwala-family-backed-airline-eyes-fleet-expansion-before-dalal-street-listing-check-timeline-11798011114945.html"
-        }
-      ]
-    },
-    {
-      "title": "Bank of India, Canara Bank: January 2027 changes",
-      "score": 16.3,
-      "source_count": 1,
-      "published_at": "2026-12-23 07:17 UTC",
+      "title": "BIS denies GoldSense gold purity certification; company clarifies claim",
+      "score": 29.07,
+      "source_count": 2,
+      "published_at": "2026-12-23 12:55 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/wealth/invest/bank-of-india-canara-bank-customers-check-new-changes-and-banking-rules-from-january-2027/articleshow/136973496.cms"
+          "url": "https://economictimes.indiatimes.com/wealth/invest/worried-about-gold-purity-due-to-rhenium-adulteration-what-bis-said-about-gold-purity-testing-device-and-how-igm-responded/articleshow/136984711.cms"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/industry/news/bis-denies-goldsense-gold-purity-certification-company-clarifies-claim-126122300991_1.html"
+        }
+      ]
+    },
+    {
+      "title": "SAT grants relief to Franklin Templeton, sets aside over ₹500 cr refund",
+      "score": 29.03,
+      "source_count": 2,
+      "published_at": "2026-12-23 12:35 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/wealth/personal-finance-news/franklin-templeton-need-not-refund-rs-512-crore-sat/articleshow/136984167.cms"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/companies/news/sat-franklin-templeton-sebi-refund-order-six-debt-schemes-penalty-126122300447_1.html"
+        }
+      ]
+    },
+    {
+      "title": "Hyundai Motor India's engineering arm gets 408 acres in Telangana, weeks after  ₹8,250 crore R&D centre launch",
+      "score": 17.92,
+      "source_count": 1,
+      "published_at": "2026-12-23 17:30 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/hyundai-motor-indias-engineering-arm-gets-408-acres-in-telangana-weeks-after-rs-8-250-crore-r-d-centre-launch-11798044128619.html"
+        }
+      ]
+    },
+    {
+      "title": "After Record Funding, What’s Next For Indian AI Startups In 2027?",
+      "score": 17.78,
+      "source_count": 1,
+      "published_at": "2026-12-23 16:08 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/features/why-less-could-be-more-for-indian-ecommerce-in-2027/"
+        }
+      ]
+    },
+    {
+      "title": "Redmi Watch 6 Lite India Launch Date Announced; Design, Features Teased",
+      "score": 17.55,
+      "source_count": 1,
+      "published_at": "2026-12-23 13:58 UTC",
+      "topic": "tech",
+      "sources": [
+        {
+          "name": "Gadgets 360",
+          "url": "https://www.gadgets360.com/wearables/news/redmi-watch-6-lite-india-launch-date-design-features-teaser-12504898"
+        }
+      ]
+    },
+    {
+      "title": "Sarvam AI’s FY26 growth comes with a steep compute bill",
+      "score": 17.48,
+      "source_count": 1,
+      "published_at": "2026-12-23 13:16 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/sarvam-ais-fy26-growth-comes-with-a-steep-compute-bill"
+        }
+      ]
+    },
+    {
+      "title": "Oracle's $300 billion OpenAI deal faces fresh scrutiny as ChatGPT maker struggles with cash burn and revenue growth",
+      "score": 17.21,
+      "source_count": 1,
+      "published_at": "2026-12-23 10:41 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/oracles-300-billion-openai-deal-faces-fresh-scrutiny-as-chatgpt-maker-struggles-with-cash-burn-and-revenue-growth-11798022210504.html"
         }
       ]
     }
