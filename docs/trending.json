@@ -1,158 +1,146 @@
 {
-  "generated_at": "2026-12-23 18:16:17 UTC",
+  "generated_at": "2026-12-24 00:57:52 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-      "score": 47.62,
-      "source_count": 3,
-      "published_at": "2026-12-23 12:36 UTC",
+      "title": "Oracle may cut 41,000 more jobs soon: Report",
+      "score": 30.42,
+      "source_count": 2,
+      "published_at": "2026-12-23 18:12 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/misbehavior-by-anthropic-ai-agents-becoming-harder-to-detect-report/articleshow/136974384.cms"
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/oracle-layoffs-soon-larry-ellisons-263-billion-ai-bet-sparks-fears-of-41000-more-job-cuts-as-employees-face-100-hour-workweeks-and-sleepless-nights/articleshow/136992328.cms"
         },
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/oracle-weighs-cutting-over-41-000-jobs-to-shrink-workforce-below-100-000-amid-95-billion-ai-bet-report-11798032082725.html"
+        }
+      ]
+    },
+    {
+      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+      "score": 29.59,
+      "source_count": 2,
+      "published_at": "2026-12-24 00:39 UTC",
+      "topic": "business",
+      "sources": [
         {
           "name": "BBC News - Business",
-          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/ai/news/anthropic-ai-agent-bypass-safety-measures-monitoring-systems-potential-metr-assessment-12503607"
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/"
         }
       ]
     },
     {
-      "title": "WhatsApp Comes Under CCI Scrutiny Over Its Blocking of Rival AI Agents",
-      "score": 31.74,
+      "title": "Clint Eastwood's daughter reveals final health update",
+      "score": 29.44,
       "source_count": 2,
-      "published_at": "2026-12-23 09:46 UTC",
-      "topic": "tech",
-      "sources": [
-        {
-          "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/ai/news/whatsapp-muse-scrutiny-cci-india-blocking-ai-agents-12499700"
-        },
-        {
-          "name": "MediaNama",
-          "url": "https://www.medianama.com/2026/12/223-cci-investigates-meta-whatsapp-ai-ban/"
-        }
-      ]
-    },
-    {
-      "title": "Bounce bags $27M from Sofina, Eicher Motors and others",
-      "score": 29.13,
-      "source_count": 2,
-      "published_at": "2026-12-23 13:34 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-as-strategic-investor/"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/funding-bounce-bags-27m-from-sofina-eicher-motors-others"
-        }
-      ]
-    },
-    {
-      "title": "BIS denies GoldSense gold purity certification; company clarifies claim",
-      "score": 29.07,
-      "source_count": 2,
-      "published_at": "2026-12-23 12:55 UTC",
+      "published_at": "2026-12-23 23:10 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/wealth/invest/worried-about-gold-purity-due-to-rhenium-adulteration-what-bis-said-about-gold-purity-testing-device-and-how-igm-responded/articleshow/136984711.cms"
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/clint-eastwood-was-enjoying-his-downtime-weeks-before-his-death-at-96-what-daughter-alison-revealed-about-his-health-and-final-days-at-california-home/articleshow/136981734.cms"
         },
         {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/industry/news/bis-denies-goldsense-gold-purity-certification-company-clarifies-claim-126122300991_1.html"
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/"
         }
       ]
     },
     {
-      "title": "SAT grants relief to Franklin Templeton, sets aside over ₹500 cr refund",
-      "score": 29.03,
-      "source_count": 2,
-      "published_at": "2026-12-23 12:35 UTC",
+      "title": "India's walking the tech talk on AI path",
+      "score": 17.9,
+      "source_count": 1,
+      "published_at": "2026-12-24 00:00 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/wealth/personal-finance-news/franklin-templeton-need-not-refund-rs-512-crore-sat/articleshow/136984167.cms"
-        },
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/sat-franklin-templeton-sebi-refund-order-six-debt-schemes-penalty-126122300447_1.html"
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-exports-of-ai-enabling-input-materials-parts-double-to-8-8-billion-in-apr-sept/articleshow/136995391.cms"
         }
       ]
     },
     {
-      "title": "Hyundai Motor India's engineering arm gets 408 acres in Telangana, weeks after  ₹8,250 crore R&D centre launch",
-      "score": 17.92,
+      "title": "India tech funding holds steady at $11.9B as deal activity contracts: Tracxn",
+      "score": 16.52,
       "source_count": 1,
-      "published_at": "2026-12-23 17:30 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/hyundai-motor-indias-engineering-arm-gets-408-acres-in-telangana-weeks-after-rs-8-250-crore-r-d-centre-launch-11798044128619.html"
-        }
-      ]
-    },
-    {
-      "title": "After Record Funding, What’s Next For Indian AI Startups In 2027?",
-      "score": 17.78,
-      "source_count": 1,
-      "published_at": "2026-12-23 16:08 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/features/why-less-could-be-more-for-indian-ecommerce-in-2027/"
-        }
-      ]
-    },
-    {
-      "title": "Redmi Watch 6 Lite India Launch Date Announced; Design, Features Teased",
-      "score": 17.55,
-      "source_count": 1,
-      "published_at": "2026-12-23 13:58 UTC",
-      "topic": "tech",
-      "sources": [
-        {
-          "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/wearables/news/redmi-watch-6-lite-india-launch-date-design-features-teaser-12504898"
-        }
-      ]
-    },
-    {
-      "title": "Sarvam AI’s FY26 growth comes with a steep compute bill",
-      "score": 17.48,
-      "source_count": 1,
-      "published_at": "2026-12-23 13:16 UTC",
+      "published_at": "2026-12-23 10:42 UTC",
       "topic": "startups",
       "sources": [
         {
           "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/sarvam-ais-fy26-growth-comes-with-a-steep-compute-bill"
+          "url": "https://yourstory.com/2026/12/india-tech-funding-holds-steady-at-usd-119b-deal-activity-contracts"
         }
       ]
     },
     {
-      "title": "Oracle's $300 billion OpenAI deal faces fresh scrutiny as ChatGPT maker struggles with cash burn and revenue growth",
-      "score": 17.21,
+      "title": "Marubeni looking to step up India investments",
+      "score": 16.4,
       "source_count": 1,
-      "published_at": "2026-12-23 10:41 UTC",
+      "published_at": "2026-12-24 00:00 UTC",
       "topic": "business",
       "sources": [
         {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/oracles-300-billion-openai-deal-faces-fresh-scrutiny-as-chatgpt-maker-struggles-with-cash-burn-and-revenue-growth-11798022210504.html"
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/japans-marubeni-corp-looking-to-step-up-india-investments-for-10x-growth-in-10-years-says-md-susumu-wakamori/articleshow/136995284.cms"
+        }
+      ]
+    },
+    {
+      "title": "Centre's petroleum revenue down 24% in H1 FY27",
+      "score": 16.4,
+      "source_count": 1,
+      "published_at": "2026-12-24 00:00 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/centres-petroleum-revenues-run-dry-as-it-keeps-global-price-turmoil-at-bay/articleshow/136994794.cms"
+        }
+      ]
+    },
+    {
+      "title": "Google Gemini Helium AI Model Launched With Faster Coding, Lower Token Usage: Features, Availability",
+      "score": 16.29,
+      "source_count": 1,
+      "published_at": "2026-12-23 08:35 UTC",
+      "topic": "tech",
+      "sources": [
+        {
+          "name": "Gadgets 360",
+          "url": "https://www.gadgets360.com/ai/news/google-gemini-helium-ai-model-roll-out-features-availability-12503156"
+        }
+      ]
+    },
+    {
+      "title": "Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "score": 15.83,
+      "source_count": 1,
+      "published_at": "2026-12-23 18:30 UTC",
+      "topic": "tech",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/"
+        }
+      ]
+    },
+    {
+      "title": "Roku's home screen is recommending Fox apps following acquisition",
+      "score": 15.71,
+      "source_count": 1,
+      "published_at": "2026-12-23 17:20 UTC",
+      "topic": "tech",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/"
         }
       ]
     }
