@@ -1,158 +1,138 @@
 {
-  "generated_at": "2026-12-24 17:58:10 UTC",
+  "generated_at": "2026-12-24 22:25:03 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "Money supply growth has weaker impact on inflation since FIT: RBI bulletin",
-      "score": 30.82,
+      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse",
+      "score": 27.05,
       "source_count": 2,
-      "published_at": "2026-12-24 15:01 UTC",
+      "published_at": "2026-12-23 21:40 UTC",
+      "topic": "tech",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
+        }
+      ]
+    },
+    {
+      "title": "What Are Stablecoins? How USDT, USDC, and Dollar-Pegged Cryptocurrencies Work",
+      "score": 16.68,
+      "source_count": 1,
+      "published_at": "2026-12-25 14:30 UTC",
+      "topic": "tech",
+      "sources": [
+        {
+          "name": "Gadgets 360",
+          "url": "https://www.gadgets360.com/cryptocurrency/features/what-are-stablecoins-usdt-usdc-dollar-pegged-cryptocurrencies-process-crypto-explainers-tether-usd-coin-12472992"
+        }
+      ]
+    },
+    {
+      "title": "As AI gets smarter, human judgement gets costlier",
+      "score": 16.15,
+      "source_count": 1,
+      "published_at": "2026-12-24 19:03 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/economy/indicators/money-supply-growth-may-no-longer-fuel-inflation-as-strongly-as-before-rbi-bulletin/articleshow/137018442.cms"
-        },
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/finance/news/money-supply-growth-has-weaker-impact-on-inflation-since-fit-rbi-bulletin-126122401216_1.html"
+          "url": "https://economictimes.indiatimes.com/ai/ai-insights/india-inc-finds-human-judgement-precious-as-ai-seeps-in/articleshow/137026257.cms"
         }
       ]
     },
     {
-      "title": "Sarvam AI loss widens to ₹366 cr in FY26; GPU, infra spend at ₹340 cr",
-      "score": 30.34,
-      "source_count": 2,
-      "published_at": "2026-12-24 10:28 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/technology/tech-news/sarvam-ai-loss-widens-to-366-cr-in-fy26-gpu-infra-spend-at-340-cr-126122400655_1.html"
-        },
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/sarvams-fy26-net-loss-widens-to-%e2%82%b9366-cr-as-gpu-costs-surge/"
-        }
-      ]
-    },
-    {
-      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-      "score": 29.49,
-      "source_count": 2,
-      "published_at": "2026-12-24 16:40 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "BBC News - Business",
-          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
-        }
-      ]
-    },
-    {
-      "title": "Accel-Backed Scripbox Files IPO Papers Via Confidential Route",
-      "score": 29.22,
-      "source_count": 2,
-      "published_at": "2026-12-24 14:07 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/accel-backed-scripbox-files-ipo-papers-via-confidential-route/"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/scripbox-files-confidential-ipo-papers-with-sebi"
-        }
-      ]
-    },
-    {
-      "title": "Now, CSB Bank Hit With A Cyberattack With Customer Accounts Compromised",
-      "score": 29.19,
-      "source_count": 2,
-      "published_at": "2026-12-24 13:46 UTC",
+      "title": "Shoffr boardroom battle: EV cab startup co-founder moves NCLT, alleges financial lapses— what we know",
+      "score": 16.01,
+      "source_count": 1,
+      "published_at": "2026-12-24 17:45 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/csb-bank-flags-cyberattack-after-suspicious-transactions-in-customer-accounts-are-your-deposits-safe-what-to-know-11798118669818.html"
-        },
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/now-csb-bank-hit-with-a-cyberattack-with-customer-accounts-compromised/"
+          "url": "https://www.livemint.com/companies/news/shoffr-boardroom-battle-ev-cab-startup-co-founder-moves-nclt-alleges-financial-lapses-what-we-know-11798131942333.html"
         }
       ]
     },
     {
-      "title": "No fake discounts? New shopping rules kick in Jan 1",
-      "score": 29.08,
-      "source_count": 2,
-      "published_at": "2026-12-24 12:47 UTC",
+      "title": "MeitY proposes AI framework to extend accountability across lifecycle",
+      "score": 16.01,
+      "source_count": 1,
+      "published_at": "2026-12-24 17:43 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/industry/news/meity-proposes-ai-framework-to-extend-accountability-across-lifecycle-126122401360_1.html"
+        }
+      ]
+    },
+    {
+      "title": "India beat Sri Lanka by 30 runs, seal series 2-0",
+      "score": 15.99,
+      "source_count": 1,
+      "published_at": "2026-12-24 17:32 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/services/retail/no-more-sneaky-discounts-new-e-commerce-rules-set-to-kick-in-from-january-1/articleshow/137012193.cms"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/new-ecommerce-rules-january-1-target-dark-patterns-misleading-discounts"
+          "url": "https://economictimes.indiatimes.com/news/sports/cricket/ishan-kishans-82-indias-bowling-blitz-sink-sri-lanka-as-hosts-win-by-30-runs-to-seal-series-2-0/articleshow/137023394.cms"
         }
       ]
     },
     {
-      "title": "Beyond Drones And Warehouses: Where India’s Physical AI Opportunity Lies",
-      "score": 17.83,
+      "title": "Oracle layoffs: What co-CEO Mike Sicilia said about AI, retraining and hiring as reports of 40,000+ job cuts go viral",
+      "score": 15.97,
       "source_count": 1,
-      "published_at": "2026-12-24 16:19 UTC",
+      "published_at": "2026-12-24 17:20 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/oracle-layoffs-what-co-ceo-mike-sicilia-said-about-ai-retraining-and-hiring-as-reports-of-40-000-job-cuts-go-viral-11798130241151.html"
+        }
+      ]
+    },
+    {
+      "title": "Nvidia stock faces a new test beyond AI",
+      "score": 15.9,
+      "source_count": 1,
+      "published_at": "2026-12-24 16:39 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/world/business/nvidia-stock-faces-a-new-test-beyond-ai-can-jensen-huang-restore-trust-after-his-apology-as-sps-downgrade-governance-concerns-and-china-chip-restrictions-threaten-investor-confidence-and-future-growth/articleshow/137016008.cms"
+        }
+      ]
+    },
+    {
+      "title": "OMCs face ₹1.4 trn funding need in FY27; debt may rise:CareEdge",
+      "score": 15.9,
+      "source_count": 1,
+      "published_at": "2026-12-24 16:38 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/companies/news/omcs-face-1-4-trn-funding-need-in-fy27-debt-may-rise-careedge-126122401365_1.html"
+        }
+      ]
+    },
+    {
+      "title": "MeitY Proposes Rules For AI Agents Making Payments, Sharing Data",
+      "score": 15.78,
+      "source_count": 1,
+      "published_at": "2026-12-24 15:28 UTC",
       "topic": "startups",
       "sources": [
         {
           "name": "Inc42",
-          "url": "https://inc42.com/features/beyond-drones-and-warehouses-where-indias-physical-ai-opportunity-lies/"
-        }
-      ]
-    },
-    {
-      "title": "Hollow Knight: Silksong's Second Expansion, Steelslayer, Announced; Launch Set for 2027",
-      "score": 17.28,
-      "source_count": 1,
-      "published_at": "2026-12-24 11:03 UTC",
-      "topic": "tech",
-      "sources": [
-        {
-          "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/games/news/hollow-knight-silksong-steelslayer-second-free-dlc-announced-launch-2027-12508410"
-        }
-      ]
-    },
-    {
-      "title": "AI-native units, nano centres, key leadership roles: Major trends driving the GCC boom in India",
-      "score": 17.17,
-      "source_count": 1,
-      "published_at": "2026-12-24 09:58 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/2026-review-major-trends-driving-the-gcc-boom-in-india"
-        }
-      ]
-    },
-    {
-      "title": "Nothing Phone (4c) India Launch on December 28: Here’s First Look at New Design",
-      "score": 17.03,
-      "source_count": 1,
-      "published_at": "2026-12-24 08:37 UTC",
-      "topic": "tech",
-      "sources": [
-        {
-          "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/mobiles/news/nothing-phone-4c-india-launch-date-announced-design-revealed-specifications-features-12507677"
+          "url": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/"
         }
       ]
     }
