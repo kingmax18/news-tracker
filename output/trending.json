@@ -1,142 +1,158 @@
 {
-  "generated_at": "2026-12-24 09:32:33 UTC",
+  "generated_at": "2026-12-24 17:58:10 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "Indian banks seek to enhance cyber insurance coverage as AI risks mount",
-      "score": 30.81,
+      "title": "Money supply growth has weaker impact on inflation since FIT: RBI bulletin",
+      "score": 30.82,
       "source_count": 2,
-      "published_at": "2026-12-24 06:34 UTC",
+      "published_at": "2026-12-24 15:01 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/sbi-bank-of-baroda-icici-bank-axis-bank-seek-to-expand-cyber-insurance-coverage-as-ai-risks-mount/articleshow/137004946.cms"
+          "url": "https://economictimes.indiatimes.com/news/economy/indicators/money-supply-growth-may-no-longer-fuel-inflation-as-strongly-as-before-rbi-bulletin/articleshow/137018442.cms"
         },
         {
           "name": "Business Standard",
-          "url": "https://www.business-standard.com/industry/banking/indian-banks-seek-to-enhance-cyber-insurance-coverage-as-ai-risks-mount-126122400320_1.html"
+          "url": "https://www.business-standard.com/finance/news/money-supply-growth-has-weaker-impact-on-inflation-since-fit-rbi-bulletin-126122401216_1.html"
         }
       ]
     },
     {
-      "title": "NPCI defers UPI MDR rollout indefinitely, leaving fintech firms in limbo",
-      "score": 29.34,
+      "title": "Sarvam AI loss widens to ₹366 cr in FY26; GPU, infra spend at ₹340 cr",
+      "score": 30.34,
       "source_count": 2,
-      "published_at": "2026-12-24 06:48 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/govt-defers-upi-mdr-rollout-no-clarity-on-fresh-timeline/"
-        },
-        {
-          "name": "MediaNama",
-          "url": "https://www.medianama.com/2026/12/223-npci-defers-upi-mdr-implementation-deferred/"
-        }
-      ]
-    },
-    {
-      "title": "Toshiba ZXSP 75-Inch, 85-Inch RGB MiniLED TVs Launched in India",
-      "score": 17.74,
-      "source_count": 1,
-      "published_at": "2026-12-24 07:00 UTC",
-      "topic": "tech",
-      "sources": [
-        {
-          "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/smart-home/news/toshiba-rgb-miniled-tv-zxsp-series-price-in-india-launch-specifications-features-12507295"
-        }
-      ]
-    },
-    {
-      "title": "[Update] Unacademy Cofounders Launch AI, Deeptech Fund Longshot Capital",
-      "score": 17.66,
-      "source_count": 1,
-      "published_at": "2026-12-24 06:15 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/unacademy-cofounders-plan-%e2%82%b9700-cr-ai-deeptech-fund-longshot-capital/"
-        }
-      ]
-    },
-    {
-      "title": "India’s EV companies are exploring revenue streams beyond vehicle sales",
-      "score": 17.61,
-      "source_count": 1,
-      "published_at": "2026-12-24 05:46 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/indias-ev-companies-are-exploring-revenue-streams-beyond-vehicle-sales"
-        }
-      ]
-    },
-    {
-      "title": "Nothing Phone (4c) Design Renders and Key Specifications Surface Online Ahead of Anticipated India Launch",
-      "score": 17.34,
-      "source_count": 1,
-      "published_at": "2026-12-24 03:12 UTC",
-      "topic": "tech",
-      "sources": [
-        {
-          "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/mobiles/news/nothing-phone-4c-india-launch-leaked-design-chipset-display-specifications-features-12506636"
-        }
-      ]
-    },
-    {
-      "title": "Ather Revs Up In 2026, The AI Funding Boom & More",
-      "score": 17.27,
-      "source_count": 1,
-      "published_at": "2026-12-24 02:30 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/ather-revs-up-in-2026-the-ai-funding-boom-more/"
-        }
-      ]
-    },
-    {
-      "title": "India Inc gets its growth mojo back after 2 years",
-      "score": 17.21,
-      "source_count": 1,
-      "published_at": "2026-12-24 01:58 UTC",
+      "published_at": "2026-12-24 10:28 UTC",
       "topic": "business",
       "sources": [
         {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/corporate-indias-resilience-on-show-even-as-rising-costs-weigh/articleshow/137000559.cms"
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/technology/tech-news/sarvam-ai-loss-widens-to-366-cr-in-fy26-gpu-infra-spend-at-340-cr-126122400655_1.html"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/sarvams-fy26-net-loss-widens-to-%e2%82%b9366-cr-as-gpu-costs-surge/"
         }
       ]
     },
     {
-      "title": "Fastrack Bags rolls out ‘Fastrack Got Your Back!’ campaign with Siddhant Chaturvedi",
-      "score": 16.44,
-      "source_count": 1,
-      "published_at": "2026-12-24 08:56 UTC",
-      "topic": "marketing_and_branding",
+      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "score": 29.49,
+      "source_count": 2,
+      "published_at": "2026-12-24 16:40 UTC",
+      "topic": "business",
       "sources": [
         {
-          "name": "ET Brand Equity - Advertising",
-          "url": "https://brandequity.economictimes.indiatimes.com/news/research/advertising/fastrack-bags-rolls-out-fastrack-got-your-back-campaign-with-siddhant-chaturvedi/137008903"
+          "name": "BBC News - Business",
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
         }
       ]
     },
     {
-      "title": "Air India has moved past operational impact of crash, looks to accelerate turnaround: Chandrasekaran",
-      "score": 16.43,
-      "source_count": 1,
-      "published_at": "2026-12-24 08:53 UTC",
+      "title": "Accel-Backed Scripbox Files IPO Papers Via Confidential Route",
+      "score": 29.22,
+      "source_count": 2,
+      "published_at": "2026-12-24 14:07 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/accel-backed-scripbox-files-ipo-papers-via-confidential-route/"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/scripbox-files-confidential-ipo-papers-with-sebi"
+        }
+      ]
+    },
+    {
+      "title": "Now, CSB Bank Hit With A Cyberattack With Customer Accounts Compromised",
+      "score": 29.19,
+      "source_count": 2,
+      "published_at": "2026-12-24 13:46 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/air-india-has-moved-past-operational-impact-of-crash-looks-to-accelerate-turnaround-chandrasekaran-11798099693514.html"
+          "url": "https://www.livemint.com/companies/news/csb-bank-flags-cyberattack-after-suspicious-transactions-in-customer-accounts-are-your-deposits-safe-what-to-know-11798118669818.html"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/now-csb-bank-hit-with-a-cyberattack-with-customer-accounts-compromised/"
+        }
+      ]
+    },
+    {
+      "title": "No fake discounts? New shopping rules kick in Jan 1",
+      "score": 29.08,
+      "source_count": 2,
+      "published_at": "2026-12-24 12:47 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/industry/services/retail/no-more-sneaky-discounts-new-e-commerce-rules-set-to-kick-in-from-january-1/articleshow/137012193.cms"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/new-ecommerce-rules-january-1-target-dark-patterns-misleading-discounts"
+        }
+      ]
+    },
+    {
+      "title": "Beyond Drones And Warehouses: Where India’s Physical AI Opportunity Lies",
+      "score": 17.83,
+      "source_count": 1,
+      "published_at": "2026-12-24 16:19 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/features/beyond-drones-and-warehouses-where-indias-physical-ai-opportunity-lies/"
+        }
+      ]
+    },
+    {
+      "title": "Hollow Knight: Silksong's Second Expansion, Steelslayer, Announced; Launch Set for 2027",
+      "score": 17.28,
+      "source_count": 1,
+      "published_at": "2026-12-24 11:03 UTC",
+      "topic": "tech",
+      "sources": [
+        {
+          "name": "Gadgets 360",
+          "url": "https://www.gadgets360.com/games/news/hollow-knight-silksong-steelslayer-second-free-dlc-announced-launch-2027-12508410"
+        }
+      ]
+    },
+    {
+      "title": "AI-native units, nano centres, key leadership roles: Major trends driving the GCC boom in India",
+      "score": 17.17,
+      "source_count": 1,
+      "published_at": "2026-12-24 09:58 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/2026-review-major-trends-driving-the-gcc-boom-in-india"
+        }
+      ]
+    },
+    {
+      "title": "Nothing Phone (4c) India Launch on December 28: Here’s First Look at New Design",
+      "score": 17.03,
+      "source_count": 1,
+      "published_at": "2026-12-24 08:37 UTC",
+      "topic": "tech",
+      "sources": [
+        {
+          "name": "Gadgets 360",
+          "url": "https://www.gadgets360.com/mobiles/news/nothing-phone-4c-india-launch-date-announced-design-revealed-specifications-features-12507677"
         }
       ]
     }
