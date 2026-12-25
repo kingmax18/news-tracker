@@ -1,44 +1,44 @@
 # Daily Trending News Shortlist
-> **Generated on:** December 25, 2026 at 12:41 UTC | **Top Stories:** 10
+> **Generated on:** December 25, 2026 at 20:17 UTC | **Top Stories:** 10
 
 ---
 
-### 1. How tech outages brought 2026 to a standstill [2 sources]
-- **Topic:** `Business` | **Score:** `29.3` | **Published:** 2026-12-25 09:33 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/india/flights-payments-emails-how-tech-outages-brought-2026-to-a-standstill-again-and-again/articleshow/137036422.cms) • [YourStory](https://yourstory.com/2026/12/flights-payments-emails-how-tech-outages-brought-2026-standstill-again-again)
+### 1. Straive files DRHP with Sebi for Rs 3,000 crore IPO [3 sources]
+- **Topic:** `Business` | **Score:** `45.99` | **Published:** 2026-12-25 13:20 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/markets/ipos/fpos/eqt-backed-straive-files-drhp-with-sebi-for-rs-3000-crore-ipo-issue-to-be-entirely-ofs/articleshow/137038313.cms) • [Livemint - Companies & Markets](https://www.livemint.com/companies/news/eqtbacked-straive-files-drhp-for-rs-3-000-crore-ipo-entire-issue-to-be-ofs-check-details-11798201224079.html) • [YourStory](https://yourstory.com/2026/12/straive-files-draft-papers-for-rs-3000-cr-ipo-entire-issue-to-be-ofs-by-eqt)
 
-### 2. India's retail sector eyes 10% growth in 2027 as smaller cities, AI and quick commerce drive expansion [1 source]
-- **Topic:** `Startups` | **Score:** `20.24` | **Published:** 2026-12-25 05:25 UTC
-- **Coverage:** [YourStory](https://yourstory.com/2026/12/indias-retail-sector-eyes-10-pc-growth-in-2027-as-smaller-cities-ai-and-quick-commerce-drive-expansion)
+### 2. Beyond Hormuz: India’s push for energy security [1 source]
+- **Topic:** `Business` | **Score:** `16.37` | **Published:** 2026-12-25 18:59 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/energy/oil-gas/india-invests-1-lakh-crore-in-offshore-energy-and-compressed-biogas-to-boost-energy-security/articleshow/137048423.cms)
 
-### 3. AI disruption dents Shiv Nadar, Azim Premji, Narayana Murthy’s fortunes; Nandan Nilekani off Forbes India Rich List [1 source]
-- **Topic:** `Business` | **Score:** `17.91` | **Published:** 2026-12-25 11:49 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/ai-disruption-dents-shiv-nadar-azim-premji-narayana-murthy-s-fortunes-nandan-nilekani-off-forbes-india-rich-list-11798196793470.html)
+### 3. AI will be central to how Flipkart works: Interim CEO Thiagarajan to staff [1 source]
+- **Topic:** `Business` | **Score:** `16.37` | **Published:** 2026-12-25 19:01 UTC
+- **Coverage:** [Business Standard](https://www.business-standard.com/companies/news/flipkart-minutes-quick-commerce-growth-1300-fulfilment-centres-ai-strategy-2027-126122500319_1.html)
 
-### 4. Big Tech’s $81 Bn India AI Bet: Capacity First, Cheaper Compute Later? [1 source]
-- **Topic:** `Startups` | **Score:** `17.35` | **Published:** 2026-12-25 06:28 UTC
-- **Coverage:** [Inc42](https://inc42.com/buzz/big-techs-81-bn-india-bet-capacity-first-cheaper-compute-later/)
+### 4. Bengaluru Shoffr shutdown: What is Karnataka's EV road tax policy that CEO cites as trigger in cab startup’s collapse? [1 source]
+- **Topic:** `Business` | **Score:** `16.33` | **Published:** 2026-12-25 18:41 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/bengaluru-shoffr-shutdown-what-is-karnatakas-ev-road-tax-policy-that-ceo-cites-as-trigger-in-cab-startup-s-collapse-11798222206836.html)
 
-### 5. Indo-Finnish firm takes on Instagram with 70% creator revenue share, privacy-focused, and  ₹150 crore data centre plans [1 source]
-- **Topic:** `Business` | **Score:** `16.47` | **Published:** 2026-12-25 12:23 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/indofinnish-firm-takes-on-instagram-with-70-creator-revenue-share-privacy-focused-150-crore-data-centre-plans-11798200022651.html)
+### 5. At 6 he coded, at 12 built an AI stock analyst [1 source]
+- **Topic:** `Business` | **Score:** `15.98` | **Published:** 2026-12-25 15:15 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/international/world-news/meet-the-12-year-old-london-boy-who-started-coding-at-6-and-built-an-ai-stock-analyst-for-imessage-on-a-budget-of-less-than-130/articleshow/137043960.cms)
 
-### 6. Aditya Birla Group completes Sprng Energy acquisition from Shell: Inside the  ₹17,200 cr deal; what did leadership say? [1 source]
-- **Topic:** `Business` | **Score:** `16.34` | **Published:** 2026-12-25 11:06 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/aditya-birla-group-completes-sprng-energy-acquisition-from-shell-inside-the-17-200-cr-deal-what-did-leadership-say-11798194802230.html)
+### 6. Big Offers, Uneven Rewards: Inside India’s 22 New-Age Tech IPOs Worth ₹32,860 Cr In 2026 [1 source]
+- **Topic:** `Startups` | **Score:** `15.78` | **Published:** 2026-12-25 13:23 UTC
+- **Coverage:** [Inc42](https://inc42.com/features/big-offers-uneven-rewards-inside-indias-22-new-age-tech-ipos-worth-%e2%82%b932860-cr-in-2026/)
 
-### 7. IT services industry is not disappearing’: Anand Mahindra on AI, road-reading EVs in 2027 New Year letter [1 source]
-- **Topic:** `Business` | **Score:** `16.28` | **Published:** 2026-12-25 10:35 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/it-services-industry-is-not-disappearing-anand-mahindra-on-ai-road-reading-evs-in-2027-new-year-letter-11798193203779.html)
+### 7. Why Nvidia’s $70 billion AI spending spree could slow in 2027 after S&P downgrade, chip probe [1 source]
+- **Topic:** `Business` | **Score:** `15.77` | **Published:** 2026-12-25 13:17 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/why-nvidia-s-70-billion-ai-spending-spree-could-slow-in-2027-after-s-p-downgrade-chip-probe-11798201874054.html)
 
-### 8. India's 4% deficit dream seen within reach [1 source]
-- **Topic:** `Business` | **Score:** `16.23` | **Published:** 2026-12-25 10:06 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/economy/indicators/india-may-hit-4-3-fiscal-deficit-target-bring-it-down-to-4-next-financial-year-ey/articleshow/137037546.cms)
+### 8. GTRI tells India to stay out of US job debate [1 source]
+- **Topic:** `Business` | **Score:** `15.69` | **Published:** 2026-12-25 12:28 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/economy/foreign-trade/gtri-urges-india-to-stay-out-of-trumps-us-offshoring-review-as-indian-gccs-face-uncertainty/articleshow/137040808.cms)
 
-### 9. Vijay Kedia gives AI warning to cybersecurity stock investors after 72% rally in a month [1 source]
-- **Topic:** `Business` | **Score:** `16.15` | **Published:** 2026-12-25 09:17 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/markets/stocks/news/vijay-kedia-gives-ai-warning-to-cybersecurity-stock-investors-after-72-rally-in-a-month/articleshow/137036787.cms)
+### 9. India’s next deeptech opportunity lies in industrial hubs like Rajkot, Coimbatore and Ludhiana: Ronnie Screwvala [1 source]
+- **Topic:** `Startups` | **Score:** `15.32` | **Published:** 2026-12-25 08:55 UTC
+- **Coverage:** [YourStory](https://yourstory.com/2026/12/india-next-deeptech-opportunity-rajkot-coimbatore-ludhiana-ronnie-screwvala)
 
-### 10. India has mastered startups. Now comes scale-up [1 source]
-- **Topic:** `Business` | **Score:** `16.14` | **Published:** 2026-12-25 09:16 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/company/corporate-trends/unin-budget-2027-expectations-for-startups-and-economy-gen-z-jobs-india-has-mastered-the-art-of-the-startup-now-comes-the-scale-up/articleshow/137036675.cms)
+### 10. Fearless to fragile, Team India’s strange 2026 [1 source]
+- **Topic:** `Business` | **Score:** `15.26` | **Published:** 2026-12-25 08:24 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/sports/cricket/from-fearless-to-fragile-team-indias-strange-2026/articleshow/137035988.cms)
