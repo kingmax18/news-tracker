@@ -1,138 +1,138 @@
 {
-  "generated_at": "2026-12-25 03:29:36 UTC",
+  "generated_at": "2026-12-25 12:41:56 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "Foreign airlines' ops to continue at Mumbai Airport",
-      "score": 29.26,
+      "title": "How tech outages brought 2026 to a standstill",
+      "score": 29.3,
       "source_count": 2,
-      "published_at": "2026-12-25 00:00 UTC",
+      "published_at": "2026-12-25 09:33 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/foreign-airlines-operations-to-continue-at-mumbai-airport/articleshow/137026547.cms"
+          "url": "https://economictimes.indiatimes.com/news/india/flights-payments-emails-how-tech-outages-brought-2026-to-a-standstill-again-and-again/articleshow/137036422.cms"
         },
         {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/adani-reverses-plan-to-shift-12-foreign-airlines-from-mumbai-airport-after-fadnavis-intervenes-11798100227944.html"
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/flights-payments-emails-how-tech-outages-brought-2026-standstill-again-again"
         }
       ]
     },
     {
-      "title": "CloudSEK CEO Alleges AI-Driven Attack Campaign After Exposing Ransomware Group",
-      "score": 17.77,
+      "title": "India's retail sector eyes 10% growth in 2027 as smaller cities, AI and quick commerce drive expansion",
+      "score": 20.24,
       "source_count": 1,
-      "published_at": "2026-12-25 01:17 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/cloudsek-ceo-alleges-ai-driven-attack-campaign-after-exposing-ransomware-group/"
-        }
-      ]
-    },
-    {
-      "title": "Best TWS Earbuds in India in 2026: Top Picks Across Price Segments",
-      "score": 16.4,
-      "source_count": 1,
-      "published_at": "2026-12-25 02:30 UTC",
-      "topic": "tech",
-      "sources": [
-        {
-          "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/audio/features/best-tws-earbuds-in-india-in-2026-top-picks-across-price-segments-12479480"
-        }
-      ]
-    },
-    {
-      "title": "Seven-year gap ends as Air India adds Tel Aviv flights",
-      "score": 16.25,
-      "source_count": 1,
-      "published_at": "2026-12-25 01:06 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/air-india-to-resume-mumbai-tel-aviv-direct-flights-after-seven-year-gap/articleshow/137030494.cms"
-        }
-      ]
-    },
-    {
-      "title": "Why Donald Trump thanked Air India as airline deploys new 787-9 aircraft on Mumbai-New York route from Jan 9",
-      "score": 15.19,
-      "source_count": 1,
-      "published_at": "2026-12-24 14:53 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/why-donald-trump-thanked-air-india-as-airline-deploys-new-787-9-aircraft-on-mumbai-new-york-route-from-jan-9-11798120646818.html"
-        }
-      ]
-    },
-    {
-      "title": "India’s deep-tech push: RDI Fund backs 23 projects with Rs 1,214 crore",
-      "score": 15.19,
-      "source_count": 1,
-      "published_at": "2026-12-24 14:54 UTC",
+      "published_at": "2026-12-25 05:25 UTC",
       "topic": "startups",
       "sources": [
         {
           "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/rdi-fund-backs-23-projects-with-rs-1214-crore"
+          "url": "https://yourstory.com/2026/12/indias-retail-sector-eyes-10-pc-growth-in-2027-as-smaller-cities-ai-and-quick-commerce-drive-expansion"
         }
       ]
     },
     {
-      "title": "India's economy resilient, inflation a concern: RBI",
-      "score": 15.11,
+      "title": "AI disruption dents Shiv Nadar, Azim Premji, Narayana Murthy’s fortunes; Nandan Nilekani off Forbes India Rich List",
+      "score": 17.91,
       "source_count": 1,
-      "published_at": "2026-12-24 14:09 UTC",
+      "published_at": "2026-12-25 11:49 UTC",
       "topic": "business",
       "sources": [
         {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/economy/policy/indias-inflation-becomes-more-entrenched-as-growth-stays-strong-rbi-bulletin-says/articleshow/137018264.cms"
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/ai-disruption-dents-shiv-nadar-azim-premji-narayana-murthy-s-fortunes-nandan-nilekani-off-forbes-india-rich-list-11798196793470.html"
         }
       ]
     },
     {
-      "title": "650-bps tariff cut may change India's US export game",
-      "score": 15.09,
+      "title": "Big Tech’s $81 Bn India AI Bet: Capacity First, Cheaper Compute Later?",
+      "score": 17.35,
       "source_count": 1,
-      "published_at": "2026-12-24 13:58 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-effective-us-tariff-could-fall-to-11-5-after-trade-deal-rbi-bulletin/articleshow/137018281.cms"
-        }
-      ]
-    },
-    {
-      "title": "ChatGPT, Gemini, Claude Grab 86% of New AI Web Traffic: Study",
-      "score": 15.05,
-      "source_count": 1,
-      "published_at": "2026-12-24 13:33 UTC",
-      "topic": "tech",
-      "sources": [
-        {
-          "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/ai/news/chatgpt-web-traffic-gemini-claude-models-data-onelittleweb-report-12508726"
-        }
-      ]
-    },
-    {
-      "title": "[Update] Ride-Hailing Startup Shoffr Shuts Shop",
-      "score": 15.03,
-      "source_count": 1,
-      "published_at": "2026-12-24 13:21 UTC",
+      "published_at": "2026-12-25 06:28 UTC",
       "topic": "startups",
       "sources": [
         {
           "name": "Inc42",
-          "url": "https://inc42.com/buzz/ride-hailing-startup-shoffr-halts-services-amid-precarious-financial-condition/"
+          "url": "https://inc42.com/buzz/big-techs-81-bn-india-bet-capacity-first-cheaper-compute-later/"
+        }
+      ]
+    },
+    {
+      "title": "Indo-Finnish firm takes on Instagram with 70% creator revenue share, privacy-focused, and  ₹150 crore data centre plans",
+      "score": 16.47,
+      "source_count": 1,
+      "published_at": "2026-12-25 12:23 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/indofinnish-firm-takes-on-instagram-with-70-creator-revenue-share-privacy-focused-150-crore-data-centre-plans-11798200022651.html"
+        }
+      ]
+    },
+    {
+      "title": "Aditya Birla Group completes Sprng Energy acquisition from Shell: Inside the  ₹17,200 cr deal; what did leadership say?",
+      "score": 16.34,
+      "source_count": 1,
+      "published_at": "2026-12-25 11:06 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/aditya-birla-group-completes-sprng-energy-acquisition-from-shell-inside-the-17-200-cr-deal-what-did-leadership-say-11798194802230.html"
+        }
+      ]
+    },
+    {
+      "title": "IT services industry is not disappearing’: Anand Mahindra on AI, road-reading EVs in 2027 New Year letter",
+      "score": 16.28,
+      "source_count": 1,
+      "published_at": "2026-12-25 10:35 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/it-services-industry-is-not-disappearing-anand-mahindra-on-ai-road-reading-evs-in-2027-new-year-letter-11798193203779.html"
+        }
+      ]
+    },
+    {
+      "title": "India's 4% deficit dream seen within reach",
+      "score": 16.23,
+      "source_count": 1,
+      "published_at": "2026-12-25 10:06 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/economy/indicators/india-may-hit-4-3-fiscal-deficit-target-bring-it-down-to-4-next-financial-year-ey/articleshow/137037546.cms"
+        }
+      ]
+    },
+    {
+      "title": "Vijay Kedia gives AI warning to cybersecurity stock investors after 72% rally in a month",
+      "score": 16.15,
+      "source_count": 1,
+      "published_at": "2026-12-25 09:17 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/vijay-kedia-gives-ai-warning-to-cybersecurity-stock-investors-after-72-rally-in-a-month/articleshow/137036787.cms"
+        }
+      ]
+    },
+    {
+      "title": "India has mastered startups. Now comes scale-up",
+      "score": 16.14,
+      "source_count": 1,
+      "published_at": "2026-12-25 09:16 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/unin-budget-2027-expectations-for-startups-and-economy-gen-z-jobs-india-has-mastered-the-art-of-the-startup-now-comes-the-scale-up/articleshow/137036675.cms"
         }
       ]
     }
