@@ -1,138 +1,138 @@
 {
-  "generated_at": "2026-12-24 22:25:03 UTC",
+  "generated_at": "2026-12-25 03:29:36 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse",
-      "score": 27.05,
+      "title": "Foreign airlines' ops to continue at Mumbai Airport",
+      "score": 29.26,
       "source_count": 2,
-      "published_at": "2026-12-23 21:40 UTC",
-      "topic": "tech",
+      "published_at": "2026-12-25 00:00 UTC",
+      "topic": "business",
       "sources": [
         {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown"
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/foreign-airlines-operations-to-continue-at-mumbai-airport/articleshow/137026547.cms"
         },
         {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
-        }
-      ]
-    },
-    {
-      "title": "What Are Stablecoins? How USDT, USDC, and Dollar-Pegged Cryptocurrencies Work",
-      "score": 16.68,
-      "source_count": 1,
-      "published_at": "2026-12-25 14:30 UTC",
-      "topic": "tech",
-      "sources": [
-        {
-          "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/cryptocurrency/features/what-are-stablecoins-usdt-usdc-dollar-pegged-cryptocurrencies-process-crypto-explainers-tether-usd-coin-12472992"
-        }
-      ]
-    },
-    {
-      "title": "As AI gets smarter, human judgement gets costlier",
-      "score": 16.15,
-      "source_count": 1,
-      "published_at": "2026-12-24 19:03 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/ai/ai-insights/india-inc-finds-human-judgement-precious-as-ai-seeps-in/articleshow/137026257.cms"
-        }
-      ]
-    },
-    {
-      "title": "Shoffr boardroom battle: EV cab startup co-founder moves NCLT, alleges financial lapses— what we know",
-      "score": 16.01,
-      "source_count": 1,
-      "published_at": "2026-12-24 17:45 UTC",
-      "topic": "business",
-      "sources": [
-        {
           "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/shoffr-boardroom-battle-ev-cab-startup-co-founder-moves-nclt-alleges-financial-lapses-what-we-know-11798131942333.html"
+          "url": "https://www.livemint.com/companies/news/adani-reverses-plan-to-shift-12-foreign-airlines-from-mumbai-airport-after-fadnavis-intervenes-11798100227944.html"
         }
       ]
     },
     {
-      "title": "MeitY proposes AI framework to extend accountability across lifecycle",
-      "score": 16.01,
+      "title": "CloudSEK CEO Alleges AI-Driven Attack Campaign After Exposing Ransomware Group",
+      "score": 17.77,
       "source_count": 1,
-      "published_at": "2026-12-24 17:43 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/industry/news/meity-proposes-ai-framework-to-extend-accountability-across-lifecycle-126122401360_1.html"
-        }
-      ]
-    },
-    {
-      "title": "India beat Sri Lanka by 30 runs, seal series 2-0",
-      "score": 15.99,
-      "source_count": 1,
-      "published_at": "2026-12-24 17:32 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/sports/cricket/ishan-kishans-82-indias-bowling-blitz-sink-sri-lanka-as-hosts-win-by-30-runs-to-seal-series-2-0/articleshow/137023394.cms"
-        }
-      ]
-    },
-    {
-      "title": "Oracle layoffs: What co-CEO Mike Sicilia said about AI, retraining and hiring as reports of 40,000+ job cuts go viral",
-      "score": 15.97,
-      "source_count": 1,
-      "published_at": "2026-12-24 17:20 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/oracle-layoffs-what-co-ceo-mike-sicilia-said-about-ai-retraining-and-hiring-as-reports-of-40-000-job-cuts-go-viral-11798130241151.html"
-        }
-      ]
-    },
-    {
-      "title": "Nvidia stock faces a new test beyond AI",
-      "score": 15.9,
-      "source_count": 1,
-      "published_at": "2026-12-24 16:39 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/world/business/nvidia-stock-faces-a-new-test-beyond-ai-can-jensen-huang-restore-trust-after-his-apology-as-sps-downgrade-governance-concerns-and-china-chip-restrictions-threaten-investor-confidence-and-future-growth/articleshow/137016008.cms"
-        }
-      ]
-    },
-    {
-      "title": "OMCs face ₹1.4 trn funding need in FY27; debt may rise:CareEdge",
-      "score": 15.9,
-      "source_count": 1,
-      "published_at": "2026-12-24 16:38 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/omcs-face-1-4-trn-funding-need-in-fy27-debt-may-rise-careedge-126122401365_1.html"
-        }
-      ]
-    },
-    {
-      "title": "MeitY Proposes Rules For AI Agents Making Payments, Sharing Data",
-      "score": 15.78,
-      "source_count": 1,
-      "published_at": "2026-12-24 15:28 UTC",
+      "published_at": "2026-12-25 01:17 UTC",
       "topic": "startups",
       "sources": [
         {
           "name": "Inc42",
-          "url": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/"
+          "url": "https://inc42.com/buzz/cloudsek-ceo-alleges-ai-driven-attack-campaign-after-exposing-ransomware-group/"
+        }
+      ]
+    },
+    {
+      "title": "Best TWS Earbuds in India in 2026: Top Picks Across Price Segments",
+      "score": 16.4,
+      "source_count": 1,
+      "published_at": "2026-12-25 02:30 UTC",
+      "topic": "tech",
+      "sources": [
+        {
+          "name": "Gadgets 360",
+          "url": "https://www.gadgets360.com/audio/features/best-tws-earbuds-in-india-in-2026-top-picks-across-price-segments-12479480"
+        }
+      ]
+    },
+    {
+      "title": "Seven-year gap ends as Air India adds Tel Aviv flights",
+      "score": 16.25,
+      "source_count": 1,
+      "published_at": "2026-12-25 01:06 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/air-india-to-resume-mumbai-tel-aviv-direct-flights-after-seven-year-gap/articleshow/137030494.cms"
+        }
+      ]
+    },
+    {
+      "title": "Why Donald Trump thanked Air India as airline deploys new 787-9 aircraft on Mumbai-New York route from Jan 9",
+      "score": 15.19,
+      "source_count": 1,
+      "published_at": "2026-12-24 14:53 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/why-donald-trump-thanked-air-india-as-airline-deploys-new-787-9-aircraft-on-mumbai-new-york-route-from-jan-9-11798120646818.html"
+        }
+      ]
+    },
+    {
+      "title": "India’s deep-tech push: RDI Fund backs 23 projects with Rs 1,214 crore",
+      "score": 15.19,
+      "source_count": 1,
+      "published_at": "2026-12-24 14:54 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/rdi-fund-backs-23-projects-with-rs-1214-crore"
+        }
+      ]
+    },
+    {
+      "title": "India's economy resilient, inflation a concern: RBI",
+      "score": 15.11,
+      "source_count": 1,
+      "published_at": "2026-12-24 14:09 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/economy/policy/indias-inflation-becomes-more-entrenched-as-growth-stays-strong-rbi-bulletin-says/articleshow/137018264.cms"
+        }
+      ]
+    },
+    {
+      "title": "650-bps tariff cut may change India's US export game",
+      "score": 15.09,
+      "source_count": 1,
+      "published_at": "2026-12-24 13:58 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-effective-us-tariff-could-fall-to-11-5-after-trade-deal-rbi-bulletin/articleshow/137018281.cms"
+        }
+      ]
+    },
+    {
+      "title": "ChatGPT, Gemini, Claude Grab 86% of New AI Web Traffic: Study",
+      "score": 15.05,
+      "source_count": 1,
+      "published_at": "2026-12-24 13:33 UTC",
+      "topic": "tech",
+      "sources": [
+        {
+          "name": "Gadgets 360",
+          "url": "https://www.gadgets360.com/ai/news/chatgpt-web-traffic-gemini-claude-models-data-onelittleweb-report-12508726"
+        }
+      ]
+    },
+    {
+      "title": "[Update] Ride-Hailing Startup Shoffr Shuts Shop",
+      "score": 15.03,
+      "source_count": 1,
+      "published_at": "2026-12-24 13:21 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/ride-hailing-startup-shoffr-halts-services-amid-precarious-financial-condition/"
         }
       ]
     }
