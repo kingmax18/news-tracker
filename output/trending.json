@@ -1,134 +1,138 @@
 {
-  "generated_at": "2026-12-26 00:42:17 UTC",
+  "generated_at": "2026-12-26 09:09:56 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "Auto sector set for another record year",
-      "score": 14.93,
-      "source_count": 1,
-      "published_at": "2026-12-26 00:00 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/auto/cars-uvs/auto-companies-riding-high-set-to-cross-new-milestones-in-2026/articleshow/137048239.cms"
-        }
-      ]
-    },
-    {
-      "title": "A look back at the European unicorns of 2026",
-      "score": 14.9,
-      "source_count": 1,
-      "published_at": "2026-12-25 23:45 UTC",
+      "title": "Rajasthan Takes 100+ Govt Websites Offline After Suspected Ransomware Threat",
+      "score": 29.37,
+      "source_count": 2,
+      "published_at": "2026-12-26 06:45 UTC",
       "topic": "startups",
       "sources": [
         {
-          "name": "TechCrunch - Startups",
-          "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/"
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/rajasthan-takes-100-govt-websites-offline-after-suspected-ransomware-threat/"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/-several-rajasthan-govt-websites-remain-inaccessible-amid-suspected-ransomware-threat"
         }
       ]
     },
     {
-      "title": "Two surprise numbers rewrote India’s story",
-      "score": 14.51,
+      "title": "Why Bengaluru Draws Half Of India’s AI Startup Funding",
+      "score": 20.9,
       "source_count": 1,
-      "published_at": "2026-12-25 05:38 UTC",
+      "published_at": "2026-12-26 08:09 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding/"
+        }
+      ]
+    },
+    {
+      "title": "Bharat Forge beats Tata and L&T to build India’s fifth-generation fighter; Baba Kalyani calls it ‘defining moment",
+      "score": 16.44,
+      "source_count": 1,
+      "published_at": "2026-12-26 08:33 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/bharat-forge-beats-tata-and-l-t-to-build-india-s-fifth-generation-fighter-baba-kalyani-calls-it-defining-moment-11798272343771.html"
+        }
+      ]
+    },
+    {
+      "title": "Who is Anupam Kumar? Why KFC and Pizza Hut India operator Devyani International CFO resigned, and what's next",
+      "score": 16.37,
+      "source_count": 1,
+      "published_at": "2026-12-26 07:57 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/people/who-is-anupam-kumar-why-kfc-and-pizza-hut-india-operator-devyani-international-cfo-resigned-and-whats-next-11798270899906.html"
+        }
+      ]
+    },
+    {
+      "title": "India's economic activity hits 13-mnth low in Nov",
+      "score": 16.08,
+      "source_count": 1,
+      "published_at": "2026-12-26 05:09 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/economy/policy/2026-twist-indian-economy-gdp-growth-two-numbers-nobody-saw-coming-rewrote-the-india-story-manufacturing/articleshow/137033193.cms"
+          "url": "https://economictimes.indiatimes.com/news/economy/indicators/indias-economic-activity-growth-hits-13-month-low-of-6-7-in-november-q3-fy27-gdp-likely-to-cool-icra/articleshow/137054027.cms"
         }
       ]
     },
     {
-      "title": "Best AI Tools of 2026: ChatGPT, Gemini, Claude, Perplexity and More",
-      "score": 14.5,
+      "title": "Unacademy co-founders Roman Saini, Sumit Jain launch Longshot Capital;  ₹700 cr fund to back AI and deeptech startups",
+      "score": 15.96,
       "source_count": 1,
-      "published_at": "2026-12-25 05:30 UTC",
-      "topic": "tech",
+      "published_at": "2026-12-25 13:35 UTC",
+      "topic": "business",
       "sources": [
         {
-          "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/ai/features/best-ai-tools-2026-chatgpt-gemini-claude-perplexity-12483447"
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/unacademy-co-founders-roman-saini-sumit-jain-launch-longshot-capital-rs-700-cr-fund-to-back-ai-and-deeptech-startups-11798203187162.html"
         }
       ]
     },
     {
-      "title": "NATO member Finland shoots down Russian missile",
-      "score": 14.45,
+      "title": "King Charles champions humanity in AI-driven world",
+      "score": 15.93,
       "source_count": 1,
-      "published_at": "2026-12-25 19:25 UTC",
+      "published_at": "2026-12-26 03:39 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/defence/russian-cruise-missile-shot-down-over-nato-member-finland-alliance-warns-of-dangerous-escalation/articleshow/137048440.cms"
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/king-charles-urges-compassion-over-technology-in-christmas-message-reflects-on-changing-world/articleshow/137052736.cms"
         }
       ]
     },
     {
-      "title": "BIS issues new standard for kids' plastic products",
-      "score": 14.45,
+      "title": "From Traya To Yu Foods— Indian Startups Raised About $184.7 Mn This Week",
+      "score": 15.91,
       "source_count": 1,
-      "published_at": "2026-12-25 19:24 UTC",
-      "topic": "business",
+      "published_at": "2026-12-26 03:30 UTC",
+      "topic": "startups",
       "sources": [
         {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/india/bis-bans-bpa-and-pvc-in-new-standard-for-childrens-plastic-feeding-products/articleshow/137048731.cms"
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/"
         }
       ]
     },
     {
-      "title": "Rahman eyes Delhi visit to mend ties; Hasina plans return to Bangladesh",
-      "score": 14.41,
+      "title": "Infosys, TCS new H-1B approvals jump in FY26, but registrations fall 90%",
+      "score": 14.96,
       "source_count": 1,
-      "published_at": "2026-12-25 19:01 UTC",
+      "published_at": "2026-12-26 08:44 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "Business Standard",
-          "url": "https://www.business-standard.com/external-affairs-defence-security/news/rahman-eyes-delhi-visit-to-mend-ties-hasina-plans-return-to-bangladesh-126122500723_1.html"
+          "url": "https://www.business-standard.com/industry/news/infosys-tcs-new-h-1b-approvals-jump-in-fy26-but-registrations-fall-90-126122600268_1.html"
         }
       ]
     },
     {
-      "title": "Let US companies defend Indian GCCs: GTRI",
-      "score": 14.34,
+      "title": "Dubai hotels check in for a comeback",
+      "score": 14.9,
       "source_count": 1,
-      "published_at": "2026-12-25 18:23 UTC",
+      "published_at": "2026-12-26 08:11 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/dont-get-involved-let-us-companies-defend-indian-gccs-gtri/articleshow/137047909.cms"
-        }
-      ]
-    },
-    {
-      "title": "Sundaram-Clayton boardroom battle deepens amid Sebi scrutiny, director exit",
-      "score": 14.34,
-      "source_count": 1,
-      "published_at": "2026-12-25 18:23 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/sundaram-clayton-boardroom-battle-sebi-scrutiny-company-secretary-director-resignation-126122500339_1.html"
-        }
-      ]
-    },
-    {
-      "title": "Govt extends full-capacity mandate for Tata Power's Mundra plant till May",
-      "score": 14.26,
-      "source_count": 1,
-      "published_at": "2026-12-25 17:36 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/govt-extends-special-operating-norms-for-tata-power-s-mundra-till-may-2027-126122500551_1.html"
+          "url": "https://economictimes.indiatimes.com/nri/visit/dubai-hotels-see-festive-revival-but-full-recovery-remains-elusive/articleshow/137057074.cms"
         }
       ]
     }
