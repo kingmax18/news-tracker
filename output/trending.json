@@ -1,154 +1,134 @@
 {
-  "generated_at": "2026-12-26 17:00:01 UTC",
+  "generated_at": "2026-12-26 21:07:24 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "Skyroot Targets 40 Rockets A Year With Tirupati Manufacturing Campus",
-      "score": 47.8,
-      "source_count": 3,
-      "published_at": "2026-12-26 13:05 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/indias-first-space-unicorn-skyroot-to-build-400-crore-rocket-campus-in-andhra-pradesh-whats-inside-11798288832269.html"
-        },
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/skyroot-to-build-400-crore-tirupati-campus-to-scale-up-rocket-production-126122500560_1.html"
-        },
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/skyroot-targets-40-rockets-a-year-with-tirupati-manufacturing-campus/"
-        }
-      ]
-    },
-    {
-      "title": "SpiceJet denies fund diversion, says Ajay Singh invested over ₹500 crore",
-      "score": 46.23,
-      "source_count": 3,
-      "published_at": "2026-12-26 12:23 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/spicejet-hits-back-at-fund-diversion-allegations-says-promoter-ajay-singh-pumped-in-over-rs-500-crore/articleshow/137060248.cms"
-        },
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/spicejet-denies-fund-diversion-calls-ajay-singh-property-claims-false-what-about-pending-salaries-and-flights-11798286129612.html"
-        },
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/spicejet-denies-fund-diversion-says-ajay-singh-invested-over-500-crore-126122600566_1.html"
-        }
-      ]
-    },
-    {
-      "title": "Even if it costs my life': Sheikh Hasina vows to return to Bangladesh",
-      "score": 29.18,
-      "source_count": 2,
-      "published_at": "2026-12-26 12:42 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/india/sheikh-hasinas-december-28-bangladesh-return-claim-sparks-border-alert-high-commission-flags-fake-letter/articleshow/137062349.cms"
-        },
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/world-news/sheikh-hasina-vows-to-return-to-bangladesh-awami-league-126122600463_1.html"
-        }
-      ]
-    },
-    {
-      "title": "SoftBank hits pause on SB Energy IPO as Masayoshi Son’s $500 billion AI dream runs into a funding hurdle",
-      "score": 17.44,
+      "title": "India’s Enterprise AI Market Set To Grow 6.5X To $71 Bn By 2030",
+      "score": 17.65,
       "source_count": 1,
-      "published_at": "2026-12-26 11:36 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/why-masayoshi-sons-500-billion-data-center-bet-is-getting-tested-by-unit-ipo-pause-11798280842896.html"
-        }
-      ]
-    },
-    {
-      "title": "₹6.39 crore salary, hundreds of applicants a week; yet these AI jobs still can’t find enough takers — Here’s why",
-      "score": 16.47,
-      "source_count": 1,
-      "published_at": "2026-12-26 16:42 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/639-crore-salary-hundreds-of-applicants-a-week-yet-ai-safety-jobs-still-can-t-find-enough-takers-here-s-why-11798300953643.html"
-        }
-      ]
-    },
-    {
-      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
-      "score": 16.4,
-      "source_count": 1,
-      "published_at": "2026-12-26 16:00 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "TechCrunch - Startups",
-          "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/"
-        }
-      ]
-    },
-    {
-      "title": "Startup Profitability: Who Turned The Corner In 2026?",
-      "score": 16.37,
-      "source_count": 1,
-      "published_at": "2026-12-26 15:42 UTC",
+      "published_at": "2026-12-26 17:48 UTC",
       "topic": "startups",
       "sources": [
         {
           "name": "Inc42",
-          "url": "https://inc42.com/features/startup-profitability-who-turned-the-corner-in-2026/"
+          "url": "https://inc42.com/features/indias-enterprise-ai-market-set-to-grow-6-5x-to-71-bn-by-2030/"
         }
       ]
     },
     {
-      "title": "Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More",
-      "score": 16.0,
+      "title": "Creators can unleash India's next export boom",
+      "score": 15.21,
       "source_count": 1,
-      "published_at": "2026-12-26 12:11 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/features/indian-listed-new-age-tech-company-tracker-market-cap-revenue-more/"
-        }
-      ]
-    },
-    {
-      "title": "Chouhan targets INDIA bloc ahead of UP polls",
-      "score": 15.97,
-      "source_count": 1,
-      "published_at": "2026-12-26 11:53 UTC",
+      "published_at": "2026-12-26 08:42 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/elections/assembly-elections/uttar-pradesh/india-bloc-has-fallen-apart-before-up-polls-shivraj-singh-chouhan-targets-opposition-as-bjp-launches-jan-ashirwad-yatra/articleshow/137061171.cms"
+          "url": "https://economictimes.indiatimes.com/news/economy/policy/india-creator-economy-budget-2027-digital-content-animation-gaming/articleshow/137057542.cms"
         }
       ]
     },
     {
-      "title": "Logitech Bets on India's Growing Appetite for Premium Accessories and Instant Deliveries",
-      "score": 15.82,
+      "title": "Can India's next Budget stomach a bigger pay bill?",
+      "score": 14.7,
       "source_count": 1,
-      "published_at": "2026-12-26 10:30 UTC",
-      "topic": "tech",
+      "published_at": "2026-12-26 03:50 UTC",
+      "topic": "business",
       "sources": [
         {
-          "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/laptops/features/logitech-bets-on-indias-growing-appetite-for-premium-accessories-and-instant-deliveries-12503890"
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/economy/indicators/indias-fiscal-deficit-may-fall-to-4-in-fy28-but-pay-commission-poses-risk/articleshow/137052914.cms"
+        }
+      ]
+    },
+    {
+      "title": "Watch: Are Boxing Day sales as popular as they used to be?",
+      "score": 14.69,
+      "source_count": 1,
+      "published_at": "2026-12-26 18:08 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "BBC News - Business",
+          "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "Hotels check in a holiday surge as demand runs hot",
+      "score": 14.68,
+      "source_count": 1,
+      "published_at": "2026-12-26 18:04 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/industry/services/hotels-/-restaurants/hotels-check-in-a-holiday-surge-as-demand-runs-hot/articleshow/137069048.cms"
+        }
+      ]
+    },
+    {
+      "title": "Govt weighs raw hair export curbs amid shortages",
+      "score": 14.67,
+      "source_count": 1,
+      "published_at": "2026-12-26 17:59 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/govt-weighs-raw-hair-export-curbs-amid-shortages/articleshow/137068981.cms"
+        }
+      ]
+    },
+    {
+      "title": "DRDO asks Bharat Forge-led consortium to form SPV for  ₹15,000 crore AMCA fighter prototype project",
+      "score": 14.67,
+      "source_count": 1,
+      "published_at": "2026-12-26 17:57 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/drdo-asks-bharat-forge-led-consortium-to-form-spv-for-15-000-crore-amca-fighter-prototype-project-11798306826447.html"
+        }
+      ]
+    },
+    {
+      "title": "From waitress tips to $1 billion in philanthropy",
+      "score": 14.63,
+      "source_count": 1,
+      "published_at": "2026-12-26 17:33 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/world/money/jeff-bezos-ex-wife-mackenzie-scott-once-worried-about-paying-rent-with-waitress-tips-now-shes-given-1-billion-to-feed-hungry-americans/articleshow/137064138.cms"
+        }
+      ]
+    },
+    {
+      "title": "New-Age Tech Stocks Slide This Week, PRISM & Fibe Buck The Trend",
+      "score": 14.63,
+      "source_count": 1,
+      "published_at": "2026-12-26 17:35 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/new-age-tech-stocks-slide-this-week-prism-fibe-buck-the-trend/"
+        }
+      ]
+    },
+    {
+      "title": "The Warren Buffett shield is ticking: Who guards Berkshire and its $400 billion cash pile after 2034?",
+      "score": 14.57,
+      "source_count": 1,
+      "published_at": "2026-12-26 17:01 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/the-warren-buffett-shield-is-ticking-who-guards-berkshire-and-its-400-billion-cash-pile-after-2034-11798301061587.html"
         }
       ]
     }

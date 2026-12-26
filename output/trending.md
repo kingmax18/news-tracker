@@ -1,44 +1,44 @@
 # Daily Trending News Shortlist
-> **Generated on:** December 26, 2026 at 17:00 UTC | **Top Stories:** 10
+> **Generated on:** December 26, 2026 at 21:07 UTC | **Top Stories:** 10
 
 ---
 
-### 1. Skyroot Targets 40 Rockets A Year With Tirupati Manufacturing Campus [3 sources]
-- **Topic:** `Business` | **Score:** `47.8` | **Published:** 2026-12-26 13:05 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/indias-first-space-unicorn-skyroot-to-build-400-crore-rocket-campus-in-andhra-pradesh-whats-inside-11798288832269.html) • [Business Standard](https://www.business-standard.com/companies/news/skyroot-to-build-400-crore-tirupati-campus-to-scale-up-rocket-production-126122500560_1.html) • [Inc42](https://inc42.com/buzz/skyroot-targets-40-rockets-a-year-with-tirupati-manufacturing-campus/)
+### 1. India’s Enterprise AI Market Set To Grow 6.5X To $71 Bn By 2030 [1 source]
+- **Topic:** `Startups` | **Score:** `17.65` | **Published:** 2026-12-26 17:48 UTC
+- **Coverage:** [Inc42](https://inc42.com/features/indias-enterprise-ai-market-set-to-grow-6-5x-to-71-bn-by-2030/)
 
-### 2. SpiceJet denies fund diversion, says Ajay Singh invested over ₹500 crore [3 sources]
-- **Topic:** `Business` | **Score:** `46.23` | **Published:** 2026-12-26 12:23 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/spicejet-hits-back-at-fund-diversion-allegations-says-promoter-ajay-singh-pumped-in-over-rs-500-crore/articleshow/137060248.cms) • [Livemint - Companies & Markets](https://www.livemint.com/companies/news/spicejet-denies-fund-diversion-calls-ajay-singh-property-claims-false-what-about-pending-salaries-and-flights-11798286129612.html) • [Business Standard](https://www.business-standard.com/companies/news/spicejet-denies-fund-diversion-says-ajay-singh-invested-over-500-crore-126122600566_1.html)
+### 2. Creators can unleash India's next export boom [1 source]
+- **Topic:** `Business` | **Score:** `15.21` | **Published:** 2026-12-26 08:42 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/economy/policy/india-creator-economy-budget-2027-digital-content-animation-gaming/articleshow/137057542.cms)
 
-### 3. Even if it costs my life': Sheikh Hasina vows to return to Bangladesh [2 sources]
-- **Topic:** `Business` | **Score:** `29.18` | **Published:** 2026-12-26 12:42 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/india/sheikh-hasinas-december-28-bangladesh-return-claim-sparks-border-alert-high-commission-flags-fake-letter/articleshow/137062349.cms) • [Business Standard](https://www.business-standard.com/world-news/sheikh-hasina-vows-to-return-to-bangladesh-awami-league-126122600463_1.html)
+### 3. Can India's next Budget stomach a bigger pay bill? [1 source]
+- **Topic:** `Business` | **Score:** `14.7` | **Published:** 2026-12-26 03:50 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/economy/indicators/indias-fiscal-deficit-may-fall-to-4-in-fy28-but-pay-commission-poses-risk/articleshow/137052914.cms)
 
-### 4. SoftBank hits pause on SB Energy IPO as Masayoshi Son’s $500 billion AI dream runs into a funding hurdle [1 source]
-- **Topic:** `Business` | **Score:** `17.44` | **Published:** 2026-12-26 11:36 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/why-masayoshi-sons-500-billion-data-center-bet-is-getting-tested-by-unit-ipo-pause-11798280842896.html)
+### 4. Watch: Are Boxing Day sales as popular as they used to be? [1 source]
+- **Topic:** `Business` | **Score:** `14.69` | **Published:** 2026-12-26 18:08 UTC
+- **Coverage:** [BBC News - Business](https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss)
 
-### 5. ₹6.39 crore salary, hundreds of applicants a week; yet these AI jobs still can’t find enough takers — Here’s why [1 source]
-- **Topic:** `Business` | **Score:** `16.47` | **Published:** 2026-12-26 16:42 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/639-crore-salary-hundreds-of-applicants-a-week-yet-ai-safety-jobs-still-can-t-find-enough-takers-here-s-why-11798300953643.html)
+### 5. Hotels check in a holiday surge as demand runs hot [1 source]
+- **Topic:** `Business` | **Score:** `14.68` | **Published:** 2026-12-26 18:04 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/services/hotels-/-restaurants/hotels-check-in-a-holiday-surge-as-demand-runs-hot/articleshow/137069048.cms)
 
-### 6. The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield [1 source]
-- **Topic:** `Startups` | **Score:** `16.4` | **Published:** 2026-12-26 16:00 UTC
-- **Coverage:** [TechCrunch - Startups](https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/)
+### 6. Govt weighs raw hair export curbs amid shortages [1 source]
+- **Topic:** `Business` | **Score:** `14.67` | **Published:** 2026-12-26 17:59 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/economy/foreign-trade/govt-weighs-raw-hair-export-curbs-amid-shortages/articleshow/137068981.cms)
 
-### 7. Startup Profitability: Who Turned The Corner In 2026? [1 source]
-- **Topic:** `Startups` | **Score:** `16.37` | **Published:** 2026-12-26 15:42 UTC
-- **Coverage:** [Inc42](https://inc42.com/features/startup-profitability-who-turned-the-corner-in-2026/)
+### 7. DRDO asks Bharat Forge-led consortium to form SPV for  ₹15,000 crore AMCA fighter prototype project [1 source]
+- **Topic:** `Business` | **Score:** `14.67` | **Published:** 2026-12-26 17:57 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/drdo-asks-bharat-forge-led-consortium-to-form-spv-for-15-000-crore-amca-fighter-prototype-project-11798306826447.html)
 
-### 8. Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More [1 source]
-- **Topic:** `Startups` | **Score:** `16.0` | **Published:** 2026-12-26 12:11 UTC
-- **Coverage:** [Inc42](https://inc42.com/features/indian-listed-new-age-tech-company-tracker-market-cap-revenue-more/)
+### 8. From waitress tips to $1 billion in philanthropy [1 source]
+- **Topic:** `Business` | **Score:** `14.63` | **Published:** 2026-12-26 17:33 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/world/money/jeff-bezos-ex-wife-mackenzie-scott-once-worried-about-paying-rent-with-waitress-tips-now-shes-given-1-billion-to-feed-hungry-americans/articleshow/137064138.cms)
 
-### 9. Chouhan targets INDIA bloc ahead of UP polls [1 source]
-- **Topic:** `Business` | **Score:** `15.97` | **Published:** 2026-12-26 11:53 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/elections/assembly-elections/uttar-pradesh/india-bloc-has-fallen-apart-before-up-polls-shivraj-singh-chouhan-targets-opposition-as-bjp-launches-jan-ashirwad-yatra/articleshow/137061171.cms)
+### 9. New-Age Tech Stocks Slide This Week, PRISM & Fibe Buck The Trend [1 source]
+- **Topic:** `Startups` | **Score:** `14.63` | **Published:** 2026-12-26 17:35 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/new-age-tech-stocks-slide-this-week-prism-fibe-buck-the-trend/)
 
-### 10. Logitech Bets on India's Growing Appetite for Premium Accessories and Instant Deliveries [1 source]
-- **Topic:** `Tech` | **Score:** `15.82` | **Published:** 2026-12-26 10:30 UTC
-- **Coverage:** [Gadgets 360](https://www.gadgets360.com/laptops/features/logitech-bets-on-indias-growing-appetite-for-premium-accessories-and-instant-deliveries-12503890)
+### 10. The Warren Buffett shield is ticking: Who guards Berkshire and its $400 billion cash pile after 2034? [1 source]
+- **Topic:** `Business` | **Score:** `14.57` | **Published:** 2026-12-26 17:01 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/the-warren-buffett-shield-is-ticking-who-guards-berkshire-and-its-400-billion-cash-pile-after-2034-11798301061587.html)
