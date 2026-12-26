@@ -1,138 +1,154 @@
 {
-  "generated_at": "2026-12-26 09:09:56 UTC",
+  "generated_at": "2026-12-26 17:00:01 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "Rajasthan Takes 100+ Govt Websites Offline After Suspected Ransomware Threat",
-      "score": 29.37,
-      "source_count": 2,
-      "published_at": "2026-12-26 06:45 UTC",
-      "topic": "startups",
+      "title": "Skyroot Targets 40 Rockets A Year With Tirupati Manufacturing Campus",
+      "score": 47.8,
+      "source_count": 3,
+      "published_at": "2026-12-26 13:05 UTC",
+      "topic": "business",
       "sources": [
         {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/rajasthan-takes-100-govt-websites-offline-after-suspected-ransomware-threat/"
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/indias-first-space-unicorn-skyroot-to-build-400-crore-rocket-campus-in-andhra-pradesh-whats-inside-11798288832269.html"
         },
         {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/-several-rajasthan-govt-websites-remain-inaccessible-amid-suspected-ransomware-threat"
-        }
-      ]
-    },
-    {
-      "title": "Why Bengaluru Draws Half Of India’s AI Startup Funding",
-      "score": 20.9,
-      "source_count": 1,
-      "published_at": "2026-12-26 08:09 UTC",
-      "topic": "startups",
-      "sources": [
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/companies/news/skyroot-to-build-400-crore-tirupati-campus-to-scale-up-rocket-production-126122500560_1.html"
+        },
         {
           "name": "Inc42",
-          "url": "https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding/"
+          "url": "https://inc42.com/buzz/skyroot-targets-40-rockets-a-year-with-tirupati-manufacturing-campus/"
         }
       ]
     },
     {
-      "title": "Bharat Forge beats Tata and L&T to build India’s fifth-generation fighter; Baba Kalyani calls it ‘defining moment",
-      "score": 16.44,
-      "source_count": 1,
-      "published_at": "2026-12-26 08:33 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/bharat-forge-beats-tata-and-l-t-to-build-india-s-fifth-generation-fighter-baba-kalyani-calls-it-defining-moment-11798272343771.html"
-        }
-      ]
-    },
-    {
-      "title": "Who is Anupam Kumar? Why KFC and Pizza Hut India operator Devyani International CFO resigned, and what's next",
-      "score": 16.37,
-      "source_count": 1,
-      "published_at": "2026-12-26 07:57 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/people/who-is-anupam-kumar-why-kfc-and-pizza-hut-india-operator-devyani-international-cfo-resigned-and-whats-next-11798270899906.html"
-        }
-      ]
-    },
-    {
-      "title": "India's economic activity hits 13-mnth low in Nov",
-      "score": 16.08,
-      "source_count": 1,
-      "published_at": "2026-12-26 05:09 UTC",
+      "title": "SpiceJet denies fund diversion, says Ajay Singh invested over ₹500 crore",
+      "score": 46.23,
+      "source_count": 3,
+      "published_at": "2026-12-26 12:23 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/economy/indicators/indias-economic-activity-growth-hits-13-month-low-of-6-7-in-november-q3-fy27-gdp-likely-to-cool-icra/articleshow/137054027.cms"
-        }
-      ]
-    },
-    {
-      "title": "Unacademy co-founders Roman Saini, Sumit Jain launch Longshot Capital;  ₹700 cr fund to back AI and deeptech startups",
-      "score": 15.96,
-      "source_count": 1,
-      "published_at": "2026-12-25 13:35 UTC",
-      "topic": "business",
-      "sources": [
+          "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/spicejet-hits-back-at-fund-diversion-allegations-says-promoter-ajay-singh-pumped-in-over-rs-500-crore/articleshow/137060248.cms"
+        },
         {
           "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/unacademy-co-founders-roman-saini-sumit-jain-launch-longshot-capital-rs-700-cr-fund-to-back-ai-and-deeptech-startups-11798203187162.html"
-        }
-      ]
-    },
-    {
-      "title": "King Charles champions humanity in AI-driven world",
-      "score": 15.93,
-      "source_count": 1,
-      "published_at": "2026-12-26 03:39 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/international/world-news/king-charles-urges-compassion-over-technology-in-christmas-message-reflects-on-changing-world/articleshow/137052736.cms"
-        }
-      ]
-    },
-    {
-      "title": "From Traya To Yu Foods— Indian Startups Raised About $184.7 Mn This Week",
-      "score": 15.91,
-      "source_count": 1,
-      "published_at": "2026-12-26 03:30 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/"
-        }
-      ]
-    },
-    {
-      "title": "Infosys, TCS new H-1B approvals jump in FY26, but registrations fall 90%",
-      "score": 14.96,
-      "source_count": 1,
-      "published_at": "2026-12-26 08:44 UTC",
-      "topic": "business",
-      "sources": [
+          "url": "https://www.livemint.com/companies/news/spicejet-denies-fund-diversion-calls-ajay-singh-property-claims-false-what-about-pending-salaries-and-flights-11798286129612.html"
+        },
         {
           "name": "Business Standard",
-          "url": "https://www.business-standard.com/industry/news/infosys-tcs-new-h-1b-approvals-jump-in-fy26-but-registrations-fall-90-126122600268_1.html"
+          "url": "https://www.business-standard.com/companies/news/spicejet-denies-fund-diversion-says-ajay-singh-invested-over-500-crore-126122600566_1.html"
         }
       ]
     },
     {
-      "title": "Dubai hotels check in for a comeback",
-      "score": 14.9,
-      "source_count": 1,
-      "published_at": "2026-12-26 08:11 UTC",
+      "title": "Even if it costs my life': Sheikh Hasina vows to return to Bangladesh",
+      "score": 29.18,
+      "source_count": 2,
+      "published_at": "2026-12-26 12:42 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/nri/visit/dubai-hotels-see-festive-revival-but-full-recovery-remains-elusive/articleshow/137057074.cms"
+          "url": "https://economictimes.indiatimes.com/news/india/sheikh-hasinas-december-28-bangladesh-return-claim-sparks-border-alert-high-commission-flags-fake-letter/articleshow/137062349.cms"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/world-news/sheikh-hasina-vows-to-return-to-bangladesh-awami-league-126122600463_1.html"
+        }
+      ]
+    },
+    {
+      "title": "SoftBank hits pause on SB Energy IPO as Masayoshi Son’s $500 billion AI dream runs into a funding hurdle",
+      "score": 17.44,
+      "source_count": 1,
+      "published_at": "2026-12-26 11:36 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/why-masayoshi-sons-500-billion-data-center-bet-is-getting-tested-by-unit-ipo-pause-11798280842896.html"
+        }
+      ]
+    },
+    {
+      "title": "₹6.39 crore salary, hundreds of applicants a week; yet these AI jobs still can’t find enough takers — Here’s why",
+      "score": 16.47,
+      "source_count": 1,
+      "published_at": "2026-12-26 16:42 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/639-crore-salary-hundreds-of-applicants-a-week-yet-ai-safety-jobs-still-can-t-find-enough-takers-here-s-why-11798300953643.html"
+        }
+      ]
+    },
+    {
+      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+      "score": 16.4,
+      "source_count": 1,
+      "published_at": "2026-12-26 16:00 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "TechCrunch - Startups",
+          "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/"
+        }
+      ]
+    },
+    {
+      "title": "Startup Profitability: Who Turned The Corner In 2026?",
+      "score": 16.37,
+      "source_count": 1,
+      "published_at": "2026-12-26 15:42 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/features/startup-profitability-who-turned-the-corner-in-2026/"
+        }
+      ]
+    },
+    {
+      "title": "Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More",
+      "score": 16.0,
+      "source_count": 1,
+      "published_at": "2026-12-26 12:11 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/features/indian-listed-new-age-tech-company-tracker-market-cap-revenue-more/"
+        }
+      ]
+    },
+    {
+      "title": "Chouhan targets INDIA bloc ahead of UP polls",
+      "score": 15.97,
+      "source_count": 1,
+      "published_at": "2026-12-26 11:53 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/elections/assembly-elections/uttar-pradesh/india-bloc-has-fallen-apart-before-up-polls-shivraj-singh-chouhan-targets-opposition-as-bjp-launches-jan-ashirwad-yatra/articleshow/137061171.cms"
+        }
+      ]
+    },
+    {
+      "title": "Logitech Bets on India's Growing Appetite for Premium Accessories and Instant Deliveries",
+      "score": 15.82,
+      "source_count": 1,
+      "published_at": "2026-12-26 10:30 UTC",
+      "topic": "tech",
+      "sources": [
+        {
+          "name": "Gadgets 360",
+          "url": "https://www.gadgets360.com/laptops/features/logitech-bets-on-indias-growing-appetite-for-premium-accessories-and-instant-deliveries-12503890"
         }
       ]
     }
