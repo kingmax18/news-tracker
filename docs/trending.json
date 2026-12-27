@@ -1,142 +1,134 @@
 {
-  "generated_at": "2026-12-27 09:39:26 UTC",
+  "generated_at": "2026-12-27 17:32:11 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "AI-driven cyberattacks hit China's payment firms on Christmas Eve",
-      "score": 30.98,
-      "source_count": 2,
-      "published_at": "2026-12-27 08:19 UTC",
+      "title": "Japan's SMBC plans $8 billion acquisition of India's Yes Bank: Report",
+      "score": 17.49,
+      "source_count": 1,
+      "published_at": "2026-12-27 12:38 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "Business Standard",
-          "url": "https://www.business-standard.com/world-news/ai-driven-cyberattacks-hit-china-s-payment-firms-on-christmas-eve-126122700172_1.html"
-        },
+          "url": "https://www.business-standard.com/industry/banking/japan-s-smbc-plans-8-billion-acquisition-of-india-s-yes-bank-report-126122700463_1.html"
+        }
+      ]
+    },
+    {
+      "title": "[Weekly funding roundup Dec 19-26] VC inflow Indian startup dip on lower number of deals",
+      "score": 17.26,
+      "source_count": 1,
+      "published_at": "2026-12-27 10:23 UTC",
+      "topic": "startups",
+      "sources": [
         {
           "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/ai-driven-cyberattacks-cut-across-sectors-in-2026"
+          "url": "https://yourstory.com/2026/12/weekly-funding-roundup-dec-19-26-vc-inflow-indian-startup-dip-on-lower-number-of-deals"
         }
       ]
     },
     {
-      "title": "FPIs pull out over Rs 1 lakh Cr from Indian equities in 2026",
-      "score": 29.51,
-      "source_count": 2,
-      "published_at": "2026-12-27 08:36 UTC",
-      "topic": "business",
+      "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+      "score": 16.34,
+      "source_count": 1,
+      "published_at": "2026-12-27 16:00 UTC",
+      "topic": "startups",
       "sources": [
         {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/markets/news/fpis-pull-out-1-trillion-from-indian-equities-inflows-may-return-in-2027-126122700199_1.html"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/fpis-pull-out-over-rs-1-lakh-cr-from-indian-equities-in-2026"
+          "name": "TechCrunch - Startups",
+          "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/"
         }
       ]
     },
     {
-      "title": "Daalchini targets ₹1,000 cr revenue, plans expansion across smaller cities",
-      "score": 17.58,
+      "title": "Indian Startup IPO Tracker 2026",
+      "score": 16.31,
       "source_count": 1,
-      "published_at": "2026-12-27 05:39 UTC",
-      "topic": "business",
+      "published_at": "2026-12-27 15:41 UTC",
+      "topic": "startups",
       "sources": [
         {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/daalchini-targets-1-000-cr-revenue-plans-expansion-across-smaller-cities-126122700159_1.html"
+          "name": "Inc42",
+          "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/"
         }
       ]
     },
     {
-      "title": "Oracle's AI growth is strong, but can it overcome rising debt and negative cash flow?",
-      "score": 17.52,
+      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+      "score": 16.24,
       "source_count": 1,
-      "published_at": "2026-12-27 05:04 UTC",
-      "topic": "business",
+      "published_at": "2026-12-27 15:00 UTC",
+      "topic": "startups",
       "sources": [
         {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/oracles-ai-growth-is-strong-but-can-it-overcome-rising-debt-and-negative-cash-flow-11798344227707.html"
+          "name": "TechCrunch - Startups",
+          "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/"
         }
       ]
     },
     {
-      "title": "SpaceX's AI expansion faces a $1 trillion hurdle | Can Elon Musk pull it off? Key challenges and potential payoffs",
-      "score": 17.39,
+      "title": "Startup IPOs In 2027: A Bigger Pipeline, But A Higher Bar",
+      "score": 15.98,
       "source_count": 1,
-      "published_at": "2026-12-27 03:50 UTC",
-      "topic": "business",
+      "published_at": "2026-12-27 12:30 UTC",
+      "topic": "startups",
       "sources": [
         {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/people/spacexs-ai-expansion-faces-a-1-trillion-hurdle-can-elon-musk-pull-it-off-key-challenges-and-potential-payoffs-11798341102814.html"
+          "name": "Inc42",
+          "url": "https://inc42.com/features/startup-ipos-in-2027-a-bigger-pipeline-but-a-higher-bar/"
         }
       ]
     },
     {
-      "title": "Who is Ranjana Raj? Prime Minister Narendra Modi talks about Patna startup founder in Mann Ki Baat",
-      "score": 16.48,
+      "title": "WeWork India secures  ₹464 crore Amgen contract for Hyderabad workspace: When will deal commence? Check tenure & details",
+      "score": 15.95,
       "source_count": 1,
-      "published_at": "2026-12-27 09:26 UTC",
+      "published_at": "2026-12-27 12:16 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/people/who-is-ranjana-raj-prime-minister-narendra-modi-talks-about-patna-startup-founder-in-mann-ki-baat-11798363264359.html"
+          "url": "https://www.livemint.com/companies/news/wework-india-secures-464-crore-amgen-contract-for-hyderabad-workspace-when-will-deal-commence-check-tenure-deta-11798369543659.html"
         }
       ]
     },
     {
-      "title": "2026 was a year of achievements for India: PM Modi",
-      "score": 16.33,
+      "title": "AI Memory Race Heats Up as SK Hynix Starts HBM4E Output Early",
+      "score": 15.95,
       "source_count": 1,
-      "published_at": "2026-12-27 07:59 UTC",
+      "published_at": "2026-12-27 12:16 UTC",
       "topic": "business",
       "sources": [
         {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/politics-and-nation/pm-modi-calls-2026-a-year-of-achievements-for-india-citing-8-growth-and-860-billion-exports/articleshow/137077644.cms"
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/ai-memory-race-heats-up-as-sk-hynix-starts-hbm4e-output-early-11798373791743.html"
         }
       ]
     },
     {
-      "title": "Most Innovative and Unique Gadgets Launched in 2026: Ray-Ban Meta Glasses, Asus Zenbook Duo and More",
-      "score": 16.28,
+      "title": "Vivo X500 Pro vs Vivo X300 Pro: Price in India, Specifications and Features Compared",
+      "score": 15.77,
       "source_count": 1,
-      "published_at": "2026-12-27 07:30 UTC",
+      "published_at": "2026-12-27 10:30 UTC",
       "topic": "tech",
       "sources": [
         {
           "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/mobiles/features/most-innovative-unique-gadgets-launched-2026-honor-robot-phone-ray-ban-meta-glasses-asus-zenbook-duo-12499950"
+          "url": "https://www.gadgets360.com/mobiles/features/vivo-x500-pro-versus-vivo-x300-pro-12499687"
         }
       ]
     },
     {
-      "title": "India's oil & gas sector: The big risks still exist",
-      "score": 16.18,
+      "title": "How AI Startups Are Turning Video Into Searchable, Actionable Data",
+      "score": 15.66,
       "source_count": 1,
-      "published_at": "2026-12-27 06:36 UTC",
-      "topic": "business",
+      "published_at": "2026-12-27 09:30 UTC",
+      "topic": "startups",
       "sources": [
         {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/indias-oil-and-gas-sector-2027-outlook-from-crisis-management-to-strategic-resilience/articleshow/137076604.cms"
-        }
-      ]
-    },
-    {
-      "title": "India's pharma story is moving beyond generic drugs",
-      "score": 16.13,
-      "source_count": 1,
-      "published_at": "2026-12-27 06:04 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/generics-innovation-indian-pharma-eyes-high-value-leap-in-2027-amid-global-headwinds/articleshow/137075912.cms"
+          "name": "Inc42",
+          "url": "https://inc42.com/features/how-ai-startups-are-turning-video-into-searchable-actionable-data/"
         }
       ]
     }
