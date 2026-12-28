@@ -1,44 +1,44 @@
 # Daily Trending News Shortlist
-> **Generated on:** December 28, 2026 at 03:29 UTC | **Top Stories:** 10
+> **Generated on:** December 28, 2026 at 14:54 UTC | **Top Stories:** 10
 
 ---
 
-### 1. Yes Bank to consider fundraising amid reports of SMFG plans to up stake [2 sources]
-- **Topic:** `Business` | **Score:** `28.65` | **Published:** 2026-12-27 18:09 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/yes-bank-to-consider-fundraising-amid-reports-of-smfg-plans-to-up-stake-11798387140145.html) • [Business Standard](https://www.business-standard.com/companies/news/yes-bank-board-to-weigh-equity-fundraise-amid-reports-of-smbc-stake-hike-126122700650_1.html)
+### 1. Axis Bank Joins Growing List Of Indian Banks Hit By Cyberattacks [2 sources]
+- **Topic:** `Startups` | **Score:** `30.87` | **Published:** 2026-12-28 12:30 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/axis-bank-joins-growing-list-of-indian-banks-hit-by-cyberattacks/) • [MediaNama](https://www.medianama.com/2026/12/223-ai-cyberattacks-axis-bank-saraswat-co-operative/)
 
-### 2. Newgen Software founder, chairman and MD Diwakar Nigam passes away [2 sources]
-- **Topic:** `Business` | **Score:** `28.26` | **Published:** 2026-12-27 14:26 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/people/who-was-diwakar-nigam-newgen-software-founder-cmd-passes-away-the-iit-alumnus-was-nasscom-founding-member-11798380395595.html) • [Business Standard](https://www.business-standard.com/companies/news/newgen-software-founder-chairman-and-md-diwakar-nigam-passes-away-126122700603_1.html)
+### 2. CERT-In flags second Apple security flaw in a week [2 sources]
+- **Topic:** `Business` | **Score:** `29.11` | **Published:** 2026-12-28 10:00 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/cons-products/electronics/cert-in-issues-second-high-severity-apple-warning-in-a-week-over-actively-exploited-flaw/articleshow/137103406.cms) • [YourStory](https://yourstory.com/2026/12/apple-flaw-being-actively-exploited-says-cert-in)
 
-### 3. JSW enters India’s passenger vehicle market with ambitious expansion plans [1 source]
-- **Topic:** `Business` | **Score:** `17.95` | **Published:** 2026-12-28 03:00 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/jsw-motors-india-passenger-vehicle-market-sajjan-jindal-automobile-expansion-plans-11796923219935.html)
+### 3. Ceigall India gets shareholders' nod to raise ₹1,000 cr for growth plans [1 source]
+- **Topic:** `Business` | **Score:** `17.48` | **Published:** 2026-12-28 09:54 UTC
+- **Coverage:** [Business Standard](https://www.business-standard.com/companies/news/ceigall-india-gets-shareholders-nod-to-raise-1-000-cr-for-growth-plans-126122800553_1.html)
 
-### 4. The Profit Report Card, India’s AI Epicentre & More… [1 source]
-- **Topic:** `Startups` | **Score:** `17.9` | **Published:** 2026-12-28 02:30 UTC
-- **Coverage:** [Inc42](https://inc42.com/buzz/the-profit-report-card-indias-ai-epicentre-more/)
+### 4. Oppo Reno 17c 5G Spotted on Google Play Supported Devices List Ahead of India Launch [1 source]
+- **Topic:** `Tech` | **Score:** `17.44` | **Published:** 2026-12-28 09:34 UTC
+- **Coverage:** [Gadgets 360](https://www.gadgets360.com/mobiles/news/oppo-reno-17c-5g-google-play-supported-devices-list-12521108)
 
-### 5. Big Four brace for audit churn, AI-led consulting reset in 2027 [1 source]
-- **Topic:** `Business` | **Score:** `16.4` | **Published:** 2026-12-28 02:30 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/big-four-audit-professional-services-firms-ai-led-consulting-reset-2027-11797428373403.html)
+### 5. Motorola Razr Flex 27 Design Revealed Ahead of Global Debut; India Launch Teased [1 source]
+- **Topic:** `Tech` | **Score:** `17.44` | **Published:** 2026-12-28 09:32 UTC
+- **Coverage:** [Gadgets 360](https://www.gadgets360.com/mobiles/news/motorola-razr-flex-27-design-global-launch-india-teaser-12521113)
 
-### 6. How fake ISI helmets are undercutting India’s organised makers [1 source]
-- **Topic:** `Startups` | **Score:** `16.34` | **Published:** 2026-12-28 01:55 UTC
-- **Coverage:** [YourStory](https://yourstory.com/2026/12/how-fake-isi-helmets-are-undercutting-indias-organised-makers)
+### 6. Defence-tech startup UNMANND bags $5M in seed funding led by Accel, Speciale Invest [1 source]
+- **Topic:** `Startups` | **Score:** `17.35` | **Published:** 2026-12-28 08:42 UTC
+- **Coverage:** [YourStory](https://yourstory.com/2026/12/defence-tech-startup-unmannd-bags-5m-in-seed-funding-led-by-accel-speciale-invest)
 
-### 7. AI has made building cheap. So why are startups still failing? [1 source]
-- **Topic:** `Startups` | **Score:** `16.34` | **Published:** 2026-12-28 02:00 UTC
-- **Coverage:** [YourStory](https://yourstory.com/2026/12/ai-startups-product-market-fit-customer-timing-venture-capital)
+### 7. Snapdragon 7 Gen 6 Specifications Leaked; Minor CPU, GPU Upgrades Over Snapdragon 7 Gen 4 Tipped [1 source]
+- **Topic:** `Tech` | **Score:** `17.34` | **Published:** 2026-12-28 08:36 UTC
+- **Coverage:** [Gadgets 360](https://www.gadgets360.com/mobiles/news/vivo-y32-5g-price-in-india-launch-specifications-features-12520833)
 
-### 8. Trump says he will not sign bill that puts tight limits on AI chip exports [1 source]
-- **Topic:** `Business` | **Score:** `16.03` | **Published:** 2026-12-27 22:57 UTC
-- **Coverage:** [BBC News - Business](https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss)
+### 8. Redmi A8 Pro India Launch Date Announced; Design, Availability Details Teased [1 source]
+- **Topic:** `Tech` | **Score:** `17.27` | **Published:** 2026-12-28 07:51 UTC
+- **Coverage:** [Gadgets 360](https://www.gadgets360.com/mobiles/news/redmi-a8-pro-india-launch-date-announced-design-specifications-features-12520664)
 
-### 9. India beat Sri Lanka by 17 runs to sweep T20Is 3-0 [1 source]
-- **Topic:** `Business` | **Score:** `15.44` | **Published:** 2026-12-27 17:18 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/sports/cricket/india-beat-sri-lanka-by-17-runs-to-sweep-t20i-series-3-0-register-record-29-wins-in-2026/articleshow/137087575.cms)
+### 9. Who is liable for harms caused by AI agents? Here’s what India’s AI consultation paper says [1 source]
+- **Topic:** `Tech` | **Score:** `17.19` | **Published:** 2026-12-28 07:06 UTC
+- **Coverage:** [MediaNama](https://www.medianama.com/2026/12/223-liable-harms-ai-agents-meity-ai-consultation-paper/)
 
-### 10. Singapore becomes first country to charge Megaspeed in Nvidia chip scandal [1 source]
-- **Topic:** `Business` | **Score:** `14.93` | **Published:** 2026-12-28 02:47 UTC
-- **Coverage:** [BBC News - Business](https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss)
+### 10. Nothing Phone (4c) Launched in India With 5,200mAh Battery, 50-Megapixel Rear Camera: Price, Specifications [1 source]
+- **Topic:** `Tech` | **Score:** `17.15` | **Published:** 2026-12-28 06:43 UTC
+- **Coverage:** [Gadgets 360](https://www.gadgets360.com/mobiles/news/nothing-phone-4c-price-in-india-launch-sale-date-specifications-features-12520367)

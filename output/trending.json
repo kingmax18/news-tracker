@@ -1,142 +1,142 @@
 {
-  "generated_at": "2026-12-28 03:29:34 UTC",
+  "generated_at": "2026-12-28 14:54:22 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "Yes Bank to consider fundraising amid reports of SMFG plans to up stake",
-      "score": 28.65,
+      "title": "Axis Bank Joins Growing List Of Indian Banks Hit By Cyberattacks",
+      "score": 30.87,
       "source_count": 2,
-      "published_at": "2026-12-27 18:09 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/yes-bank-to-consider-fundraising-amid-reports-of-smfg-plans-to-up-stake-11798387140145.html"
-        },
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/yes-bank-board-to-weigh-equity-fundraise-amid-reports-of-smbc-stake-hike-126122700650_1.html"
-        }
-      ]
-    },
-    {
-      "title": "Newgen Software founder, chairman and MD Diwakar Nigam passes away",
-      "score": 28.26,
-      "source_count": 2,
-      "published_at": "2026-12-27 14:26 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/people/who-was-diwakar-nigam-newgen-software-founder-cmd-passes-away-the-iit-alumnus-was-nasscom-founding-member-11798380395595.html"
-        },
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/newgen-software-founder-chairman-and-md-diwakar-nigam-passes-away-126122700603_1.html"
-        }
-      ]
-    },
-    {
-      "title": "JSW enters India’s passenger vehicle market with ambitious expansion plans",
-      "score": 17.95,
-      "source_count": 1,
-      "published_at": "2026-12-28 03:00 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/jsw-motors-india-passenger-vehicle-market-sajjan-jindal-automobile-expansion-plans-11796923219935.html"
-        }
-      ]
-    },
-    {
-      "title": "The Profit Report Card, India’s AI Epicentre & More…",
-      "score": 17.9,
-      "source_count": 1,
-      "published_at": "2026-12-28 02:30 UTC",
+      "published_at": "2026-12-28 12:30 UTC",
       "topic": "startups",
       "sources": [
         {
           "name": "Inc42",
-          "url": "https://inc42.com/buzz/the-profit-report-card-indias-ai-epicentre-more/"
-        }
-      ]
-    },
-    {
-      "title": "Big Four brace for audit churn, AI-led consulting reset in 2027",
-      "score": 16.4,
-      "source_count": 1,
-      "published_at": "2026-12-28 02:30 UTC",
-      "topic": "business",
-      "sources": [
+          "url": "https://inc42.com/buzz/axis-bank-joins-growing-list-of-indian-banks-hit-by-cyberattacks/"
+        },
         {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/big-four-audit-professional-services-firms-ai-led-consulting-reset-2027-11797428373403.html"
+          "name": "MediaNama",
+          "url": "https://www.medianama.com/2026/12/223-ai-cyberattacks-axis-bank-saraswat-co-operative/"
         }
       ]
     },
     {
-      "title": "How fake ISI helmets are undercutting India’s organised makers",
-      "score": 16.34,
-      "source_count": 1,
-      "published_at": "2026-12-28 01:55 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/how-fake-isi-helmets-are-undercutting-indias-organised-makers"
-        }
-      ]
-    },
-    {
-      "title": "AI has made building cheap. So why are startups still failing?",
-      "score": 16.34,
-      "source_count": 1,
-      "published_at": "2026-12-28 02:00 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/ai-startups-product-market-fit-customer-timing-venture-capital"
-        }
-      ]
-    },
-    {
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "score": 16.03,
-      "source_count": 1,
-      "published_at": "2026-12-27 22:57 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "BBC News - Business",
-          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "India beat Sri Lanka by 17 runs to sweep T20Is 3-0",
-      "score": 15.44,
-      "source_count": 1,
-      "published_at": "2026-12-27 17:18 UTC",
+      "title": "CERT-In flags second Apple security flaw in a week",
+      "score": 29.11,
+      "source_count": 2,
+      "published_at": "2026-12-28 10:00 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/sports/cricket/india-beat-sri-lanka-by-17-runs-to-sweep-t20i-series-3-0-register-record-29-wins-in-2026/articleshow/137087575.cms"
+          "url": "https://economictimes.indiatimes.com/industry/cons-products/electronics/cert-in-issues-second-high-severity-apple-warning-in-a-week-over-actively-exploited-flaw/articleshow/137103406.cms"
+        },
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/apple-flaw-being-actively-exploited-says-cert-in"
         }
       ]
     },
     {
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "score": 14.93,
+      "title": "Ceigall India gets shareholders' nod to raise ₹1,000 cr for growth plans",
+      "score": 17.48,
       "source_count": 1,
-      "published_at": "2026-12-28 02:47 UTC",
+      "published_at": "2026-12-28 09:54 UTC",
       "topic": "business",
       "sources": [
         {
-          "name": "BBC News - Business",
-          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/companies/news/ceigall-india-gets-shareholders-nod-to-raise-1-000-cr-for-growth-plans-126122800553_1.html"
+        }
+      ]
+    },
+    {
+      "title": "Oppo Reno 17c 5G Spotted on Google Play Supported Devices List Ahead of India Launch",
+      "score": 17.44,
+      "source_count": 1,
+      "published_at": "2026-12-28 09:34 UTC",
+      "topic": "tech",
+      "sources": [
+        {
+          "name": "Gadgets 360",
+          "url": "https://www.gadgets360.com/mobiles/news/oppo-reno-17c-5g-google-play-supported-devices-list-12521108"
+        }
+      ]
+    },
+    {
+      "title": "Motorola Razr Flex 27 Design Revealed Ahead of Global Debut; India Launch Teased",
+      "score": 17.44,
+      "source_count": 1,
+      "published_at": "2026-12-28 09:32 UTC",
+      "topic": "tech",
+      "sources": [
+        {
+          "name": "Gadgets 360",
+          "url": "https://www.gadgets360.com/mobiles/news/motorola-razr-flex-27-design-global-launch-india-teaser-12521113"
+        }
+      ]
+    },
+    {
+      "title": "Defence-tech startup UNMANND bags $5M in seed funding led by Accel, Speciale Invest",
+      "score": 17.35,
+      "source_count": 1,
+      "published_at": "2026-12-28 08:42 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/defence-tech-startup-unmannd-bags-5m-in-seed-funding-led-by-accel-speciale-invest"
+        }
+      ]
+    },
+    {
+      "title": "Snapdragon 7 Gen 6 Specifications Leaked; Minor CPU, GPU Upgrades Over Snapdragon 7 Gen 4 Tipped",
+      "score": 17.34,
+      "source_count": 1,
+      "published_at": "2026-12-28 08:36 UTC",
+      "topic": "tech",
+      "sources": [
+        {
+          "name": "Gadgets 360",
+          "url": "https://www.gadgets360.com/mobiles/news/vivo-y32-5g-price-in-india-launch-specifications-features-12520833"
+        }
+      ]
+    },
+    {
+      "title": "Redmi A8 Pro India Launch Date Announced; Design, Availability Details Teased",
+      "score": 17.27,
+      "source_count": 1,
+      "published_at": "2026-12-28 07:51 UTC",
+      "topic": "tech",
+      "sources": [
+        {
+          "name": "Gadgets 360",
+          "url": "https://www.gadgets360.com/mobiles/news/redmi-a8-pro-india-launch-date-announced-design-specifications-features-12520664"
+        }
+      ]
+    },
+    {
+      "title": "Who is liable for harms caused by AI agents? Here’s what India’s AI consultation paper says",
+      "score": 17.19,
+      "source_count": 1,
+      "published_at": "2026-12-28 07:06 UTC",
+      "topic": "tech",
+      "sources": [
+        {
+          "name": "MediaNama",
+          "url": "https://www.medianama.com/2026/12/223-liable-harms-ai-agents-meity-ai-consultation-paper/"
+        }
+      ]
+    },
+    {
+      "title": "Nothing Phone (4c) Launched in India With 5,200mAh Battery, 50-Megapixel Rear Camera: Price, Specifications",
+      "score": 17.15,
+      "source_count": 1,
+      "published_at": "2026-12-28 06:43 UTC",
+      "topic": "tech",
+      "sources": [
+        {
+          "name": "Gadgets 360",
+          "url": "https://www.gadgets360.com/mobiles/news/nothing-phone-4c-price-in-india-launch-sale-date-specifications-features-12520367"
         }
       ]
     }
