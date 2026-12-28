@@ -1,142 +1,134 @@
 {
-  "generated_at": "2026-12-28 14:54:22 UTC",
+  "generated_at": "2026-12-28 23:59:05 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "Axis Bank Joins Growing List Of Indian Banks Hit By Cyberattacks",
-      "score": 30.87,
-      "source_count": 2,
-      "published_at": "2026-12-28 12:30 UTC",
-      "topic": "startups",
+      "title": "iQOO 16, iQOO 16s Display, Battery Charging Details Revealed Ahead of India Launch",
+      "score": 16.93,
+      "source_count": 1,
+      "published_at": "2026-12-28 13:42 UTC",
+      "topic": "tech",
       "sources": [
         {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/axis-bank-joins-growing-list-of-indian-banks-hit-by-cyberattacks/"
-        },
-        {
-          "name": "MediaNama",
-          "url": "https://www.medianama.com/2026/12/223-ai-cyberattacks-axis-bank-saraswat-co-operative/"
+          "name": "Gadgets 360",
+          "url": "https://www.gadgets360.com/mobiles/news/iqoo-16-iqoo-16s-display-battery-charging-features-ahead-of-india-launch-12521926"
         }
       ]
     },
     {
-      "title": "CERT-In flags second Apple security flaw in a week",
-      "score": 29.11,
-      "source_count": 2,
-      "published_at": "2026-12-28 10:00 UTC",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "score": 16.14,
+      "source_count": 1,
+      "published_at": "2026-12-28 20:33 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "TechCrunch - Startups",
+          "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+        }
+      ]
+    },
+    {
+      "title": "NBFCs lean more on banks for funding",
+      "score": 15.95,
+      "source_count": 1,
+      "published_at": "2026-12-28 18:41 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/cons-products/electronics/cert-in-issues-second-high-severity-apple-warning-in-a-week-over-actively-exploited-flaw/articleshow/137103406.cms"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/apple-flaw-being-actively-exploited-says-cert-in"
+          "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/nbfcs-lean-more-on-banks-for-funding/articleshow/137120454.cms"
         }
       ]
     },
     {
-      "title": "Ceigall India gets shareholders' nod to raise ₹1,000 cr for growth plans",
-      "score": 17.48,
+      "title": "Start small, grow on evidence: how India's food entrepreneurs are building differently",
+      "score": 15.77,
       "source_count": 1,
-      "published_at": "2026-12-28 09:54 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/ceigall-india-gets-shareholders-nod-to-raise-1-000-cr-for-growth-plans-126122800553_1.html"
-        }
-      ]
-    },
-    {
-      "title": "Oppo Reno 17c 5G Spotted on Google Play Supported Devices List Ahead of India Launch",
-      "score": 17.44,
-      "source_count": 1,
-      "published_at": "2026-12-28 09:34 UTC",
-      "topic": "tech",
-      "sources": [
-        {
-          "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/mobiles/news/oppo-reno-17c-5g-google-play-supported-devices-list-12521108"
-        }
-      ]
-    },
-    {
-      "title": "Motorola Razr Flex 27 Design Revealed Ahead of Global Debut; India Launch Teased",
-      "score": 17.44,
-      "source_count": 1,
-      "published_at": "2026-12-28 09:32 UTC",
-      "topic": "tech",
-      "sources": [
-        {
-          "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/mobiles/news/motorola-razr-flex-27-design-global-launch-india-teaser-12521113"
-        }
-      ]
-    },
-    {
-      "title": "Defence-tech startup UNMANND bags $5M in seed funding led by Accel, Speciale Invest",
-      "score": 17.35,
-      "source_count": 1,
-      "published_at": "2026-12-28 08:42 UTC",
+      "published_at": "2026-12-28 16:56 UTC",
       "topic": "startups",
       "sources": [
         {
           "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/defence-tech-startup-unmannd-bags-5m-in-seed-funding-led-by-accel-speciale-invest"
+          "url": "https://yourstory.com/2026/12/food-entrepreneurs-india-deliciae-caterspoint-cloud-kitchen-delivery-data"
         }
       ]
     },
     {
-      "title": "Snapdragon 7 Gen 6 Specifications Leaked; Minor CPU, GPU Upgrades Over Snapdragon 7 Gen 4 Tipped",
-      "score": 17.34,
+      "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+      "score": 15.67,
       "source_count": 1,
-      "published_at": "2026-12-28 08:36 UTC",
+      "published_at": "2026-12-28 16:00 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "TechCrunch - Startups",
+          "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/"
+        }
+      ]
+    },
+    {
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "score": 15.59,
+      "source_count": 1,
+      "published_at": "2026-12-28 15:13 UTC",
       "topic": "tech",
       "sources": [
         {
-          "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/mobiles/news/vivo-y32-5g-price-in-india-launch-specifications-features-12520833"
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
         }
       ]
     },
     {
-      "title": "Redmi A8 Pro India Launch Date Announced; Design, Availability Details Teased",
-      "score": 17.27,
+      "title": "Risk assessments for companies, human review for people: MeitY’s AI paper on obligations and rights",
+      "score": 15.48,
       "source_count": 1,
-      "published_at": "2026-12-28 07:51 UTC",
-      "topic": "tech",
-      "sources": [
-        {
-          "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/mobiles/news/redmi-a8-pro-india-launch-date-announced-design-specifications-features-12520664"
-        }
-      ]
-    },
-    {
-      "title": "Who is liable for harms caused by AI agents? Here’s what India’s AI consultation paper says",
-      "score": 17.19,
-      "source_count": 1,
-      "published_at": "2026-12-28 07:06 UTC",
+      "published_at": "2026-12-28 14:10 UTC",
       "topic": "tech",
       "sources": [
         {
           "name": "MediaNama",
-          "url": "https://www.medianama.com/2026/12/223-liable-harms-ai-agents-meity-ai-consultation-paper/"
+          "url": "https://www.medianama.com/2026/12/223-meity-ai-paper-obligations-rights-ai-uses/"
         }
       ]
     },
     {
-      "title": "Nothing Phone (4c) Launched in India With 5,200mAh Battery, 50-Megapixel Rear Camera: Price, Specifications",
-      "score": 17.15,
+      "title": "India calls for restraint after US strikes on Cuba",
+      "score": 15.46,
       "source_count": 1,
-      "published_at": "2026-12-28 06:43 UTC",
+      "published_at": "2026-12-28 14:00 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/india/india-calls-for-restraint-dialogue-after-us-strikes-on-cuba-says-developments-deeply-concerning/articleshow/137112727.cms"
+        }
+      ]
+    },
+    {
+      "title": "I’m ready to hand my inbox over to AI",
+      "score": 15.36,
+      "source_count": 1,
+      "published_at": "2026-12-28 13:00 UTC",
       "topic": "tech",
       "sources": [
         {
-          "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/mobiles/news/nothing-phone-4c-price-in-india-launch-sale-date-specifications-features-12520367"
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
+        }
+      ]
+    },
+    {
+      "title": "2026 was the year that AI changed security forever",
+      "score": 15.36,
+      "source_count": 1,
+      "published_at": "2026-12-28 13:00 UTC",
+      "topic": "tech",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
         }
       ]
     }
