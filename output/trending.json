@@ -1,134 +1,142 @@
 {
-  "generated_at": "2026-12-27 21:37:19 UTC",
+  "generated_at": "2026-12-28 03:29:34 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "ECB rules end interest-free funding for MNC arms",
-      "score": 16.22,
-      "source_count": 1,
-      "published_at": "2026-12-27 18:58 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/mnc-arms-lose-access-to-interest-free-parent-funding-under-new-ecb-rules/articleshow/137090329.cms"
-        }
-      ]
-    },
-    {
-      "title": "Piramal Fin growth targets well in hand: MD",
-      "score": 16.19,
-      "source_count": 1,
-      "published_at": "2026-12-27 18:36 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/piramal-finance-growth-targets-well-in-hand-says-ceo-jairam-sridharan/articleshow/137089875.cms"
-        }
-      ]
-    },
-    {
-      "title": "It's a Yes? Japan's SMFG eyes a Rs 74,000 cr India bet",
-      "score": 15.5,
-      "source_count": 1,
-      "published_at": "2026-12-27 12:00 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/japans-smfg-set-to-acquire-indias-yes-bank-in-rs-74000-crore-deal/articleshow/137081130.cms"
-        }
-      ]
-    },
-    {
-      "title": "Netflix vs Prime Video vs JioHotstar: Which OTT Platform Offers the Cheapest Plans in India?",
-      "score": 15.13,
-      "source_count": 1,
-      "published_at": "2026-12-27 08:30 UTC",
-      "topic": "tech",
-      "sources": [
-        {
-          "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/apps/features/netflix-vs-prime-video-vs-jiohotstar-cheapest-plans-in-india-12500597"
-        }
-      ]
-    },
-    {
-      "title": "Japan Life Insurers Revamp Products in Battle for Savings",
-      "score": 14.98,
-      "source_count": 1,
-      "published_at": "2026-12-27 21:27 UTC",
+      "title": "Yes Bank to consider fundraising amid reports of SMFG plans to up stake",
+      "score": 28.65,
+      "source_count": 2,
+      "published_at": "2026-12-27 18:09 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/japan-life-insurers-revamp-products-in-battle-for-savings-11798406831229.html"
-        }
-      ]
-    },
-    {
-      "title": "5 shifts set to change how India shops",
-      "score": 14.88,
-      "source_count": 1,
-      "published_at": "2026-12-27 06:03 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/cons-products/fmcg/indias-consumer-economy-in-2027-five-shifts-set-to-redefine-the-sector/articleshow/137075893.cms"
-        }
-      ]
-    },
-    {
-      "title": "Radisson bets on weddings, MICE as India emerges as global travel market",
-      "score": 14.87,
-      "source_count": 1,
-      "published_at": "2026-12-27 05:56 UTC",
-      "topic": "business",
-      "sources": [
+          "url": "https://www.livemint.com/companies/news/yes-bank-to-consider-fundraising-amid-reports-of-smfg-plans-to-up-stake-11798387140145.html"
+        },
         {
           "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/radisson-bets-on-weddings-mice-as-india-emerges-as-global-travel-market-126122700183_1.html"
+          "url": "https://www.business-standard.com/companies/news/yes-bank-board-to-weigh-equity-fundraise-amid-reports-of-smbc-stake-hike-126122700650_1.html"
         }
       ]
     },
     {
-      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-      "score": 14.76,
+      "title": "Newgen Software founder, chairman and MD Diwakar Nigam passes away",
+      "score": 28.26,
+      "source_count": 2,
+      "published_at": "2026-12-27 14:26 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/people/who-was-diwakar-nigam-newgen-software-founder-cmd-passes-away-the-iit-alumnus-was-nasscom-founding-member-11798380395595.html"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/companies/news/newgen-software-founder-chairman-and-md-diwakar-nigam-passes-away-126122700603_1.html"
+        }
+      ]
+    },
+    {
+      "title": "JSW enters India’s passenger vehicle market with ambitious expansion plans",
+      "score": 17.95,
       "source_count": 1,
-      "published_at": "2026-12-27 19:16 UTC",
+      "published_at": "2026-12-28 03:00 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/jsw-motors-india-passenger-vehicle-market-sajjan-jindal-automobile-expansion-plans-11796923219935.html"
+        }
+      ]
+    },
+    {
+      "title": "The Profit Report Card, India’s AI Epicentre & More…",
+      "score": 17.9,
+      "source_count": 1,
+      "published_at": "2026-12-28 02:30 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/the-profit-report-card-indias-ai-epicentre-more/"
+        }
+      ]
+    },
+    {
+      "title": "Big Four brace for audit churn, AI-led consulting reset in 2027",
+      "score": 16.4,
+      "source_count": 1,
+      "published_at": "2026-12-28 02:30 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/big-four-audit-professional-services-firms-ai-led-consulting-reset-2027-11797428373403.html"
+        }
+      ]
+    },
+    {
+      "title": "How fake ISI helmets are undercutting India’s organised makers",
+      "score": 16.34,
+      "source_count": 1,
+      "published_at": "2026-12-28 01:55 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/how-fake-isi-helmets-are-undercutting-indias-organised-makers"
+        }
+      ]
+    },
+    {
+      "title": "AI has made building cheap. So why are startups still failing?",
+      "score": 16.34,
+      "source_count": 1,
+      "published_at": "2026-12-28 02:00 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/ai-startups-product-market-fit-customer-timing-venture-capital"
+        }
+      ]
+    },
+    {
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "score": 16.03,
+      "source_count": 1,
+      "published_at": "2026-12-27 22:57 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "BBC News - Business",
-          "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "title": "The road is longer for small finance banks",
-      "score": 14.7,
+      "title": "India beat Sri Lanka by 17 runs to sweep T20Is 3-0",
+      "score": 15.44,
       "source_count": 1,
-      "published_at": "2026-12-27 18:46 UTC",
+      "published_at": "2026-12-27 17:18 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/the-road-is-longer-for-small-finance-banks-to-make-it-big/articleshow/137090201.cms"
+          "url": "https://economictimes.indiatimes.com/news/sports/cricket/india-beat-sri-lanka-by-17-runs-to-sweep-t20i-series-3-0-register-record-29-wins-in-2026/articleshow/137087575.cms"
         }
       ]
     },
     {
-      "title": "Axis Bank reports cyber incident amid spate of attacks on Indian lenders",
-      "score": 14.64,
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "score": 14.93,
       "source_count": 1,
-      "published_at": "2026-12-27 18:07 UTC",
+      "published_at": "2026-12-28 02:47 UTC",
       "topic": "business",
       "sources": [
         {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/axis-bank-reports-cyber-incident-amid-spate-of-attacks-on-indian-lenders-126122700798_1.html"
+          "name": "BBC News - Business",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
