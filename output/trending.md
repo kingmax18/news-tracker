@@ -1,44 +1,44 @@
 # Daily Trending News Shortlist
-> **Generated on:** December 29, 2026 at 05:49 UTC | **Top Stories:** 10
+> **Generated on:** December 29, 2026 at 14:02 UTC | **Top Stories:** 10
 
 ---
 
-### 1. Standard Chartered restores online, mobile banking after second outage [2 sources]
-- **Topic:** `Business` | **Score:** `29.57` | **Published:** 2026-12-29 05:21 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/standard-chartered-faces-another-online-banking-outage-in-december-what-happened-and-which-services-were-affected-11798513321683.html) • [Business Standard](https://www.business-standard.com/companies/news/standard-chartered-restores-online-mobile-banking-after-second-outage-126122900227_1.html)
+### 1. AI Firms Are Service Providers, Not Intermediaries: Ashwini Vaishnaw [2 sources]
+- **Topic:** `Startups` | **Score:** `31.93` | **Published:** 2026-12-29 07:25 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/ai-firms-are-service-providers-not-intermediaries-ashwini-vaishnaw/) • [MediaNama](https://www.medianama.com/2026/12/223-gen-ai-companies-service-providers-intermediaries-ashwini-vaishnaw/)
 
-### 2. Vedanta Aluminium shares fall 3% as CFO Anup Agarwal resigns; coincides with buyback record date [2 sources]
-- **Topic:** `Business` | **Score:** `29.55` | **Published:** 2026-12-29 05:05 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/markets/stocks/news/vedanta-aluminium-shares-will-be-in-focus-for-these-2-reasons-heres-what-shareholders-should-know/articleshow/137126834.cms) • [Livemint - Companies & Markets](https://www.livemint.com/companies/people/who-is-anup-agarwal-vedanta-aluminium-s-former-cfo-who-stepped-down-effective-immediately-here-s-why-11798520028395.html)
+### 2. CFOs of Vedanta Oil and Gas, Aluminium Metal resign from their positions [2 sources]
+- **Topic:** `Business` | **Score:** `29.5` | **Published:** 2026-12-29 12:49 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/people/chief-financial-officer-of-vedanta-oil-and-gas-steps-down-who-is-arpit-mundra-and-why-did-he-resign-11798518307473.html) • [Business Standard](https://www.business-standard.com/companies/news/vedanta-oil-gas-aluminium-metal-cfos-resign-rahul-arora-interim-cfo-share-buyback-126122900691_1.html)
 
-### 3. Vivo T6 Lite 5G Teased to Launch in India Soon With 6,500mAh Battery; Flipkart Availability Confirmed [1 source]
-- **Topic:** `Tech` | **Score:** `17.74` | **Published:** 2026-12-29 03:21 UTC
-- **Coverage:** [Gadgets 360](https://www.gadgets360.com/mobiles/news/vivo-t6-lite-5g-india-launch-teaser-flipkart-battery-capacity-12524277)
+### 3. Microsoft-Backed FarEye Files DRHP For OFS-Only IPO [2 sources]
+- **Topic:** `Startups` | **Score:** `29.08` | **Published:** 2026-12-29 08:49 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/microsoft-backed-fareye-files-drhp-for-ofs-only-ipo/) • [YourStory](https://yourstory.com/2026/12/elevation-capital-microsoft-backed-fareye-technologies-files-ipo-papers)
 
-### 4. This 17-year-old from Mumbai has developed AI glasses that read, describe, and identify for the visually impaired [1 source]
-- **Topic:** `Startups` | **Score:** `16.47` | **Published:** 2026-12-29 05:30 UTC
-- **Coverage:** [YourStory](https://yourstory.com/2026/10/this-17-year-old-from-mumbai-has-developed-ai-glasses-that-read-describe-and-identify-for-the-visually-impaired)
+### 4. RBI cancels licences of eight NBFCs as digital lending complaints surge [2 sources]
+- **Topic:** `Startups` | **Score:** `28.8` | **Published:** 2026-12-29 06:05 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/amid-rising-digital-lending-fraud-rbi-revokes-8-nbfc-licences-fm-sitharaman/) • [MediaNama](https://www.medianama.com/2026/12/223-rbi-licences-nbfcs-digital-lending-complaints/)
 
-### 5. India's bullet train reality check [1 source]
-- **Topic:** `Business` | **Score:** `16.43` | **Published:** 2026-12-29 05:09 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/transportation/railways/bullet-train-2027-just-50-km-to-begin-with-but-a-mountain-of-challenges-ahead-can-india-get-its-first-high-speed-service-on-track/articleshow/137127912.cms)
+### 5. What could India’s AI regulation look like? Answers from MeitY’s AI consultation paper [1 source]
+- **Topic:** `Tech` | **Score:** `17.47` | **Published:** 2026-12-29 08:58 UTC
+- **Coverage:** [MediaNama](https://www.medianama.com/2026/12/223-india-ai-regulation-meity-ai-consultation-paper/)
 
-### 6. Why India chose B28 trains over Japan's Shinkansen [1 source]
-- **Topic:** `Business` | **Score:** `16.26` | **Published:** 2026-12-29 03:31 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/transportation/railways/ashwini-vaishnaw-explains-why-india-will-use-made-in-india-b28-trains-instead-of-japans-shinkansen-for-its-first-bullet-train/articleshow/137126633.cms)
+### 6. Wobble Speed 5G India Launch Date Announced; Key Specifications, Colour Options Confirmed [1 source]
+- **Topic:** `Tech` | **Score:** `17.27` | **Published:** 2026-12-29 07:01 UTC
+- **Coverage:** [Gadgets 360](https://www.gadgets360.com/mobiles/news/wobble-speed-5g-india-launch-date-announced-colour-options-camera-configuration-specifications-features-12524972)
 
-### 7. We are the ninjas’: AWS’ Asa Kalavade on why FDE is the hottest job in AI [1 source]
-- **Topic:** `Startups` | **Score:** `16.1` | **Published:** 2026-12-29 02:00 UTC
-- **Coverage:** [YourStory](https://yourstory.com/2026/12/we-are-the-ninjas-aws-asa-kalavade-on-why-fde-is-the-hottest-job-in-ai)
+### 7. PlayStation has been training AI on your personal data for months [1 source]
+- **Topic:** `Tech` | **Score:** `16.49` | **Published:** 2026-12-29 13:57 UTC
+- **Coverage:** [The Verge](https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training)
 
-### 8. More Retail turns to quick commerce for growth, delays IPO plans [1 source]
-- **Topic:** `Business` | **Score:** `15.95` | **Published:** 2026-12-29 00:30 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/more-retail-turns-to-quick-commerce-for-growth-11798451862274.html)
+### 8. Explained: India's anti-doping law gets tougher [1 source]
+- **Topic:** `Business` | **Score:** `16.37` | **Published:** 2026-12-29 12:47 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/india/explained-how-indias-fight-against-doping-changes-under-the-amended-act/articleshow/137140724.cms)
 
-### 9. Renewing or buying insurance in 2027? 7 key changes [1 source]
-- **Topic:** `Business` | **Score:** `14.98` | **Published:** 2026-12-29 05:39 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/wealth/insure/7-key-insurance-changes-in-2026-including-mis-selling-penalties-better-protection-for-policyholders-new-health-claim-rules-and-new-motor-cover/articleshow/137128787.cms)
+### 9. Dry spell of trouble for India's rabi crops [1 source]
+- **Topic:** `Business` | **Score:** `16.36` | **Published:** 2026-12-29 12:42 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/economy/agriculture/el-nio-threat-puts-wheat-mustard-and-lentil-crops-at-risk-this-rabi/articleshow/137140756.cms)
 
-### 10. Gold & silver prices today: Check city-wise rates [1 source]
-- **Topic:** `Business` | **Score:** `14.98` | **Published:** 2026-12-29 05:36 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/wealth/invest/gold-and-silver-rate-today-december-29-2026-in-delhi-chennai-hyderabad-and-bengaluru-at-ibja-joyalukkas-tanishq-malabar-gold-diamonds-and-kalyan-jewellers/articleshow/137128690.cms)
+### 10. India not ready for comprehensive crypto regulation [1 source]
+- **Topic:** `Business` | **Score:** `16.3` | **Published:** 2026-12-29 12:09 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/economy/finance/india-not-ready-for-comprehensive-crypto-regulation-says-parliamentary-panel/articleshow/137139530.cms)
