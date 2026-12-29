@@ -1,134 +1,142 @@
 {
-  "generated_at": "2026-12-28 23:59:05 UTC",
+  "generated_at": "2026-12-29 05:49:00 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "iQOO 16, iQOO 16s Display, Battery Charging Details Revealed Ahead of India Launch",
-      "score": 16.93,
+      "title": "Standard Chartered restores online, mobile banking after second outage",
+      "score": 29.57,
+      "source_count": 2,
+      "published_at": "2026-12-29 05:21 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/standard-chartered-faces-another-online-banking-outage-in-december-what-happened-and-which-services-were-affected-11798513321683.html"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/companies/news/standard-chartered-restores-online-mobile-banking-after-second-outage-126122900227_1.html"
+        }
+      ]
+    },
+    {
+      "title": "Vedanta Aluminium shares fall 3% as CFO Anup Agarwal resigns; coincides with buyback record date",
+      "score": 29.55,
+      "source_count": 2,
+      "published_at": "2026-12-29 05:05 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/vedanta-aluminium-shares-will-be-in-focus-for-these-2-reasons-heres-what-shareholders-should-know/articleshow/137126834.cms"
+        },
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/people/who-is-anup-agarwal-vedanta-aluminium-s-former-cfo-who-stepped-down-effective-immediately-here-s-why-11798520028395.html"
+        }
+      ]
+    },
+    {
+      "title": "Vivo T6 Lite 5G Teased to Launch in India Soon With 6,500mAh Battery; Flipkart Availability Confirmed",
+      "score": 17.74,
       "source_count": 1,
-      "published_at": "2026-12-28 13:42 UTC",
+      "published_at": "2026-12-29 03:21 UTC",
       "topic": "tech",
       "sources": [
         {
           "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/mobiles/news/iqoo-16-iqoo-16s-display-battery-charging-features-ahead-of-india-launch-12521926"
+          "url": "https://www.gadgets360.com/mobiles/news/vivo-t6-lite-5g-india-launch-teaser-flipkart-battery-capacity-12524277"
         }
       ]
     },
     {
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "score": 16.14,
+      "title": "This 17-year-old from Mumbai has developed AI glasses that read, describe, and identify for the visually impaired",
+      "score": 16.47,
       "source_count": 1,
-      "published_at": "2026-12-28 20:33 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "TechCrunch - Startups",
-          "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
-        }
-      ]
-    },
-    {
-      "title": "NBFCs lean more on banks for funding",
-      "score": 15.95,
-      "source_count": 1,
-      "published_at": "2026-12-28 18:41 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/nbfcs-lean-more-on-banks-for-funding/articleshow/137120454.cms"
-        }
-      ]
-    },
-    {
-      "title": "Start small, grow on evidence: how India's food entrepreneurs are building differently",
-      "score": 15.77,
-      "source_count": 1,
-      "published_at": "2026-12-28 16:56 UTC",
+      "published_at": "2026-12-29 05:30 UTC",
       "topic": "startups",
       "sources": [
         {
           "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/food-entrepreneurs-india-deliciae-caterspoint-cloud-kitchen-delivery-data"
+          "url": "https://yourstory.com/2026/10/this-17-year-old-from-mumbai-has-developed-ai-glasses-that-read-describe-and-identify-for-the-visually-impaired"
         }
       ]
     },
     {
-      "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
-      "score": 15.67,
+      "title": "India's bullet train reality check",
+      "score": 16.43,
       "source_count": 1,
-      "published_at": "2026-12-28 16:00 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "TechCrunch - Startups",
-          "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/"
-        }
-      ]
-    },
-    {
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "score": 15.59,
-      "source_count": 1,
-      "published_at": "2026-12-28 15:13 UTC",
-      "topic": "tech",
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
-        }
-      ]
-    },
-    {
-      "title": "Risk assessments for companies, human review for people: MeitY’s AI paper on obligations and rights",
-      "score": 15.48,
-      "source_count": 1,
-      "published_at": "2026-12-28 14:10 UTC",
-      "topic": "tech",
-      "sources": [
-        {
-          "name": "MediaNama",
-          "url": "https://www.medianama.com/2026/12/223-meity-ai-paper-obligations-rights-ai-uses/"
-        }
-      ]
-    },
-    {
-      "title": "India calls for restraint after US strikes on Cuba",
-      "score": 15.46,
-      "source_count": 1,
-      "published_at": "2026-12-28 14:00 UTC",
+      "published_at": "2026-12-29 05:09 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/india/india-calls-for-restraint-dialogue-after-us-strikes-on-cuba-says-developments-deeply-concerning/articleshow/137112727.cms"
+          "url": "https://economictimes.indiatimes.com/industry/transportation/railways/bullet-train-2027-just-50-km-to-begin-with-but-a-mountain-of-challenges-ahead-can-india-get-its-first-high-speed-service-on-track/articleshow/137127912.cms"
         }
       ]
     },
     {
-      "title": "I’m ready to hand my inbox over to AI",
-      "score": 15.36,
+      "title": "Why India chose B28 trains over Japan's Shinkansen",
+      "score": 16.26,
       "source_count": 1,
-      "published_at": "2026-12-28 13:00 UTC",
-      "topic": "tech",
+      "published_at": "2026-12-29 03:31 UTC",
+      "topic": "business",
       "sources": [
         {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/industry/transportation/railways/ashwini-vaishnaw-explains-why-india-will-use-made-in-india-b28-trains-instead-of-japans-shinkansen-for-its-first-bullet-train/articleshow/137126633.cms"
         }
       ]
     },
     {
-      "title": "2026 was the year that AI changed security forever",
-      "score": 15.36,
+      "title": "We are the ninjas’: AWS’ Asa Kalavade on why FDE is the hottest job in AI",
+      "score": 16.1,
       "source_count": 1,
-      "published_at": "2026-12-28 13:00 UTC",
-      "topic": "tech",
+      "published_at": "2026-12-29 02:00 UTC",
+      "topic": "startups",
       "sources": [
         {
-          "name": "Ars Technica",
-          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
+          "name": "YourStory",
+          "url": "https://yourstory.com/2026/12/we-are-the-ninjas-aws-asa-kalavade-on-why-fde-is-the-hottest-job-in-ai"
+        }
+      ]
+    },
+    {
+      "title": "More Retail turns to quick commerce for growth, delays IPO plans",
+      "score": 15.95,
+      "source_count": 1,
+      "published_at": "2026-12-29 00:30 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/more-retail-turns-to-quick-commerce-for-growth-11798451862274.html"
+        }
+      ]
+    },
+    {
+      "title": "Renewing or buying insurance in 2027? 7 key changes",
+      "score": 14.98,
+      "source_count": 1,
+      "published_at": "2026-12-29 05:39 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/wealth/insure/7-key-insurance-changes-in-2026-including-mis-selling-penalties-better-protection-for-policyholders-new-health-claim-rules-and-new-motor-cover/articleshow/137128787.cms"
+        }
+      ]
+    },
+    {
+      "title": "Gold & silver prices today: Check city-wise rates",
+      "score": 14.98,
+      "source_count": 1,
+      "published_at": "2026-12-29 05:36 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/wealth/invest/gold-and-silver-rate-today-december-29-2026-in-delhi-chennai-hyderabad-and-bengaluru-at-ibja-joyalukkas-tanishq-malabar-gold-diamonds-and-kalyan-jewellers/articleshow/137128690.cms"
         }
       ]
     }
