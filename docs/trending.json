@@ -1,150 +1,162 @@
 {
-  "generated_at": "2026-12-29 14:02:03 UTC",
+  "generated_at": "2026-12-29 21:38:16 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "AI Firms Are Service Providers, Not Intermediaries: Ashwini Vaishnaw",
-      "score": 31.93,
-      "source_count": 2,
-      "published_at": "2026-12-29 07:25 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/ai-firms-are-service-providers-not-intermediaries-ashwini-vaishnaw/"
-        },
-        {
-          "name": "MediaNama",
-          "url": "https://www.medianama.com/2026/12/223-gen-ai-companies-service-providers-intermediaries-ashwini-vaishnaw/"
-        }
-      ]
-    },
-    {
-      "title": "CFOs of Vedanta Oil and Gas, Aluminium Metal resign from their positions",
-      "score": 29.5,
-      "source_count": 2,
-      "published_at": "2026-12-29 12:49 UTC",
+      "title": "Jio Allianz Gets IRDAI Nod To Enter India’s General Insurance Market",
+      "score": 47.65,
+      "source_count": 3,
+      "published_at": "2026-12-29 16:14 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/people/chief-financial-officer-of-vedanta-oil-and-gas-steps-down-who-is-arpit-mundra-and-why-did-he-resign-11798518307473.html"
+          "url": "https://www.livemint.com/companies/news/jio-financial-gets-irdai-nod-to-start-general-insurance-business-with-allianz-11798554500103.html"
         },
         {
           "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/vedanta-oil-gas-aluminium-metal-cfos-resign-rahul-arora-interim-cfo-share-buyback-126122900691_1.html"
+          "url": "https://www.business-standard.com/companies/news/irdai-grants-licence-to-jio-allianz-general-insurance-to-operate-in-india-126122901160_1.html"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/jio-allianz-gets-irdai-nod-to-enter-indias-general-insurance-market/"
         }
       ]
     },
     {
-      "title": "Microsoft-Backed FarEye Files DRHP For OFS-Only IPO",
-      "score": 29.08,
-      "source_count": 2,
-      "published_at": "2026-12-29 08:49 UTC",
-      "topic": "startups",
+      "title": "PhysicsWallah to acquire digital learning platform SmartSchool",
+      "score": 46.25,
+      "source_count": 3,
+      "published_at": "2026-12-29 17:13 UTC",
+      "topic": "business",
       "sources": [
         {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/companies/news/physicswallah-to-buy-up-to-65-85-stake-in-classroom-tech-firm-smartschool-126122901166_1.html"
+        },
+        {
           "name": "Inc42",
-          "url": "https://inc42.com/buzz/microsoft-backed-fareye-files-drhp-for-ofs-only-ipo/"
+          "url": "https://inc42.com/buzz/physicswallah-to-acquire-majority-stake-in-smartschool/"
         },
         {
           "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/elevation-capital-microsoft-backed-fareye-technologies-files-ipo-papers"
+          "url": "https://yourstory.com/2026/12/physicswallah-to-acquire-digital-learning-platform-smartschool"
         }
       ]
     },
     {
-      "title": "RBI cancels licences of eight NBFCs as digital lending complaints surge",
-      "score": 28.8,
+      "title": "Google says hacker stole code of two Gemini AI models in data breach",
+      "score": 30.84,
       "source_count": 2,
-      "published_at": "2026-12-29 06:05 UTC",
+      "published_at": "2026-12-29 18:54 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/google-says-attacker-stole-code-of-two-gemini-ai-models-in-testing-environment-breach/articleshow/137144031.cms"
+        },
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach-11798570446119.html"
+        }
+      ]
+    },
+    {
+      "title": "Data Breach At Indian Express Exposes Email IDs & Phone Numbers",
+      "score": 29.08,
+      "source_count": 2,
+      "published_at": "2026-12-29 16:26 UTC",
       "topic": "startups",
       "sources": [
         {
           "name": "Inc42",
-          "url": "https://inc42.com/buzz/amid-rising-digital-lending-fraud-rbi-revokes-8-nbfc-licences-fm-sitharaman/"
+          "url": "https://inc42.com/buzz/data-breach-at-indian-express-exposes-email-ids-phone-numbers/"
         },
         {
           "name": "MediaNama",
-          "url": "https://www.medianama.com/2026/12/223-rbi-licences-nbfcs-digital-lending-complaints/"
+          "url": "https://www.medianama.com/2026/12/223-indian-express-data-breach-users-exposed/"
         }
       ]
     },
     {
-      "title": "What could India’s AI regulation look like? Answers from MeitY’s AI consultation paper",
-      "score": 17.47,
-      "source_count": 1,
-      "published_at": "2026-12-29 08:58 UTC",
-      "topic": "tech",
+      "title": "Maharashtra Government Gives Uber, Rapido Until January 31 To Secure Bike Taxi Permits",
+      "score": 28.87,
+      "source_count": 2,
+      "published_at": "2026-12-29 14:24 UTC",
+      "topic": "business",
       "sources": [
         {
-          "name": "MediaNama",
-          "url": "https://www.medianama.com/2026/12/223-india-ai-regulation-meity-ai-consultation-paper/"
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/ola-uber-rapido-must-get-bike-taxi-permits-by-january-31-what-maharashtra-govt-directive-means-for-operators-drivers-11798542035683.html"
+        },
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/maharashtra-government-gives-uber-rapido-until-january-31-to-secure-bike-taxi-permits/"
         }
       ]
     },
     {
-      "title": "Wobble Speed 5G India Launch Date Announced; Key Specifications, Colour Options Confirmed",
-      "score": 17.27,
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "score": 17.42,
       "source_count": 1,
-      "published_at": "2026-12-29 07:01 UTC",
-      "topic": "tech",
+      "published_at": "2026-12-29 16:05 UTC",
+      "topic": "startups",
       "sources": [
         {
-          "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/mobiles/news/wobble-speed-5g-india-launch-date-announced-colour-options-camera-configuration-specifications-features-12524972"
+          "name": "TechCrunch - Startups",
+          "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
         }
       ]
     },
     {
-      "title": "PlayStation has been training AI on your personal data for months",
-      "score": 16.49,
+      "title": "India’s bullet train gets a crucial legal push",
+      "score": 16.15,
       "source_count": 1,
-      "published_at": "2026-12-29 13:57 UTC",
-      "topic": "tech",
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
-        }
-      ]
-    },
-    {
-      "title": "Explained: India's anti-doping law gets tougher",
-      "score": 16.37,
-      "source_count": 1,
-      "published_at": "2026-12-29 12:47 UTC",
+      "published_at": "2026-12-29 18:16 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/india/explained-how-indias-fight-against-doping-changes-under-the-amended-act/articleshow/137140724.cms"
+          "url": "https://economictimes.indiatimes.com/industry/transportation/railways/parliament-approves-amendments-to-the-railways-act-paving-the-way-for-indias-bullet-train-operations/articleshow/137149616.cms"
         }
       ]
     },
     {
-      "title": "Dry spell of trouble for India's rabi crops",
-      "score": 16.36,
+      "title": "How Newtral Is Using AI To End Manufacturers’ Compliance Woes",
+      "score": 16.15,
       "source_count": 1,
-      "published_at": "2026-12-29 12:42 UTC",
-      "topic": "business",
+      "published_at": "2026-12-29 18:14 UTC",
+      "topic": "startups",
       "sources": [
         {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/economy/agriculture/el-nio-threat-puts-wheat-mustard-and-lentil-crops-at-risk-this-rabi/articleshow/137140756.cms"
+          "name": "Inc42",
+          "url": "https://inc42.com/startups/how-newtral-is-using-ai-to-end-manufacturers-compliance-woes/"
         }
       ]
     },
     {
-      "title": "India not ready for comprehensive crypto regulation",
-      "score": 16.3,
+      "title": "A trade-up for India’s exporters, but there’s a catch",
+      "score": 16.13,
       "source_count": 1,
-      "published_at": "2026-12-29 12:09 UTC",
+      "published_at": "2026-12-29 18:04 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/economy/finance/india-not-ready-for-comprehensive-crypto-regulation-says-parliamentary-panel/articleshow/137139530.cms"
+          "url": "https://economictimes.indiatimes.com/industry/cons-products/garments-/-textiles/india-exporters-india-eu-trade-deal-india-us-trade-agreement-india-canada-export-growth-factory-challenges/articleshow/137149061.cms"
+        }
+      ]
+    },
+    {
+      "title": "Hacking a bank with AI costs just $30",
+      "score": 16.1,
+      "source_count": 1,
+      "published_at": "2026-12-29 17:50 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/world/us/hacking-a-bank-with-ai-can-now-cost-less-than-a-takeout-dinner-what-that-means-for-your-accounts/articleshow/137146693.cms"
         }
       ]
     }
