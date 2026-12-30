@@ -1,162 +1,142 @@
 {
-  "generated_at": "2026-12-29 21:38:16 UTC",
+  "generated_at": "2026-12-30 03:50:08 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "Jio Allianz Gets IRDAI Nod To Enter India’s General Insurance Market",
-      "score": 47.65,
+      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "score": 46.54,
       "source_count": 3,
-      "published_at": "2026-12-29 16:14 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/jio-financial-gets-irdai-nod-to-start-general-insurance-business-with-allianz-11798554500103.html"
-        },
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/irdai-grants-licence-to-jio-allianz-general-insurance-to-operate-in-india-126122901160_1.html"
-        },
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/jio-allianz-gets-irdai-nod-to-enter-indias-general-insurance-market/"
-        }
-      ]
-    },
-    {
-      "title": "PhysicsWallah to acquire digital learning platform SmartSchool",
-      "score": 46.25,
-      "source_count": 3,
-      "published_at": "2026-12-29 17:13 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/physicswallah-to-buy-up-to-65-85-stake-in-classroom-tech-firm-smartschool-126122901166_1.html"
-        },
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/physicswallah-to-acquire-majority-stake-in-smartschool/"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/physicswallah-to-acquire-digital-learning-platform-smartschool"
-        }
-      ]
-    },
-    {
-      "title": "Google says hacker stole code of two Gemini AI models in data breach",
-      "score": 30.84,
-      "source_count": 2,
-      "published_at": "2026-12-29 18:54 UTC",
+      "published_at": "2026-12-30 02:09 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/google-says-attacker-stole-code-of-two-gemini-ai-models-in-testing-environment-breach/articleshow/137144031.cms"
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/trump-says-he-wants-a-free-cuba-its-not-clear-if-the-country-has-a-leader-who-agrees-with-him/articleshow/137155272.cms"
         },
         {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach-11798570446119.html"
+          "name": "Adweek",
+          "url": "https://www.adweek.com/tvnewser/how-news-networks-covered-the-military-strikes-in-cuba/"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs"
         }
       ]
     },
     {
-      "title": "Data Breach At Indian Express Exposes Email IDs & Phone Numbers",
-      "score": 29.08,
-      "source_count": 2,
-      "published_at": "2026-12-29 16:26 UTC",
-      "topic": "startups",
+      "title": "Oppo Reno 17c Price in India, Specifications Tipped Ahead of January 7 Launch",
+      "score": 17.96,
+      "source_count": 1,
+      "published_at": "2026-12-30 03:24 UTC",
+      "topic": "tech",
       "sources": [
         {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/data-breach-at-indian-express-exposes-email-ids-phone-numbers/"
-        },
-        {
-          "name": "MediaNama",
-          "url": "https://www.medianama.com/2026/12/223-indian-express-data-breach-users-exposed/"
+          "name": "Gadgets 360",
+          "url": "https://www.gadgets360.com/mobiles/news/oppo-reno-17c-price-in-india-specifications-leak-january-7-launch-12528684"
         }
       ]
     },
     {
-      "title": "Maharashtra Government Gives Uber, Rapido Until January 31 To Secure Bike Taxi Permits",
-      "score": 28.87,
-      "source_count": 2,
-      "published_at": "2026-12-29 14:24 UTC",
+      "title": "Pocket FM parent taps US earnings to fund AI push and global expansion",
+      "score": 17.87,
+      "source_count": 1,
+      "published_at": "2026-12-30 02:35 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/companies/news/pocket-fm-parent-taps-us-earnings-to-fund-ai-push-and-global-expansion-126123000006_1.html"
+        }
+      ]
+    },
+    {
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "score": 16.49,
+      "source_count": 1,
+      "published_at": "2026-12-30 03:43 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "BBC News - Business",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "Bengaluru-based deeptech startup Minus Zero to wind down operations after five years, announces co-founder: Here’s why",
+      "score": 16.47,
+      "source_count": 1,
+      "published_at": "2026-12-30 03:33 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/ola-uber-rapido-must-get-bike-taxi-permits-by-january-31-what-maharashtra-govt-directive-means-for-operators-drivers-11798542035683.html"
-        },
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/maharashtra-government-gives-uber-rapido-until-january-31-to-secure-bike-taxi-permits/"
+          "url": "https://www.livemint.com/companies/news/bengalurubased-deeptech-startup-minus-zero-to-wind-down-operations-after-five-years-announces-co-founder-here-s-why-11798601067784.html"
         }
       ]
     },
     {
-      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "score": 17.42,
+      "title": "Air India's  ₹60 crore CEO deal fits a Tata pattern: big pay, big losses at unlisted companies",
+      "score": 16.34,
       "source_count": 1,
-      "published_at": "2026-12-29 16:05 UTC",
+      "published_at": "2026-12-30 02:15 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/tatagroupceopayfy26airindiatewoldegebremariamjlrchandrasekaran-11798533859845.html"
+        }
+      ]
+    },
+    {
+      "title": "Elon Musk, Mark Zuckerberg, Sam Altman among tech CEOs to testify before Democrat-controlled Congress on AI",
+      "score": 16.27,
+      "source_count": 1,
+      "published_at": "2026-12-30 01:34 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/elon-musk-mark-zuckerberg-sam-altman-among-tech-ceos-to-testify-before-democrat-controlled-congress-on-ai-11798593810361.html"
+        }
+      ]
+    },
+    {
+      "title": "India's biggest corporate feuds that went public in 2026",
+      "score": 16.27,
+      "source_count": 1,
+      "published_at": "2026-12-30 01:40 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "BBC News - Business",
+          "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "score": 15.97,
+      "source_count": 1,
+      "published_at": "2026-12-29 22:44 UTC",
+      "topic": "tech",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+        }
+      ]
+    },
+    {
+      "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+      "score": 15.27,
+      "source_count": 1,
+      "published_at": "2026-12-29 16:00 UTC",
       "topic": "startups",
       "sources": [
         {
           "name": "TechCrunch - Startups",
-          "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
-        }
-      ]
-    },
-    {
-      "title": "India’s bullet train gets a crucial legal push",
-      "score": 16.15,
-      "source_count": 1,
-      "published_at": "2026-12-29 18:16 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/transportation/railways/parliament-approves-amendments-to-the-railways-act-paving-the-way-for-indias-bullet-train-operations/articleshow/137149616.cms"
-        }
-      ]
-    },
-    {
-      "title": "How Newtral Is Using AI To End Manufacturers’ Compliance Woes",
-      "score": 16.15,
-      "source_count": 1,
-      "published_at": "2026-12-29 18:14 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/startups/how-newtral-is-using-ai-to-end-manufacturers-compliance-woes/"
-        }
-      ]
-    },
-    {
-      "title": "A trade-up for India’s exporters, but there’s a catch",
-      "score": 16.13,
-      "source_count": 1,
-      "published_at": "2026-12-29 18:04 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/cons-products/garments-/-textiles/india-exporters-india-eu-trade-deal-india-us-trade-agreement-india-canada-export-growth-factory-challenges/articleshow/137149061.cms"
-        }
-      ]
-    },
-    {
-      "title": "Hacking a bank with AI costs just $30",
-      "score": 16.1,
-      "source_count": 1,
-      "published_at": "2026-12-29 17:50 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/world/us/hacking-a-bank-with-ai-can-now-cost-less-than-a-takeout-dinner-what-that-means-for-your-accounts/articleshow/137146693.cms"
+          "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/"
         }
       ]
     }
