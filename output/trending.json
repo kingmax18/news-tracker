@@ -1,166 +1,146 @@
 {
-  "generated_at": "2026-12-30 13:14:40 UTC",
+  "generated_at": "2026-12-30 20:56:38 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "Bank Of India Reports ₹5.2 Cr Cyber Fraud Involving 67 Customers",
-      "score": 48.09,
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "score": 47.54,
       "source_count": 3,
-      "published_at": "2026-12-30 12:03 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/jio-financial-services-jio-payments-bank-cybersecurity-incident-third-party-vendor-system-126123000373_1.html"
-        },
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/jeevansathi-hit-by-cyber-incident-amid-spate-of-attacks-on-indian-firms/"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/jio-payments-bank-reports-cyber-incident-involving-vendor-system-no-material-impact-on-company"
-        }
-      ]
-    },
-    {
-      "title": "SMBC to acquire 62% stake in YES Bank in landmark $7.5 billion deal",
-      "score": 46.53,
-      "source_count": 3,
-      "published_at": "2026-12-30 11:30 UTC",
+      "published_at": "2026-12-30 14:28 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/yes-bank-smfg-smbc-sumitomo-investment-deal-majority-stake-open-offer-india-11798548416883.html"
-        },
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/smbc-yes-bank-acquisition-62-per-cent-stake-7-5-billion-deal-largest-fdi-financial-services-126123000690_1.html"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/japans-smbc-to-become-yes-bank-promoter-by-acquiring-62-pc-stake-to-infuse-rs-53180-cr"
-        }
-      ]
-    },
-    {
-      "title": "Self-driving startup Minus Zero to shut down",
-      "score": 32.48,
-      "source_count": 2,
-      "published_at": "2026-12-30 11:53 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/minus-zero-to-shut-down-after-five-years-co-founder-explains-what-went-wrong-with-indias-self-driving-car-startup-11798630567670.html"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/self-driving-startup-minus-zero-to-shut-down"
-        }
-      ]
-    },
-    {
-      "title": "Govt grants satcom licences to Jio, Starlink, OneWeb; spectrum nod pending",
-      "score": 30.99,
-      "source_count": 2,
-      "published_at": "2026-12-30 12:00 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/govt-grants-satcom-licences-to-jio-starlink-oneweb-spectrum-nod-pending-126123000688_1.html"
+          "url": "https://www.livemint.com/companies/news/fbi-to-investigate-as-google-says-hacker-stole-software-code-from-recently-released-ai-models-11798598159619.html"
         },
         {
           "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/internet/news/starlink-jio-oneweb-granted-satellite-broadband-licenses-in-india-spectrum-allocation-pending-12530641"
-        }
-      ]
-    },
-    {
-      "title": "Honasa buys 26% stake more in Couch Commerce for Rs 85 cr",
-      "score": 29.37,
-      "source_count": 2,
-      "published_at": "2026-12-30 10:47 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/honasa-to-buy-additional-26-in-fang-oral-for-%e2%82%b985-cr-gain-majority-control/"
+          "url": "https://www.gadgets360.com/ai/news/google-gemini-cyberattack-exposes-code-from-gemini-4-hydrogen-carbon-models-12529060"
         },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/honasa-buys-26-stake-more-in-couch-commerce-for-rs-85-cr"
-        }
-      ]
-    },
-    {
-      "title": "Nexus Ventures, Qualcomm-backed MoveInSync files IPO papers",
-      "score": 29.37,
-      "source_count": 2,
-      "published_at": "2026-12-30 10:47 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/nexus-venture-backed-moveinsync-files-ipo-papers-eyes-%e2%82%b9320-cr-fresh-issue/"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/nexus-ventures-qualcomm-backed-moveinsync-files-ipo-papers"
-        }
-      ]
-    },
-    {
-      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-      "score": 17.77,
-      "source_count": 1,
-      "published_at": "2026-12-30 11:00 UTC",
-      "topic": "tech",
-      "sources": [
         {
           "name": "The Verge",
-          "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
         }
       ]
     },
     {
-      "title": "Indian Startup Funding Climbs To Four-Year High Of $11.1 Bn In 2026",
-      "score": 17.76,
-      "source_count": 1,
-      "published_at": "2026-12-30 10:54 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/indian-startup-funding-climbs-to-four-year-high-of-11-1-bn-in-2026/"
-        }
-      ]
-    },
-    {
-      "title": "Pocket FM parent posts 65% revenue growth in FY26, net loss narrows 70%",
-      "score": 17.73,
-      "source_count": 1,
-      "published_at": "2026-12-30 10:41 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/pocket-entertainment-sees-65-rise-in-revenues-for-fy26-losses-down-70"
-        }
-      ]
-    },
-    {
-      "title": "Ikea India's FY26 loss widens to ₹1,495.8 cr, revenue up at ₹2,018.4 cr",
-      "score": 17.47,
-      "source_count": 1,
-      "published_at": "2026-12-30 08:09 UTC",
+      "title": "Charity commissioner seeks records on Neville Tata's induction into SDTT",
+      "score": 29.32,
+      "source_count": 2,
+      "published_at": "2026-12-30 18:04 UTC",
       "topic": "business",
       "sources": [
         {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/charity-commissioner-seeks-full-records-of-sdtt-meeting-in-neville-tata-appointment-dispute/articleshow/137168691.cms"
+        },
+        {
           "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/quarterly-results/ikea-india-s-fy26-loss-widens-to-1-495-8-cr-revenue-up-at-2-018-4-cr-126123000499_1.html"
+          "url": "https://www.business-standard.com/companies/news/charity-commissioner-seeks-records-on-neville-tata-s-induction-into-sdtt-126123001399_1.html"
+        }
+      ]
+    },
+    {
+      "title": "Fintech, AI Corner Nearly 40% Of India’s Startup Funding In 2026",
+      "score": 20.43,
+      "source_count": 1,
+      "published_at": "2026-12-30 15:30 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/startups/fintech-ai-corner-nearly-40-of-indias-startup-funding-in-2026/"
+        }
+      ]
+    },
+    {
+      "title": "From Infosys intern in Bengaluru to Hugging Face co-founder: Now his AI startup clinched $12.9B buyout from Nvidia",
+      "score": 17.68,
+      "source_count": 1,
+      "published_at": "2026-12-30 17:53 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/people/from-infosys-intern-in-bengaluru-to-hugging-face-co-founder-now-his-ai-startup-clinched-12-9b-buyout-from-nvidia-11798650007328.html"
+        }
+      ]
+    },
+    {
+      "title": "Can India Make AI Companies Answer For Their Systems’ Mistakes?",
+      "score": 17.39,
+      "source_count": 1,
+      "published_at": "2026-12-30 15:08 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/features/can-india-make-ai-companies-answer-for-their-systems-mistakes/"
+        }
+      ]
+    },
+    {
+      "title": "Will India’s 2026 Startup M&A Revival Carry Into 2027?",
+      "score": 17.23,
+      "source_count": 1,
+      "published_at": "2026-12-30 13:30 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/will-indias-2026-startup-ma-revival-carry-into-2027/"
+        }
+      ]
+    },
+    {
+      "title": "India’s Defence AI And The Missing Link",
+      "score": 16.39,
+      "source_count": 1,
+      "published_at": "2026-12-30 05:30 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/features/indias-defence-ai-and-the-missing-link/"
+        }
+      ]
+    },
+    {
+      "title": "Exclusive-Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
+      "score": 16.26,
+      "source_count": 1,
+      "published_at": "2026-12-30 18:35 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/exclusiveanthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says-11798655746989.html"
+        }
+      ]
+    },
+    {
+      "title": "Google AI hack: Did China steal its latest code?",
+      "score": 16.08,
+      "source_count": 1,
+      "published_at": "2026-12-30 16:55 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/world/us/google-gemini-ai-hack-could-china-or-russia-get-googles-latest-ai-technology-were-gemini-4-models-and-users-personal-data-compromised/articleshow/137176174.cms"
+        }
+      ]
+    },
+    {
+      "title": "Who is Krishna Kumar Chaudhary? PESB recommends SAIL executive for Director (Finance) at Cement Corporation of India",
+      "score": 15.99,
+      "source_count": 1,
+      "published_at": "2026-12-30 16:00 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/people/who-is-krishna-kumar-chaudhary-pesb-recommends-sail-executive-for-director-finance-at-cement-corporation-of-india-11798640942119.html"
         }
       ]
     }
