@@ -1,44 +1,44 @@
 # Daily Trending News Shortlist
-> **Generated on:** December 30, 2026 at 03:50 UTC | **Top Stories:** 10
+> **Generated on:** December 30, 2026 at 13:14 UTC | **Top Stories:** 10
 
 ---
 
-### 1. Trump’s strikes on Cuba put key energy shipping routes at risk [3 sources]
-- **Topic:** `Business` | **Score:** `46.54` | **Published:** 2026-12-30 02:09 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/international/world-news/trump-says-he-wants-a-free-cuba-its-not-clear-if-the-country-has-a-leader-who-agrees-with-him/articleshow/137155272.cms) • [Adweek](https://www.adweek.com/tvnewser/how-news-networks-covered-the-military-strikes-in-cuba/) • [The Verge](https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs)
+### 1. Bank Of India Reports ₹5.2 Cr Cyber Fraud Involving 67 Customers [3 sources]
+- **Topic:** `Business` | **Score:** `48.09` | **Published:** 2026-12-30 12:03 UTC
+- **Coverage:** [Business Standard](https://www.business-standard.com/companies/news/jio-financial-services-jio-payments-bank-cybersecurity-incident-third-party-vendor-system-126123000373_1.html) • [Inc42](https://inc42.com/buzz/jeevansathi-hit-by-cyber-incident-amid-spate-of-attacks-on-indian-firms/) • [YourStory](https://yourstory.com/2026/12/jio-payments-bank-reports-cyber-incident-involving-vendor-system-no-material-impact-on-company)
 
-### 2. Oppo Reno 17c Price in India, Specifications Tipped Ahead of January 7 Launch [1 source]
-- **Topic:** `Tech` | **Score:** `17.96` | **Published:** 2026-12-30 03:24 UTC
-- **Coverage:** [Gadgets 360](https://www.gadgets360.com/mobiles/news/oppo-reno-17c-price-in-india-specifications-leak-january-7-launch-12528684)
+### 2. SMBC to acquire 62% stake in YES Bank in landmark $7.5 billion deal [3 sources]
+- **Topic:** `Business` | **Score:** `46.53` | **Published:** 2026-12-30 11:30 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/yes-bank-smfg-smbc-sumitomo-investment-deal-majority-stake-open-offer-india-11798548416883.html) • [Business Standard](https://www.business-standard.com/companies/news/smbc-yes-bank-acquisition-62-per-cent-stake-7-5-billion-deal-largest-fdi-financial-services-126123000690_1.html) • [YourStory](https://yourstory.com/2026/12/japans-smbc-to-become-yes-bank-promoter-by-acquiring-62-pc-stake-to-infuse-rs-53180-cr)
 
-### 3. Pocket FM parent taps US earnings to fund AI push and global expansion [1 source]
-- **Topic:** `Business` | **Score:** `17.87` | **Published:** 2026-12-30 02:35 UTC
-- **Coverage:** [Business Standard](https://www.business-standard.com/companies/news/pocket-fm-parent-taps-us-earnings-to-fund-ai-push-and-global-expansion-126123000006_1.html)
+### 3. Self-driving startup Minus Zero to shut down [2 sources]
+- **Topic:** `Business` | **Score:** `32.48` | **Published:** 2026-12-30 11:53 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/minus-zero-to-shut-down-after-five-years-co-founder-explains-what-went-wrong-with-indias-self-driving-car-startup-11798630567670.html) • [YourStory](https://yourstory.com/2026/12/self-driving-startup-minus-zero-to-shut-down)
 
-### 4. Google says cutting-edge AI code stolen in Christmas hack [1 source]
-- **Topic:** `Business` | **Score:** `16.49` | **Published:** 2026-12-30 03:43 UTC
-- **Coverage:** [BBC News - Business](https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss)
+### 4. Govt grants satcom licences to Jio, Starlink, OneWeb; spectrum nod pending [2 sources]
+- **Topic:** `Business` | **Score:** `30.99` | **Published:** 2026-12-30 12:00 UTC
+- **Coverage:** [Business Standard](https://www.business-standard.com/companies/news/govt-grants-satcom-licences-to-jio-starlink-oneweb-spectrum-nod-pending-126123000688_1.html) • [Gadgets 360](https://www.gadgets360.com/internet/news/starlink-jio-oneweb-granted-satellite-broadband-licenses-in-india-spectrum-allocation-pending-12530641)
 
-### 5. Bengaluru-based deeptech startup Minus Zero to wind down operations after five years, announces co-founder: Here’s why [1 source]
-- **Topic:** `Business` | **Score:** `16.47` | **Published:** 2026-12-30 03:33 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/bengalurubased-deeptech-startup-minus-zero-to-wind-down-operations-after-five-years-announces-co-founder-here-s-why-11798601067784.html)
+### 5. Honasa buys 26% stake more in Couch Commerce for Rs 85 cr [2 sources]
+- **Topic:** `Startups` | **Score:** `29.37` | **Published:** 2026-12-30 10:47 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/honasa-to-buy-additional-26-in-fang-oral-for-%e2%82%b985-cr-gain-majority-control/) • [YourStory](https://yourstory.com/2026/12/honasa-buys-26-stake-more-in-couch-commerce-for-rs-85-cr)
 
-### 6. Air India's  ₹60 crore CEO deal fits a Tata pattern: big pay, big losses at unlisted companies [1 source]
-- **Topic:** `Business` | **Score:** `16.34` | **Published:** 2026-12-30 02:15 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/tatagroupceopayfy26airindiatewoldegebremariamjlrchandrasekaran-11798533859845.html)
+### 6. Nexus Ventures, Qualcomm-backed MoveInSync files IPO papers [2 sources]
+- **Topic:** `Startups` | **Score:** `29.37` | **Published:** 2026-12-30 10:47 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/nexus-venture-backed-moveinsync-files-ipo-papers-eyes-%e2%82%b9320-cr-fresh-issue/) • [YourStory](https://yourstory.com/2026/12/nexus-ventures-qualcomm-backed-moveinsync-files-ipo-papers)
 
-### 7. Elon Musk, Mark Zuckerberg, Sam Altman among tech CEOs to testify before Democrat-controlled Congress on AI [1 source]
-- **Topic:** `Business` | **Score:** `16.27` | **Published:** 2026-12-30 01:34 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/elon-musk-mark-zuckerberg-sam-altman-among-tech-ceos-to-testify-before-democrat-controlled-congress-on-ai-11798593810361.html)
+### 7. Google pulls yet another Pixel AI feature that it hyped at launch [1 source]
+- **Topic:** `Tech` | **Score:** `17.77` | **Published:** 2026-12-30 11:00 UTC
+- **Coverage:** [The Verge](https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature)
 
-### 8. India's biggest corporate feuds that went public in 2026 [1 source]
-- **Topic:** `Business` | **Score:** `16.27` | **Published:** 2026-12-30 01:40 UTC
-- **Coverage:** [BBC News - Business](https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss)
+### 8. Indian Startup Funding Climbs To Four-Year High Of $11.1 Bn In 2026 [1 source]
+- **Topic:** `Startups` | **Score:** `17.76` | **Published:** 2026-12-30 10:54 UTC
+- **Coverage:** [Inc42](https://inc42.com/buzz/indian-startup-funding-climbs-to-four-year-high-of-11-1-bn-in-2026/)
 
-### 9. Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work [1 source]
-- **Topic:** `Tech` | **Score:** `15.97` | **Published:** 2026-12-29 22:44 UTC
-- **Coverage:** [The Verge](https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording)
+### 9. Pocket FM parent posts 65% revenue growth in FY26, net loss narrows 70% [1 source]
+- **Topic:** `Startups` | **Score:** `17.73` | **Published:** 2026-12-30 10:41 UTC
+- **Coverage:** [YourStory](https://yourstory.com/2026/12/pocket-entertainment-sees-65-rise-in-revenues-for-fy26-losses-down-70)
 
-### 10. The 18 top logistics and industrial startups from Disrupt Startup Battlefield [1 source]
-- **Topic:** `Startups` | **Score:** `15.27` | **Published:** 2026-12-29 16:00 UTC
-- **Coverage:** [TechCrunch - Startups](https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/)
+### 10. Ikea India's FY26 loss widens to ₹1,495.8 cr, revenue up at ₹2,018.4 cr [1 source]
+- **Topic:** `Business` | **Score:** `17.47` | **Published:** 2026-12-30 08:09 UTC
+- **Coverage:** [Business Standard](https://www.business-standard.com/companies/quarterly-results/ikea-india-s-fy26-loss-widens-to-1-495-8-cr-revenue-up-at-2-018-4-cr-126123000499_1.html)
