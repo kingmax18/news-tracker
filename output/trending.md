@@ -1,44 +1,44 @@
 # Daily Trending News Shortlist
-> **Generated on:** December 30, 2026 at 20:56 UTC | **Top Stories:** 10
+> **Generated on:** December 31, 2026 at 01:25 UTC | **Top Stories:** 10
 
 ---
 
-### 1. Google’s Gemini AI code breach is being investigated by the FBI [3 sources]
-- **Topic:** `Business` | **Score:** `47.54` | **Published:** 2026-12-30 14:28 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/fbi-to-investigate-as-google-says-hacker-stole-software-code-from-recently-released-ai-models-11798598159619.html) • [Gadgets 360](https://www.gadgets360.com/ai/news/google-gemini-cyberattack-exposes-code-from-gemini-4-hydrogen-carbon-models-12529060) • [The Verge](https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi)
+### 1. Why Zingbus skips over 300 bus services on New Year's Eve [2 sources]
+- **Topic:** `Business` | **Score:** `28.83` | **Published:** 2026-12-30 17:50 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/world/business/is-stock-market-open-new-years-eve-2026-nyse-nasdaq-bond-market-hours-january-4/articleshow/137168346.cms) • [YourStory](https://yourstory.com/2026/12/zingbus-skips-300-bus-services-new-years-eve)
 
-### 2. Charity commissioner seeks records on Neville Tata's induction into SDTT [2 sources]
-- **Topic:** `Business` | **Score:** `29.32` | **Published:** 2026-12-30 18:04 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/company/corporate-trends/charity-commissioner-seeks-full-records-of-sdtt-meeting-in-neville-tata-appointment-dispute/articleshow/137168691.cms) • [Business Standard](https://www.business-standard.com/companies/news/charity-commissioner-seeks-records-on-neville-tata-s-induction-into-sdtt-126123001399_1.html)
+### 2. Home Centre targets double-digit growth, bets on store expansion and local sourcing [1 source]
+- **Topic:** `Business` | **Score:** `17.9` | **Published:** 2026-12-31 00:30 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/home-centre-targets-double-digit-growth-bets-on-store-expansion-and-local-sourcing-11798628192511.html)
 
-### 3. Fintech, AI Corner Nearly 40% Of India’s Startup Funding In 2026 [1 source]
-- **Topic:** `Startups` | **Score:** `20.43` | **Published:** 2026-12-30 15:30 UTC
-- **Coverage:** [Inc42](https://inc42.com/startups/fintech-ai-corner-nearly-40-of-indias-startup-funding-in-2026/)
+### 3. SA-W clinch T20I series 2-1 to beat India [1 source]
+- **Topic:** `Business` | **Score:** `16.42` | **Published:** 2026-12-31 00:39 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/sports/cricket/south-africa-women-clinch-3rd-t20i-series-2-1-with-7-wicket-victory-over-india/articleshow/137185246.cms)
 
-### 4. From Infosys intern in Bengaluru to Hugging Face co-founder: Now his AI startup clinched $12.9B buyout from Nvidia [1 source]
-- **Topic:** `Business` | **Score:** `17.68` | **Published:** 2026-12-30 17:53 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/people/from-infosys-intern-in-bengaluru-to-hugging-face-co-founder-now-his-ai-startup-clinched-12-9b-buyout-from-nvidia-11798650007328.html)
+### 4. India's IPO market hits record Rs 1.93 lakh crore in 2026 [1 source]
+- **Topic:** `Business` | **Score:** `16.4` | **Published:** 2026-12-31 00:25 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/markets/ipos/fpos/indias-ipo-market-hits-record-rs-1-93-lakh-crore-in-2026/articleshow/137184957.cms)
 
-### 5. Can India Make AI Companies Answer For Their Systems’ Mistakes? [1 source]
-- **Topic:** `Startups` | **Score:** `17.39` | **Published:** 2026-12-30 15:08 UTC
-- **Coverage:** [Inc42](https://inc42.com/features/can-india-make-ai-companies-answer-for-their-systems-mistakes/)
+### 5. AI cyberattacks put banks on high alert [1 source]
+- **Topic:** `Business` | **Score:** `15.47` | **Published:** 2026-12-30 15:30 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/world/money/is-your-money-safe-in-the-bank-a-fed-official-warns-ai-apps-linked-to-your-account-could-trigger-bank-runs-think-before-connecting-them/articleshow/137169451.cms)
 
-### 6. Will India’s 2026 Startup M&A Revival Carry Into 2027? [1 source]
-- **Topic:** `Startups` | **Score:** `17.23` | **Published:** 2026-12-30 13:30 UTC
-- **Coverage:** [Inc42](https://inc42.com/buzz/will-indias-2026-startup-ma-revival-carry-into-2027/)
+### 6. Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio [1 source]
+- **Topic:** `Business` | **Score:** `15.47` | **Published:** 2026-12-30 15:32 UTC
+- **Coverage:** [BBC News - Business](https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss)
 
-### 7. India’s Defence AI And The Missing Link [1 source]
-- **Topic:** `Startups` | **Score:** `16.39` | **Published:** 2026-12-30 05:30 UTC
-- **Coverage:** [Inc42](https://inc42.com/features/indias-defence-ai-and-the-missing-link/)
+### 7. SwitchBot’s new AI Art Frame made me rethink color E Ink [1 source]
+- **Topic:** `Tech` | **Score:** `15.31` | **Published:** 2026-12-30 14:00 UTC
+- **Coverage:** [The Verge](https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on)
 
-### 8. Exclusive-Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says [1 source]
-- **Topic:** `Business` | **Score:** `16.26` | **Published:** 2026-12-30 18:35 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/exclusiveanthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says-11798655746989.html)
+### 8. Before agents act, build the guardrails: Lessons from Hexalog and Xane AI [1 source]
+- **Topic:** `Startups` | **Score:** `15.22` | **Published:** 2026-12-30 13:07 UTC
+- **Coverage:** [YourStory](https://yourstory.com/2026/12/agents-build-guardrails-lessons-hexalog-xane-ai)
 
-### 9. Google AI hack: Did China steal its latest code? [1 source]
-- **Topic:** `Business` | **Score:** `16.08` | **Published:** 2026-12-30 16:55 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/world/us/google-gemini-ai-hack-could-china-or-russia-get-googles-latest-ai-technology-were-gemini-4-models-and-users-personal-data-compromised/articleshow/137176174.cms)
+### 9. Nvidia funded an explosion of AI companies — now it might leave them hanging [1 source]
+- **Topic:** `Tech` | **Score:** `15.2` | **Published:** 2026-12-30 13:00 UTC
+- **Coverage:** [The Verge](https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing)
 
-### 10. Who is Krishna Kumar Chaudhary? PESB recommends SAIL executive for Director (Finance) at Cement Corporation of India [1 source]
-- **Topic:** `Business` | **Score:** `15.99` | **Published:** 2026-12-30 16:00 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/people/who-is-krishna-kumar-chaudhary-pesb-recommends-sail-executive-for-director-finance-at-cement-corporation-of-india-11798640942119.html)
+### 10. What is PhysicsWallah building in Noida on a 19 acre plot? Inside its  ₹330 crore UP government-backed expansion [1 source]
+- **Topic:** `Business` | **Score:** `15.15` | **Published:** 2026-12-30 12:28 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/what-is-physicswallah-building-in-noida-on-a-19-acre-plot-inside-its-330-crore-up-government-backed-expansion-11798631677947.html)
