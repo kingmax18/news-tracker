@@ -1,138 +1,162 @@
 {
-  "generated_at": "2026-12-31 01:25:56 UTC",
+  "generated_at": "2026-12-31 09:54:34 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "Why Zingbus skips over 300 bus services on New Year's Eve",
-      "score": 28.83,
-      "source_count": 2,
-      "published_at": "2026-12-30 17:50 UTC",
+      "title": "Flipkart retains CFO Sriram Venkataraman months after announcing his exit",
+      "score": 46.55,
+      "source_count": 3,
+      "published_at": "2026-12-31 08:21 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/world/business/is-stock-market-open-new-years-eve-2026-nyse-nasdaq-bond-market-hours-january-4/articleshow/137168346.cms"
+          "url": "https://economictimes.indiatimes.com/tech/technology/flipkarts-sriram-venkataraman-to-continue-as-group-cfo/articleshow/137192593.cms"
         },
         {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/zingbus-skips-300-bus-services-new-years-eve"
-        }
-      ]
-    },
-    {
-      "title": "Home Centre targets double-digit growth, bets on store expansion and local sourcing",
-      "score": 17.9,
-      "source_count": 1,
-      "published_at": "2026-12-31 00:30 UTC",
-      "topic": "business",
-      "sources": [
-        {
           "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/home-centre-targets-double-digit-growth-bets-on-store-expansion-and-local-sourcing-11798628192511.html"
-        }
-      ]
-    },
-    {
-      "title": "SA-W clinch T20I series 2-1 to beat India",
-      "score": 16.42,
-      "source_count": 1,
-      "published_at": "2026-12-31 00:39 UTC",
-      "topic": "business",
-      "sources": [
+          "url": "https://www.livemint.com/companies/flipkart-exits-cfo-sriram-venkataraman-walmart-ecommerce-india-online-retail-11798703630621.html"
+        },
         {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/sports/cricket/south-africa-women-clinch-3rd-t20i-series-2-1-with-7-wicket-victory-over-india/articleshow/137185246.cms"
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/companies/news/flipkart-group-cfo-sriram-venkataraman-to-continue-in-role-reverses-planned-exit-126123100453_1.html"
         }
       ]
     },
     {
-      "title": "India's IPO market hits record Rs 1.93 lakh crore in 2026",
-      "score": 16.4,
-      "source_count": 1,
-      "published_at": "2026-12-31 00:25 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/indias-ipo-market-hits-record-rs-1-93-lakh-crore-in-2026/articleshow/137184957.cms"
-        }
-      ]
-    },
-    {
-      "title": "AI cyberattacks put banks on high alert",
-      "score": 15.47,
-      "source_count": 1,
-      "published_at": "2026-12-30 15:30 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/world/money/is-your-money-safe-in-the-bank-a-fed-official-warns-ai-apps-linked-to-your-account-could-trigger-bank-runs-think-before-connecting-them/articleshow/137169451.cms"
-        }
-      ]
-    },
-    {
-      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-      "score": 15.47,
-      "source_count": 1,
-      "published_at": "2026-12-30 15:32 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "BBC News - Business",
-          "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
-      "score": 15.31,
-      "source_count": 1,
-      "published_at": "2026-12-30 14:00 UTC",
-      "topic": "tech",
-      "sources": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on"
-        }
-      ]
-    },
-    {
-      "title": "Before agents act, build the guardrails: Lessons from Hexalog and Xane AI",
-      "score": 15.22,
-      "source_count": 1,
-      "published_at": "2026-12-30 13:07 UTC",
+      "title": "Snap to pay up to $500M in US child safety settlement",
+      "score": 46.29,
+      "source_count": 3,
+      "published_at": "2026-12-31 05:50 UTC",
       "topic": "startups",
       "sources": [
         {
           "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/agents-build-guardrails-lessons-hexalog-xane-ai"
+          "url": "https://yourstory.com/2026/12/snapchat-agrees-pay-up-to-500-million-us-child-safety-settlement"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement"
+        },
+        {
+          "name": "Gadgets 360",
+          "url": "https://www.gadgets360.com/apps/news/snapchat-agrees-to-350-million-usd-settlement-new-teen-safety-measures-introduced-12533415"
         }
       ]
     },
     {
-      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "score": 15.2,
+      "title": "Zoho Customer Records Copied After Hackers Breach Employee Accounts",
+      "score": 29.47,
+      "source_count": 2,
+      "published_at": "2026-12-31 08:28 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/zoho-customer-records-copied-after-hackers-breach-employee-accounts/"
+        },
+        {
+          "name": "MediaNama",
+          "url": "https://www.medianama.com/2026/12/223-zoho-hackers-customer-records-compromising-employee-accounts/"
+        }
+      ]
+    },
+    {
+      "title": "Adani Wind's 5-MW turbine gets MNRE listing, secures 1,000 MW in orders",
+      "score": 29.36,
+      "source_count": 2,
+      "published_at": "2026-12-31 07:24 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/industry/renewables/adani-winds-5-mw-turbine-gets-mnre-nod-bags-1000-mw-orders/articleshow/137191846.cms"
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/companies/news/adani-wind-s-5-mw-turbine-gets-mnre-listing-secures-1-000-mw-in-orders-126123100357_1.html"
+        }
+      ]
+    },
+    {
+      "title": "Trump signs ban on prediction market gambling involving war and death",
+      "score": 29.36,
+      "source_count": 2,
+      "published_at": "2026-12-31 07:20 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "BBC News - Business",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law"
+        }
+      ]
+    },
+    {
+      "title": "Oppo Reno 17 Price in India, Specifications Leaked Ahead of January 7 Launch",
+      "score": 17.96,
       "source_count": 1,
-      "published_at": "2026-12-30 13:00 UTC",
+      "published_at": "2026-12-31 09:30 UTC",
       "topic": "tech",
       "sources": [
         {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+          "name": "Gadgets 360",
+          "url": "https://www.gadgets360.com/mobiles/news/vivo-t6-lite-5g-india-launch-date-specifications-features-12534313"
         }
       ]
     },
     {
-      "title": "What is PhysicsWallah building in Noida on a 19 acre plot? Inside its  ₹330 crore UP government-backed expansion",
-      "score": 15.15,
+      "title": "Redmi A8 Pro Confirmed to Launch in India Next Month With a Snapdragon Chipset",
+      "score": 17.9,
       "source_count": 1,
-      "published_at": "2026-12-30 12:28 UTC",
+      "published_at": "2026-12-31 08:57 UTC",
+      "topic": "tech",
+      "sources": [
+        {
+          "name": "Gadgets 360",
+          "url": "https://www.gadgets360.com/mobiles/news/redmi-a8-pro-snapdragon-chipset-performance-upgrade-announced-specifications-features-12534135"
+        }
+      ]
+    },
+    {
+      "title": "Bengaluru Retains Startup Funding Crown In 2026, Mumbai Leads IPOs",
+      "score": 17.23,
+      "source_count": 1,
+      "published_at": "2026-12-31 02:30 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/bengaluru-retains-startup-funding-crown-in-2026-mumbai-leads-ipos/"
+        }
+      ]
+    },
+    {
+      "title": "Akasa Air wins relief in  ₹1.08 crore dispute with AI over flight ticket cancellations | Here's what's the case",
+      "score": 16.46,
+      "source_count": 1,
+      "published_at": "2026-12-31 09:29 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/what-is-physicswallah-building-in-noida-on-a-19-acre-plot-inside-its-330-crore-up-government-backed-expansion-11798631677947.html"
+          "url": "https://www.livemint.com/companies/news/akasa-air-wins-relief-in-1-08-crore-dispute-with-ai-over-flight-ticket-cancellations-heres-whats-the-case-11798708444905.html"
+        }
+      ]
+    },
+    {
+      "title": "CoinSwitch Named in India's $5 Billion Crypto Foreign Exchange Investigation",
+      "score": 16.46,
+      "source_count": 1,
+      "published_at": "2026-12-31 09:31 UTC",
+      "topic": "tech",
+      "sources": [
+        {
+          "name": "Gadgets 360",
+          "url": "https://www.gadgets360.com/cryptocurrency/news/coinswitch-named-in-indian-usd-5-billion-crypto-foreign-exchange-investigation-crypto-regulations-12534353"
         }
       ]
     }
