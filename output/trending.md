@@ -1,44 +1,44 @@
 # Daily Trending News Shortlist
-> **Generated on:** January 01, 2027 at 10:21 UTC | **Top Stories:** 10
+> **Generated on:** January 01, 2027 at 19:07 UTC | **Top Stories:** 10
 
 ---
 
-### 1. Zepto raises Rs 444 Cr in pre-IPO placement, to trim fresh issue [3 sources]
-- **Topic:** `Business` | **Score:** `46.65` | **Published:** 2027-01-01 09:45 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/zepto-raises-444-crore-from-existing-backers-in-pre-ipo-round-listing-remains-elusive-11798778770354.html) • [Business Standard](https://www.business-standard.com/companies/news/zepto-raises-444-cr-from-investors-in-first-tranche-of-pre-ipo-placement-127010100398_1.html) • [YourStory](https://yourstory.com/2027/01/zepto-raises-rs-444-cr-in-pre-ipo-placement-led-by-glade-brook)
+### 1. Deepinder Goyal’s LAT Aerospace Claims Under-10-Metre Take-Off In New Aircraft Tests [2 sources]
+- **Topic:** `Business` | **Score:** `29.14` | **Published:** 2027-01-01 14:28 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/deepinder-goyal-s-lat-aerospace-tests-blown-wing-aircraft-that-takes-off-in-under-10-metres-11798812563949.html) • [Inc42](https://inc42.com/buzz/deepinder-goyals-lat-aerospace-claims-under-10-metre-take-off-in-new-aircraft-tests/)
 
-### 2. AI, nuclear power, aircraft: Gautam Adani's 5 big bets for India in 2027 [2 sources]
-- **Topic:** `Business` | **Score:** `32.53` | **Published:** 2027-01-01 09:27 UTC
-- **Coverage:** [Business Standard](https://www.business-standard.com/companies/news/ai-nuclear-power-aircraft-gautam-adani-s-5-big-bets-for-india-in-2027-127010100485_1.html) • [YourStory](https://yourstory.com/2027/01/adani-bets-rs-25-lakh-cr-on--nuclear-power-commits-100b-to-ai-data-centres)
+### 2. Xiaomi 18 Pro Roundup: Expected Price, Launch Date, Specifications, and Features [1 source]
+- **Topic:** `Tech` | **Score:** `17.31` | **Published:** 2027-01-01 12:30 UTC
+- **Coverage:** [Gadgets 360](https://www.gadgets360.com/mobiles/features/xiaomi-18-pro-roundup-expected-price-launch-date-specifications-features-12522969)
 
-### 3. Gross GST collections up 24% to over Rs 2.16 lakh cr in Dec [2 sources]
-- **Topic:** `Business` | **Score:** `30.9` | **Published:** 2027-01-01 08:10 UTC
-- **Coverage:** [Business Standard](https://www.business-standard.com/economy/news/gst-collections-december-2026-net-revenue-rises-19-9-per-cent-refunds-127010100415_1.html) • [YourStory](https://yourstory.com/2027/01/gross-gst-collections-up-24-to-over-rs-216-lakh-cr-in-dec)
+### 3. India to get its own mobile brand in 2027: Vaishnaw [1 source]
+- **Topic:** `Business` | **Score:** `17.08` | **Published:** 2027-01-01 10:16 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/cons-products/electronics/india-to-get-own-mobile-brand-in-2027-asias-largest-atmp-chip-plant-in-assam-in-h1-ashwini-vaishnaw/articleshow/137221287.cms)
 
-### 4. UPI transactions hit record 25.85 bn in December, value at ₹32.37 trn [2 sources]
-- **Topic:** `Business` | **Score:** `29.24` | **Published:** 2027-01-01 06:40 UTC
-- **Coverage:** [Business Standard](https://www.business-standard.com/finance/news/upi-transactions-december-2026-record-25-85-billion-npci-digital-payments-127010100299_1.html) • [YourStory](https://yourstory.com/2027/01/upi-transactions-hit-record-high-of-rs-324-lakh-cr-in-december-2026)
+### 4. BYD's global sales growth hits six-year low [1 source]
+- **Topic:** `Business` | **Score:** `16.42` | **Published:** 2027-01-01 18:20 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/renewables/byds-global-sales-growth-hits-six-year-low-as-competition-squeezes-ev-giant/articleshow/137232172.cms)
 
-### 5. IAF airlifts 77 people from avalanche-hit Gurez sector to safer locations [2 sources]
-- **Topic:** `Business` | **Score:** `29.12` | **Published:** 2027-01-01 05:31 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/india/gurez-avalanche-rescue-107-rescued-30-bodies-recovered-and-26-missing-as-army-and-iaf-continue-operations/articleshow/137216461.cms) • [Business Standard](https://www.business-standard.com/india-news/8-army-teams-reach-avalanche-hit-gurez-village-in-j-k-after-10-hour-trek-127010100145_1.html)
+### 5. India eyes $60 billion textile exports by FY28 [1 source]
+- **Topic:** `Business` | **Score:** `16.38` | **Published:** 2027-01-01 17:56 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/cons-products/garments-/-textiles/india-eyes-60-billion-textile-exports-by-fy28-plans-to-add-10000-exporters/articleshow/137231810.cms)
 
-### 6. JSW MG Motor India reports 54% growth in Dec [1 source]
-- **Topic:** `Business` | **Score:** `17.72` | **Published:** 2027-01-01 07:40 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/auto/auto-news/jsw-mg-motor-india-wholesales-rise-54-to-record-10028-units-in-december/articleshow/137218854.cms)
+### 6. Gucci VIPs boycott brand after Kering CEO Luca de Meo’s leaked remarks spark global backlash: ‘Milked like cows [1 source]
+- **Topic:** `Business` | **Score:** `16.29` | **Published:** 2027-01-01 17:07 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/gucci-vips-boycott-brand-after-kering-ceo-luca-de-meo-s-leaked-remarks-spark-global-backlash-milked-like-cows-11798820724622.html)
 
-### 7. iQOO 16s Roundup: Launch Date, Expected Price in India, Specifications, Features and More [1 source]
-- **Topic:** `Tech` | **Score:** `17.6` | **Published:** 2027-01-01 06:30 UTC
-- **Coverage:** [Gadgets 360](https://www.gadgets360.com/mobiles/features/iqoo-16s-launch-date-expected-price-in-india-specifications-features-and-more-12504454)
+### 7. Two Pune brothers quit corporate jobs for organic farming—now Akshay Kumar and Sehwag back their  ₹12 crore brand [1 source]
+- **Topic:** `Business` | **Score:** `16.23` | **Published:** 2027-01-01 16:29 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/people/two-pune-brothers-quit-corporate-jobs-for-organic-farming-now-akshay-kumar-and-sehwag-back-their-12-crore-brand-11798818259985.html)
 
-### 8. RBI Governor sees limited hit to India's growth from interest rate hike [1 source]
-- **Topic:** `Business` | **Score:** `17.33` | **Published:** 2027-01-01 03:57 UTC
-- **Coverage:** [Business Standard](https://www.business-standard.com/economy/news/rbi-governor-sees-limited-hit-to-india-s-growth-from-interest-rate-hike-127010100126_1.html)
+### 8. India stood shy of 12% growth metric since covid [1 source]
+- **Topic:** `Business` | **Score:** `16.06` | **Published:** 2027-01-01 00:29 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/economy/indicators/post-covid-india-grew-just-shy-of-12-back-series/articleshow/137213264.cms)
 
-### 9. Aim higher, accelerate growth in 2027: Mahindra Group CEO to employees [1 source]
-- **Topic:** `Business` | **Score:** `16.35` | **Published:** 2027-01-01 08:56 UTC
-- **Coverage:** [Business Standard](https://www.business-standard.com/companies/news/aim-higher-accelerate-growth-in-2027-mahindra-group-ceo-to-employees-127010100382_1.html)
+### 9. Who is Sajin Mangalathu? Air India's new Chief Digital and Technology Officer, IIT Madras, IIM Bangalore alumnus [1 source]
+- **Topic:** `Business` | **Score:** `16.01` | **Published:** 2027-01-01 14:22 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/people/who-is-sajin-mangalathu-air-indias-new-chief-digital-and-technology-officer-iit-madras-iim-bangalore-alumnus-11798809226026.html)
 
-### 10. AI could upend cybersecurity; online world will never be the same again, says Ashwini Vaishnaw [1 source]
-- **Topic:** `Startups` | **Score:** `16.35` | **Published:** 2027-01-01 08:53 UTC
-- **Coverage:** [YourStory](https://yourstory.com/2027/01/ai-could-upend-cybersecurity-ashwini-vaishnaw)
+### 10. Reject, condemn’: India hits back at Pak over B'desh [1 source]
+- **Topic:** `Business` | **Score:** `15.81` | **Published:** 2027-01-01 12:27 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/india/we-reject-refute-and-condemn-india-slams-pakistan-over-allegations-of-meddling-in-bangladesh-fuelling-instability/articleshow/137224390.cms)
