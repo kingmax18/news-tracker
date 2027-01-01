@@ -1,150 +1,134 @@
 {
-  "generated_at": "2026-12-31 19:07:21 UTC",
+  "generated_at": "2027-01-01 01:43:24 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "Fiscal deficit stands at ₹10.71 trn in April-November, 63.2% of FY27 target",
-      "score": 30.3,
-      "source_count": 2,
-      "published_at": "2026-12-31 11:13 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/economy/indicators/indias-fiscal-deficit-at-rs-10-71-lakh-crore-in-april-november-widens-to-63-2-of-fy27-target/articleshow/137197023.cms"
-        },
-        {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/economy/news/fiscal-deficit-stands-at-10-71-trn-in-april-november-63-2-of-fy27-target-126123100675_1.html"
-        }
-      ]
-    },
-    {
-      "title": "[Update] CoinSwitch Seeks FEMA Clarity Amid ED Probe Into ₹47,000 Cr Transactions",
-      "score": 28.99,
-      "source_count": 2,
-      "published_at": "2026-12-31 13:02 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/coinswitchs-%e2%82%b947000-cr-cross-border-crypto-transactions-under-ed-radar/"
-        },
-        {
-          "name": "MediaNama",
-          "url": "https://www.medianama.com/2026/12/223-parliamentary-panel-coinswitch-fema-probe-cross-border-crypto/"
-        }
-      ]
-    },
-    {
-      "title": "D-Street’s final twist of 2026 out. What's ahead?",
-      "score": 28.73,
-      "source_count": 2,
-      "published_at": "2026-12-31 10:33 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/d-st-rebounds-on-final-day-of-2026-sensex-jumps-700-points-nifty-above-25300-but-both-end-year-in-red-what-lies-ahead-in-2027/articleshow/137196445.cms"
-        },
-        {
-          "name": "ET Brand Equity - Marketing",
-          "url": "https://brandequity.economictimes.indiatimes.com/news/marketing/the-final-word-2026/137155662"
-        }
-      ]
-    },
-    {
-      "title": "Zoho hit by data breach, customer logins unaffected",
-      "score": 28.05,
-      "source_count": 2,
-      "published_at": "2026-12-31 04:00 UTC",
+      "title": "Adani Power’s  ₹2 trillion expansion sparks bonanza for L&T, Bhel, other vendors",
+      "score": 16.33,
+      "source_count": 1,
+      "published_at": "2027-01-01 00:05 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/zoho-data-breach-customer-names-emails-phone-numbers-and-subscription-details-may-be-exposed-11798685752851.html"
-        },
-        {
-          "name": "YourStory",
-          "url": "https://yourstory.com/2026/12/zoho-customer-data-breach"
+          "url": "https://www.livemint.com/companies/adani-power-45gw-expansion-bhel-lt-btg-orders-kirloskar-brothers-thermal-capex-11798613730484.html"
         }
       ]
     },
     {
-      "title": "Best Flagship Phones of 2026 in India: iPhone 18 Pro Max, Galaxy S26 Ultra and More",
-      "score": 17.48,
+      "title": "Indias SpiceJet delays overdue June-quarter results amid funding crisis",
+      "score": 15.97,
       "source_count": 1,
-      "published_at": "2027-01-01 04:30 UTC",
+      "published_at": "2026-12-31 20:39 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/indias-spicejet-delays-overdue-june-quarter-results-amid-funding-crisis-11798749571447.html"
+        }
+      ]
+    },
+    {
+      "title": "Govt extends customs duty exemption on cotton imports",
+      "score": 15.49,
+      "source_count": 1,
+      "published_at": "2026-12-31 16:04 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/govt-extends-customs-duty-exemption-on-cotton-imports-till-june-30-2027/articleshow/137205386.cms"
+        }
+      ]
+    },
+    {
+      "title": "Exclusive: Nikhil Kamath never approached Goa govt for startup city land — sources | Why acquiring 2,000 acres is tough",
+      "score": 15.46,
+      "source_count": 1,
+      "published_at": "2026-12-31 15:43 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/start-ups/exclusive-nikhil-kamath-never-approached-goa-govt-for-startup-city-land-sources-why-acquiring-2-000-acres-is-tough-11798725725655.html"
+        }
+      ]
+    },
+    {
+      "title": "Cricket's 128-year Olympic wait ends, India qualify",
+      "score": 15.25,
+      "source_count": 1,
+      "published_at": "2026-12-31 13:41 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/sports/cricket/india-secure-direct-entry-to-la28-olympics-as-cricket-makes-historic-return-after-128-years/articleshow/137201852.cms"
+        }
+      ]
+    },
+    {
+      "title": "Spinny’s Revenue Jumps 25% YoY To ₹5,820 Cr In FY26",
+      "score": 15.23,
+      "source_count": 1,
+      "published_at": "2026-12-31 13:32 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "Inc42",
+          "url": "https://inc42.com/buzz/spinnys-revenue-jumps-25-yoy-to-%e2%82%b95820-cr-in-fy26/"
+        }
+      ]
+    },
+    {
+      "title": "Zydus inks deal with Formycon to launch cancer drug Keytruda biosimilar in 21 European markets",
+      "score": 15.03,
+      "source_count": 1,
+      "published_at": "2026-12-31 11:36 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/zydus-inks-deal-to-launch-keytruda-biosimilar-in-21-european-markets-11798713048954.html"
+        }
+      ]
+    },
+    {
+      "title": "India Warns Government Employees Against Uploading Sensitive Files to ChatGPT, Claude",
+      "score": 15.02,
+      "source_count": 1,
+      "published_at": "2026-12-31 11:28 UTC",
       "topic": "tech",
       "sources": [
         {
           "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/mobiles/features/best-flagship-phones-of-2026-in-india-iphone-18-pro-max-galaxy-s26-ultra-oppo-find-x10-pro-max-vivo-x500-motorola-signature-27-12483391"
+          "url": "https://www.gadgets360.com/ai/news/india-warns-government-employees-against-uploading-sensitive-files-to-chatgpt-claude-12534895"
         }
       ]
     },
     {
-      "title": "Casio India revenue crosses ₹1,000 crore in FY26, profit dips 4%",
-      "score": 17.3,
+      "title": "Will I get the £100 energy payment and when will I receive it?",
+      "score": 14.99,
       "source_count": 1,
-      "published_at": "2026-12-31 12:23 UTC",
+      "published_at": "2027-01-01 01:36 UTC",
       "topic": "business",
       "sources": [
         {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/casio-india-revenue-crosses-1-000-crore-in-fy26-profit-dips-4-126123100767_1.html"
+          "name": "BBC News - Business",
+          "url": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "title": "Meet Mira Kulkarni, who started Forest Essentials with  ₹2 lakh at 45; her brand now acquired by Estée Lauder",
-      "score": 17.24,
+      "title": "2026 In 10 Charts: The Year AI Took Over Everything",
+      "score": 14.99,
       "source_count": 1,
-      "published_at": "2026-12-31 11:48 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/people/meet-mira-kulkarni-who-started-forest-essentials-with-rs-2-lakh-at-45-now-acquired-by-est-e-lauder-11798713069509.html"
-        }
-      ]
-    },
-    {
-      "title": "Beyond The Big Three: Hyderabad Bucks Startup Funding Slowdown In 2026",
-      "score": 17.21,
-      "source_count": 1,
-      "published_at": "2026-12-31 11:30 UTC",
+      "published_at": "2026-12-31 11:12 UTC",
       "topic": "startups",
       "sources": [
         {
           "name": "Inc42",
-          "url": "https://inc42.com/buzz/beyond-the-big-three-hyderabad-bucks-startup-funding-slowdown-in-2026/"
-        }
-      ]
-    },
-    {
-      "title": "Ecommerce Tops Startup Deal Count But Funding Drops 18% YoY In 2026",
-      "score": 17.1,
-      "source_count": 1,
-      "published_at": "2026-12-31 10:30 UTC",
-      "topic": "startups",
-      "sources": [
-        {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/ecommerce-tops-startup-deal-count-but-funding-drops-18-yoy-in-2026/"
-        }
-      ]
-    },
-    {
-      "title": "Who is Anand? Meet Mahanadi Coalfields’ new Director (Technical), former Coal India executive",
-      "score": 16.43,
-      "source_count": 1,
-      "published_at": "2026-12-31 18:24 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/who-is-anand-meet-mahanadi-coalfields-new-director-technical-former-coal-india-executive-11798740654193.html"
+          "url": "https://inc42.com/features/2026-in-10-charts-the-year-ai-took-over-everything/"
         }
       ]
     }
