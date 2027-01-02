@@ -1,138 +1,138 @@
 {
-  "generated_at": "2027-01-01 19:07:07 UTC",
+  "generated_at": "2027-01-02 01:44:08 UTC",
   "total_stories": 10,
   "stories": [
     {
-      "title": "Deepinder Goyal’s LAT Aerospace Claims Under-10-Metre Take-Off In New Aircraft Tests",
-      "score": 29.14,
+      "title": "Jubilant FoodWorks shuts down all Dunkin' stores as agreement expires",
+      "score": 29.93,
       "source_count": 2,
-      "published_at": "2027-01-01 14:28 UTC",
+      "published_at": "2027-01-01 14:19 UTC",
       "topic": "business",
       "sources": [
         {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/deepinder-goyal-s-lat-aerospace-tests-blown-wing-aircraft-that-takes-off-in-under-10-metres-11798812563949.html"
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/industry/cons-products/food/dunkin-exits-india-after-jubilant-foodworks-shuts-all-its-stores/articleshow/137223050.cms"
         },
         {
-          "name": "Inc42",
-          "url": "https://inc42.com/buzz/deepinder-goyals-lat-aerospace-claims-under-10-metre-take-off-in-new-aircraft-tests/"
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/companies/news/jubilant-foodworks-shuts-down-all-dunkin-stores-as-agreement-expires-127010100922_1.html"
         }
       ]
     },
     {
-      "title": "Xiaomi 18 Pro Roundup: Expected Price, Launch Date, Specifications, and Features",
-      "score": 17.31,
+      "title": "Cupid says FY27 revenue could exceed  ₹880 crore guidance, PAT to beat  ₹275 crore target",
+      "score": 16.49,
       "source_count": 1,
-      "published_at": "2027-01-01 12:30 UTC",
+      "published_at": "2027-01-02 01:37 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/cupid-says-fy27-revenue-could-exceed-880-crore-guidance-pat-to-beat-275-crore-target-11798851944549.html"
+        }
+      ]
+    },
+    {
+      "title": "Cheaper RBI forex swaps help India Inc raise $33.9 bn",
+      "score": 15.15,
+      "source_count": 1,
+      "published_at": "2027-01-01 12:43 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/rbis-cheaper-forex-swaps-help-india-inc-raise-33-9-billion-overseas/articleshow/137224862.cms"
+        }
+      ]
+    },
+    {
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "score": 15.07,
+      "source_count": 1,
+      "published_at": "2027-01-01 12:00 UTC",
+      "topic": "tech",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/"
+        }
+      ]
+    },
+    {
+      "title": "Coal India fires up supplies with record Dec run",
+      "score": 15.03,
+      "source_count": 1,
+      "published_at": "2027-01-01 11:39 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "The Economic Times - Top Stories",
+          "url": "https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/coal-india-december-production-rises-8-6-supplies-hit-record-76-6-mt/articleshow/137223390.cms"
+        }
+      ]
+    },
+    {
+      "title": "Quick commerce, food delivery platforms clock record orders as India rings in 2027",
+      "score": 14.99,
+      "source_count": 1,
+      "published_at": "2027-01-01 11:13 UTC",
+      "topic": "startups",
+      "sources": [
+        {
+          "name": "YourStory",
+          "url": "https://yourstory.com/2027/01/quick-commerce-food-delivery-platforms-clock-record-orders-as-india-rings-in-2027"
+        }
+      ]
+    },
+    {
+      "title": "Today is your last working day’: Early-morning layoff emails shock thousands at Meta and Oracle during AI push",
+      "score": 14.97,
+      "source_count": 1,
+      "published_at": "2027-01-01 11:02 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/today-is-your-last-working-day-early-morning-layoff-emails-shock-thousands-at-meta-and-oracle-during-ai-push-11798799802703.html"
+        }
+      ]
+    },
+    {
+      "title": "Of a law tweak and Adani’s cement mega merger",
+      "score": 14.84,
+      "source_count": 1,
+      "published_at": "2027-01-02 00:10 UTC",
+      "topic": "business",
+      "sources": [
+        {
+          "name": "Livemint - Companies & Markets",
+          "url": "https://www.livemint.com/companies/news/adani-ambuja-acc-cement-holcim-consolidation-ultratech-11798801644229.html"
+        }
+      ]
+    },
+    {
+      "title": "Best Noise-Cancelling Headphones in India in 2026",
+      "score": 14.71,
+      "source_count": 1,
+      "published_at": "2027-01-01 08:30 UTC",
       "topic": "tech",
       "sources": [
         {
           "name": "Gadgets 360",
-          "url": "https://www.gadgets360.com/mobiles/features/xiaomi-18-pro-roundup-expected-price-launch-date-specifications-features-12522969"
+          "url": "https://www.gadgets360.com/audio/features/best-noise-cancelling-headphones-and-earbuds-in-india-in-2026-12505731"
         }
       ]
     },
     {
-      "title": "India to get its own mobile brand in 2027: Vaishnaw",
-      "score": 17.08,
+      "title": "Piyush Goyal calls India 'Real King of 2026",
+      "score": 14.68,
       "source_count": 1,
-      "published_at": "2027-01-01 10:16 UTC",
+      "published_at": "2027-01-01 08:13 UTC",
       "topic": "business",
       "sources": [
         {
           "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/cons-products/electronics/india-to-get-own-mobile-brand-in-2027-asias-largest-atmp-chip-plant-in-assam-in-h1-ashwini-vaishnaw/articleshow/137221287.cms"
-        }
-      ]
-    },
-    {
-      "title": "BYD's global sales growth hits six-year low",
-      "score": 16.42,
-      "source_count": 1,
-      "published_at": "2027-01-01 18:20 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/renewables/byds-global-sales-growth-hits-six-year-low-as-competition-squeezes-ev-giant/articleshow/137232172.cms"
-        }
-      ]
-    },
-    {
-      "title": "India eyes $60 billion textile exports by FY28",
-      "score": 16.38,
-      "source_count": 1,
-      "published_at": "2027-01-01 17:56 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/industry/cons-products/garments-/-textiles/india-eyes-60-billion-textile-exports-by-fy28-plans-to-add-10000-exporters/articleshow/137231810.cms"
-        }
-      ]
-    },
-    {
-      "title": "Gucci VIPs boycott brand after Kering CEO Luca de Meo’s leaked remarks spark global backlash: ‘Milked like cows",
-      "score": 16.29,
-      "source_count": 1,
-      "published_at": "2027-01-01 17:07 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/news/gucci-vips-boycott-brand-after-kering-ceo-luca-de-meo-s-leaked-remarks-spark-global-backlash-milked-like-cows-11798820724622.html"
-        }
-      ]
-    },
-    {
-      "title": "Two Pune brothers quit corporate jobs for organic farming—now Akshay Kumar and Sehwag back their  ₹12 crore brand",
-      "score": 16.23,
-      "source_count": 1,
-      "published_at": "2027-01-01 16:29 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/people/two-pune-brothers-quit-corporate-jobs-for-organic-farming-now-akshay-kumar-and-sehwag-back-their-12-crore-brand-11798818259985.html"
-        }
-      ]
-    },
-    {
-      "title": "India stood shy of 12% growth metric since covid",
-      "score": 16.06,
-      "source_count": 1,
-      "published_at": "2027-01-01 00:29 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/economy/indicators/post-covid-india-grew-just-shy-of-12-back-series/articleshow/137213264.cms"
-        }
-      ]
-    },
-    {
-      "title": "Who is Sajin Mangalathu? Air India's new Chief Digital and Technology Officer, IIT Madras, IIM Bangalore alumnus",
-      "score": 16.01,
-      "source_count": 1,
-      "published_at": "2027-01-01 14:22 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "Livemint - Companies & Markets",
-          "url": "https://www.livemint.com/companies/people/who-is-sajin-mangalathu-air-indias-new-chief-digital-and-technology-officer-iit-madras-iim-bangalore-alumnus-11798809226026.html"
-        }
-      ]
-    },
-    {
-      "title": "Reject, condemn’: India hits back at Pak over B'desh",
-      "score": 15.81,
-      "source_count": 1,
-      "published_at": "2027-01-01 12:27 UTC",
-      "topic": "business",
-      "sources": [
-        {
-          "name": "The Economic Times - Top Stories",
-          "url": "https://economictimes.indiatimes.com/news/india/we-reject-refute-and-condemn-india-slams-pakistan-over-allegations-of-meddling-in-bangladesh-fuelling-instability/articleshow/137224390.cms"
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/piyush-goyal-calls-india-the-real-king-of-2026-after-canada-us-and-eu-trade-deal-milestones-in-five-days/articleshow/137219366.cms"
         }
       ]
     }

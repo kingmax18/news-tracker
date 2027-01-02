@@ -1,44 +1,44 @@
 # Daily Trending News Shortlist
-> **Generated on:** January 01, 2027 at 19:07 UTC | **Top Stories:** 10
+> **Generated on:** January 02, 2027 at 01:44 UTC | **Top Stories:** 10
 
 ---
 
-### 1. Deepinder Goyal’s LAT Aerospace Claims Under-10-Metre Take-Off In New Aircraft Tests [2 sources]
-- **Topic:** `Business` | **Score:** `29.14` | **Published:** 2027-01-01 14:28 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/deepinder-goyal-s-lat-aerospace-tests-blown-wing-aircraft-that-takes-off-in-under-10-metres-11798812563949.html) • [Inc42](https://inc42.com/buzz/deepinder-goyals-lat-aerospace-claims-under-10-metre-take-off-in-new-aircraft-tests/)
+### 1. Jubilant FoodWorks shuts down all Dunkin' stores as agreement expires [2 sources]
+- **Topic:** `Business` | **Score:** `29.93` | **Published:** 2027-01-01 14:19 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/cons-products/food/dunkin-exits-india-after-jubilant-foodworks-shuts-all-its-stores/articleshow/137223050.cms) • [Business Standard](https://www.business-standard.com/companies/news/jubilant-foodworks-shuts-down-all-dunkin-stores-as-agreement-expires-127010100922_1.html)
 
-### 2. Xiaomi 18 Pro Roundup: Expected Price, Launch Date, Specifications, and Features [1 source]
-- **Topic:** `Tech` | **Score:** `17.31` | **Published:** 2027-01-01 12:30 UTC
-- **Coverage:** [Gadgets 360](https://www.gadgets360.com/mobiles/features/xiaomi-18-pro-roundup-expected-price-launch-date-specifications-features-12522969)
+### 2. Cupid says FY27 revenue could exceed  ₹880 crore guidance, PAT to beat  ₹275 crore target [1 source]
+- **Topic:** `Business` | **Score:** `16.49` | **Published:** 2027-01-02 01:37 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/cupid-says-fy27-revenue-could-exceed-880-crore-guidance-pat-to-beat-275-crore-target-11798851944549.html)
 
-### 3. India to get its own mobile brand in 2027: Vaishnaw [1 source]
-- **Topic:** `Business` | **Score:** `17.08` | **Published:** 2027-01-01 10:16 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/cons-products/electronics/india-to-get-own-mobile-brand-in-2027-asias-largest-atmp-chip-plant-in-assam-in-h1-ashwini-vaishnaw/articleshow/137221287.cms)
+### 3. Cheaper RBI forex swaps help India Inc raise $33.9 bn [1 source]
+- **Topic:** `Business` | **Score:** `15.15` | **Published:** 2027-01-01 12:43 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/company/corporate-trends/rbis-cheaper-forex-swaps-help-india-inc-raise-33-9-billion-overseas/articleshow/137224862.cms)
 
-### 4. BYD's global sales growth hits six-year low [1 source]
-- **Topic:** `Business` | **Score:** `16.42` | **Published:** 2027-01-01 18:20 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/renewables/byds-global-sales-growth-hits-six-year-low-as-competition-squeezes-ev-giant/articleshow/137232172.cms)
+### 4. Physical AI’s big year came with warning signs of a possible slowdown [1 source]
+- **Topic:** `Tech` | **Score:** `15.07` | **Published:** 2027-01-01 12:00 UTC
+- **Coverage:** [Ars Technica](https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/)
 
-### 5. India eyes $60 billion textile exports by FY28 [1 source]
-- **Topic:** `Business` | **Score:** `16.38` | **Published:** 2027-01-01 17:56 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/cons-products/garments-/-textiles/india-eyes-60-billion-textile-exports-by-fy28-plans-to-add-10000-exporters/articleshow/137231810.cms)
+### 5. Coal India fires up supplies with record Dec run [1 source]
+- **Topic:** `Business` | **Score:** `15.03` | **Published:** 2027-01-01 11:39 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/coal-india-december-production-rises-8-6-supplies-hit-record-76-6-mt/articleshow/137223390.cms)
 
-### 6. Gucci VIPs boycott brand after Kering CEO Luca de Meo’s leaked remarks spark global backlash: ‘Milked like cows [1 source]
-- **Topic:** `Business` | **Score:** `16.29` | **Published:** 2027-01-01 17:07 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/gucci-vips-boycott-brand-after-kering-ceo-luca-de-meo-s-leaked-remarks-spark-global-backlash-milked-like-cows-11798820724622.html)
+### 6. Quick commerce, food delivery platforms clock record orders as India rings in 2027 [1 source]
+- **Topic:** `Startups` | **Score:** `14.99` | **Published:** 2027-01-01 11:13 UTC
+- **Coverage:** [YourStory](https://yourstory.com/2027/01/quick-commerce-food-delivery-platforms-clock-record-orders-as-india-rings-in-2027)
 
-### 7. Two Pune brothers quit corporate jobs for organic farming—now Akshay Kumar and Sehwag back their  ₹12 crore brand [1 source]
-- **Topic:** `Business` | **Score:** `16.23` | **Published:** 2027-01-01 16:29 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/people/two-pune-brothers-quit-corporate-jobs-for-organic-farming-now-akshay-kumar-and-sehwag-back-their-12-crore-brand-11798818259985.html)
+### 7. Today is your last working day’: Early-morning layoff emails shock thousands at Meta and Oracle during AI push [1 source]
+- **Topic:** `Business` | **Score:** `14.97` | **Published:** 2027-01-01 11:02 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/today-is-your-last-working-day-early-morning-layoff-emails-shock-thousands-at-meta-and-oracle-during-ai-push-11798799802703.html)
 
-### 8. India stood shy of 12% growth metric since covid [1 source]
-- **Topic:** `Business` | **Score:** `16.06` | **Published:** 2027-01-01 00:29 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/economy/indicators/post-covid-india-grew-just-shy-of-12-back-series/articleshow/137213264.cms)
+### 8. Of a law tweak and Adani’s cement mega merger [1 source]
+- **Topic:** `Business` | **Score:** `14.84` | **Published:** 2027-01-02 00:10 UTC
+- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/news/adani-ambuja-acc-cement-holcim-consolidation-ultratech-11798801644229.html)
 
-### 9. Who is Sajin Mangalathu? Air India's new Chief Digital and Technology Officer, IIT Madras, IIM Bangalore alumnus [1 source]
-- **Topic:** `Business` | **Score:** `16.01` | **Published:** 2027-01-01 14:22 UTC
-- **Coverage:** [Livemint - Companies & Markets](https://www.livemint.com/companies/people/who-is-sajin-mangalathu-air-indias-new-chief-digital-and-technology-officer-iit-madras-iim-bangalore-alumnus-11798809226026.html)
+### 9. Best Noise-Cancelling Headphones in India in 2026 [1 source]
+- **Topic:** `Tech` | **Score:** `14.71` | **Published:** 2027-01-01 08:30 UTC
+- **Coverage:** [Gadgets 360](https://www.gadgets360.com/audio/features/best-noise-cancelling-headphones-and-earbuds-in-india-in-2026-12505731)
 
-### 10. Reject, condemn’: India hits back at Pak over B'desh [1 source]
-- **Topic:** `Business` | **Score:** `15.81` | **Published:** 2027-01-01 12:27 UTC
-- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/india/we-reject-refute-and-condemn-india-slams-pakistan-over-allegations-of-meddling-in-bangladesh-fuelling-instability/articleshow/137224390.cms)
+### 10. Piyush Goyal calls India 'Real King of 2026 [1 source]
+- **Topic:** `Business` | **Score:** `14.68` | **Published:** 2027-01-01 08:13 UTC
+- **Coverage:** [The Economic Times - Top Stories](https://economictimes.indiatimes.com/news/economy/foreign-trade/piyush-goyal-calls-india-the-real-king-of-2026-after-canada-us-and-eu-trade-deal-milestones-in-five-days/articleshow/137219366.cms)
